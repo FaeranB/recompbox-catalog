@@ -19,6 +19,10 @@
     "firstFailed": "2026-11-22T04:22:46.2181149+00:00",
     "lastError": "no release has an asset matching MagiciansQuest-Recomp-0.1.0-alpha-windows-x64.zip"
   },
+  "marioparty-recomp": {
+    "firstFailed": "2026-12-01T22:55:05.1616404+00:00",
+    "lastError": "no release has an asset matching MarioPartySuperstarsRecomp-*-Windows-x64.zip"
+  },
   "openantigrav": {
     "firstFailed": "2026-11-23T03:45:52.8209114+00:00",
     "lastError": "no release has an asset matching OpenAntiGrav-*-*d4-windows-x86_64.zip"
@@ -26,10 +30,6 @@
   "openhuey": {
     "firstFailed": "2026-11-23T03:45:52.8209114+00:00",
     "lastError": "no release has an asset matching openhuey-*dcd-windows-x64.zip"
-  },
-  "resident-evil-4-native-port": {
-    "firstFailed": "2026-11-27T04:24:18.278386+00:00",
-    "lastError": "no release has an asset matching Nightjar-Native-*-Windows-x64.zip"
   },
   "skullburglar": {
     "firstFailed": "2026-11-29T04:23:48.5086357+00:00",
