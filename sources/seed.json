@@ -108,7 +108,16 @@
     "requirement": "US version", "features": ["hd-textures", "widescreen"],
     "repositoryUrl": "https://github.com/Render96/Render96ex", "colors": ["#e0262c", "#2f6be0", "#18080a"],
     "install": "build", "recipe": "render96", "saves": "UserData", "releases": [{ "version": "f6e9e1b", "published": "2026-09-30T00:00:00Z" }],
-    "roms": [{ "label": "US", "sha1": "9bef1128717f958171a4afac3ed78ee2bb4e86ce", "sizeBytes": 8388608 }]
+    "roms": [{ "label": "US", "sha1": "9bef1128717f958171a4afac3ed78ee2bb4e86ce", "sizeBytes": 8388608 }],
+    "modsFolder": "dynos/packs",
+    "mods": [
+      { "id": "render96-models", "name": "Render96 HD models", "adds": "High-detail 3D models for Mario, enemies and objects.",
+        "category": "graphics", "sizeBytes": 93050150, "required": true },
+      { "id": "render96-textures", "name": "Render96 HD textures", "adds": "HD textures and HUD for every level.",
+        "category": "graphics", "sizeBytes": 421577298, "required": true },
+      { "id": "render96-controller-db", "name": "Controller mappings", "adds": "Ready-made button layouts for most gamepads.",
+        "category": "controls", "sizeBytes": 610083, "required": true }
+    ]
   },
   {
     "id": "sm64coopdx", "name": "Co-op DX", "game": "Super Mario 64", "shortName": "Super Mario 64",

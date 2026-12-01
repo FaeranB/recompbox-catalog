@@ -124649,7 +124649,7 @@
       "romFile": "",
       "executable": "",
       "saves": "UserData",
-      "modsFolder": "",
+      "modsFolder": "dynos/packs",
       "portableFile": "",
       "keep": [],
       "defaultFiles": [],
@@ -124677,7 +124677,56 @@
       "parentSet": "",
       "tools": [],
       "bios": [],
-      "mods": []
+      "mods": [
+        {
+          "id": "render96-models",
+          "name": "Render96 HD models",
+          "adds": "High-detail 3D models for Mario, enemies and objects.",
+          "category": "graphics",
+          "sizeBytes": 93050150,
+          "url": "",
+          "sha256": "",
+          "defaultOn": false,
+          "required": true,
+          "requires": [],
+          "features": [],
+          "loadId": "",
+          "page": "",
+          "fileName": ""
+        },
+        {
+          "id": "render96-textures",
+          "name": "Render96 HD textures",
+          "adds": "HD textures and HUD for every level.",
+          "category": "graphics",
+          "sizeBytes": 421577298,
+          "url": "",
+          "sha256": "",
+          "defaultOn": false,
+          "required": true,
+          "requires": [],
+          "features": [],
+          "loadId": "",
+          "page": "",
+          "fileName": ""
+        },
+        {
+          "id": "render96-controller-db",
+          "name": "Controller mappings",
+          "adds": "Ready-made button layouts for most gamepads.",
+          "category": "controls",
+          "sizeBytes": 610083,
+          "url": "",
+          "sha256": "",
+          "defaultOn": false,
+          "required": true,
+          "requires": [],
+          "features": [],
+          "loadId": "",
+          "page": "",
+          "fileName": ""
+        }
+      ]
     },
     {
       "id": "renut",
