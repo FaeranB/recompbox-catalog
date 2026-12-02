@@ -60,7 +60,10 @@
     "modsFolder": "mods",
     "keep": ["shipofharkinian.json", "imgui.ini", "Save", "mods"],
     "defaultFiles": [{"path": "shipofharkinian.json", "content": "{\n  \"Window\": {\n    \"Fullscreen\": { \"Enabled\": true },\n    \"Backend\": { \"Id\": 0, \"Name\": \"DirectX 11\" }\n  },\n  \"CVars\": {\n    \"gSettings\": { \"InterpolationFPS\": 60 },\n    \"gMSAAValue\": 4\n  }\n}\n"}],
-    "setup": {"run": "soh.exe", "args": ["{rom}"], "creates": "oot.o2r", "stopWhenCreated": true, "answerPrompts": true}
+    "setup": {"run": "soh.exe", "args": ["{rom}"], "creates": "oot.o2r", "stopWhenCreated": true, "answerPrompts": true},
+    "mods": [
+      {"id": "oot-reloaded-hd", "name": "OoT Reloaded HD", "adds": "GhostlyDark's HD texture pack for the whole game: world, characters, menus and HUD.", "category": "graphics", "sizeBytes": 626160013, "url": "https://github.com/GhostlyDark/OoT-Reloaded/releases/download/v11.0.0/oot-reloaded-v11.0.0-soh-o2r-hd.7z", "sha256": "a6a551e880739de7f5313888f6cf4eea2eb9d2f04274697fe8ad524ea3c30161", "defaultOn": true, "features": ["hd-textures"]}
+    ]
   },
   {
     "id": "starfox64recomp", "name": "Starfox 64: Recompiled", "game": "Star Fox 64", "shortName": "Star Fox 64",
@@ -76,7 +79,12 @@
     "portableFile": "portable.txt",
     "modOrderFile": "mods.json",
     "keep": ["general.json", "graphics.json", "controls.json", "sound.json", "mods.json", "mod_config", "mod_data"],
-    "defaultFiles": [{"path": "graphics.json", "content": "{\n  \"wm_option\": \"Fullscreen\",\n  \"res_option\": \"Auto\",\n  \"ar_option\": \"Expand\",\n  \"rr_option\": \"Display\",\n  \"msaa_option\": \"MSAA4X\",\n  \"hpfb_option\": \"Auto\",\n  \"api_option\": \"Auto\"\n}\n"}]
+    "defaultFiles": [{"path": "graphics.json", "content": "{\n  \"wm_option\": \"Fullscreen\",\n  \"res_option\": \"Auto\",\n  \"ar_option\": \"Expand\",\n  \"rr_option\": \"Display\",\n  \"msaa_option\": \"MSAA4X\",\n  \"hpfb_option\": \"Auto\",\n  \"api_option\": \"Auto\"\n}\n"}],
+    "mods": [
+      {"id": "uncompressed-voices", "name": "Uncompressed Voices", "adds": "Clear, full-quality voice lines for the whole crew in place of the crunchy cartridge audio.", "category": "audio", "sizeBytes": 108132139, "url": "https://thunderstore.io/package/download/BlueSky/Uncompressed_Voices/1.0.0/", "sha256": "1331097e7c855d56d2d5619d69adb7b766dcdc85c6c0d453152816d7ee292831", "defaultOn": true, "loadId": "sf64_uncompressed_voices", "requires": ["audio-api"]},
+      {"id": "dpad-aerobatics", "name": "D-Pad Aerobatics", "adds": "Somersaults and U-turns on the D-pad instead of stick-and-button combos.", "category": "controls", "sizeBytes": 148963, "url": "https://thunderstore.io/package/download/SonicDcer/D_PAD_Aerobatics/1.0.0/", "sha256": "74245b288a09bf93219265dd818116a4b853241af24cf81a7b25c8f468cbf10b", "defaultOn": true, "loadId": "sf64_recomp_dpad_aerobatics"},
+      {"id": "audio-api", "name": "Audio API", "category": "library", "sizeBytes": 8278174, "url": "https://thunderstore.io/package/download/SonicDcer/Audio_API/0.5.1/", "sha256": "1b90a18ea5fa0a26fd2c228423c2acc117120e823ad3935dd919a6f5ac6c0d45", "loadId": "magemods_audio_api"}
+    ]
   },
   {
     "id": "starship", "name": "Starship", "game": "Star Fox 64", "shortName": "Star Fox 64",
@@ -99,7 +107,10 @@
     "modsFolder": "mods",
     "keep": ["spaghettify.cfg.json", "imgui.ini", "Save", "mods"],
     "defaultFiles": [{"path": "spaghettify.cfg.json", "content": "{\n  \"Window\": {\n    \"Fullscreen\": { \"Enabled\": true }\n  }\n}\n"}],
-    "setup": {"run": "Spaghettify.exe", "creates": "mk64.o2r", "stopWhenCreated": true, "answerPrompts": true}
+    "setup": {"run": "Spaghettify.exe", "creates": "mk64.o2r", "stopWhenCreated": true, "answerPrompts": true},
+    "mods": [
+      {"id": "mk64-reloaded-hd", "name": "MK64 Reloaded HD", "adds": "GhostlyDark's HD texture pack: tracks, karts, items and menus.", "category": "graphics", "sizeBytes": 444317469, "url": "https://github.com/GhostlyDark/MK64-Reloaded/releases/download/v2026.04.03/mk64-reloaded-v2026.04.03-sk-hd.o2r", "sha256": "98d852481dbbd1ca378b79ca2146486848118879da9aa4612769eaaee6dba685", "defaultOn": true, "features": ["hd-textures"]}
+    ]
   },
   {
     "id": "render96", "name": "Render96", "game": "Super Mario 64", "shortName": "Super Mario 64",

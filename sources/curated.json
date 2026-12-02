@@ -30,8 +30,15 @@
     "repositoryUrl": "https://github.com/Rainchus/Donkey-Kong-64-Recompiled", "colors": ["#c9a227", "#7a3b12", "#140a03"],
     "install": "download", "assets": [{ "pattern": "DK64Recompiled-Windows-Release-*.zip" }],
     "roms": [{ "label": "US", "sha1": "cf806ff2603640a748fca5026ded28802f1f4a50", "sizeBytes": 33554432 }],
-    "romFile": "dk64.z64", "saves": "saves", "modsFolder": "mods", "portableFile": "portable.txt",
-    "keep": ["general.json", "graphics.json", "controls.json", "sound.json", "technical.json", "mods.json", "mod_config", "mod_data"]
+    "romFile": "dk64.z64", "saves": "saves", "modsFolder": "mods", "portableFile": "portable.txt", "modOrderFile": "mods.json",
+    "keep": ["general.json", "graphics.json", "controls.json", "sound.json", "technical.json", "mods.json", "mod_config", "mod_data"],
+    "mods": [
+      {"id": "fast-boot", "name": "Fast Boot", "adds": "Skips the logos and intro so you reach the main menu in seconds.", "category": "quality-of-life", "sizeBytes": 36744, "url": "https://github.com/theballaam96/RecompFastBoot/releases/download/1.0.0/fast_boot.nrm", "sha256": "6269f5575ba50bfc410d7cf43a3ddf156a78b5de8ec71fff5790505f843d6556", "defaultOn": true, "loadId": "fast_boot"},
+      {"id": "fast-warp", "name": "Fast Warp", "adds": "Bananaport warps use the quick multiplayer animation instead of the long banana peel.", "category": "quality-of-life", "sizeBytes": 139034, "url": "https://github.com/theballaam96/RecompFastWarp/releases/download/v1.0.0/fast_warp.nrm", "sha256": "0419e78b878f6aec45441b4bfa8db8e51a3d2ac20737d76a471b321834f8812d", "defaultOn": true, "loadId": "fast_warp"},
+      {"id": "fixed-beaver-bother", "name": "Fixed Beaver Bother", "adds": "Makes the infamous Beaver Bother bonus game controllable and fair.", "category": "quality-of-life", "sizeBytes": 39170, "url": "https://github.com/theballaam96/RecompFixedBeaverBother/releases/download/1.0.1/fixed_beaver_bother.zip", "sha256": "74166c6699e07116ddb7c209195613cc188a16815440f11e9f59f72067d539aa", "defaultOn": true, "loadId": "fixed_beaver_bother"},
+      {"id": "exit-to-isles", "name": "Exit To Isles", "adds": "Hold L when you choose Exit Level or Quit Game to warp straight to DK Isles.", "category": "quality-of-life", "sizeBytes": 30367, "url": "https://github.com/UmedMuzl/Recomp-Exit-To-Isles/releases/download/v1.0.0/dk64_exit_to_isles.nrm", "sha256": "22b17efec2b98654ac659269c2c4b8765ea7d89d42e6be078ce6a9c14b6ff7c9", "defaultOn": true, "loadId": "dk64_exit_to_isles"},
+      {"id": "tag-anywhere", "name": "Tag Anywhere", "adds": "Switch Kongs at any time without walking back to a Tag Barrel. Changes how the game plays, so it starts off.", "category": "quality-of-life", "sizeBytes": 25663, "url": "https://github.com/Killklli/DK64TagAnywhereRecomp/releases/download/v1.0.3/dk64_tag_anywhere.zip", "sha256": "c39fcfab473514a64860378f8f23d438fa382abc0e15af92975c88da458ed630", "loadId": "dk64_tag_anywhere"}
+    ]
   },
   {
     "id": "dusklight", "name": "Dusklight", "game": "The Legend of Zelda: Twilight Princess", "shortName": "Twilight Princess",
