@@ -2964,7 +2964,7 @@
     "releases": [],
     "assets": [
       {
-        "pattern": "openhuey-*dcd-windows-x64.zip",
+        "pattern": "openhuey-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }

@@ -730,7 +730,7 @@
     "releases": [],
     "assets": [
       {
-        "pattern": "OpenAntiGrav-*-*d4-windows-x86_64.zip",
+        "pattern": "OpenAntiGrav-*-windows-x86_64.zip",
         "os": "windows",
         "arch": "x64"
       }
