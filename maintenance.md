@@ -2,24 +2,22 @@
 
 Written by the catalog job. 2558 ports listed.
 
-## Moved (2)
+## Moved (0)
 
-GitHub reports these repositories moved. The catalog and our source files now use the new address.
+None.
 
-- `acnhrecomp`: Nycolazs/ACNHRecomp → Nycolazs/ProjectDodo
-- `dbz-bt4-tag-team-decomp`: NauTaro/DBZ-BT4-Tag-Team-Decomp → NauTaro/-Stopped-DBZ-BT4-Tag-Team-Decomp
-
-## Failing (7)
+## Failing (8)
 
 Stopped working recently. Still listed as last seen, in case it's temporary.
 
-- `adam` (sources/discovered/nintendo-64.json): GitHub repository evaa-01/adam not found. Failing 5 days; still listed, removed after 7.
-- `brave-fencer-musashi-decomp-port` (sources/discovered/sony-playstation.json): no release has an asset matching bfm-r48-*-windows-x64.zip. Failing 4 days; still listed, removed after 7.
-- `dkcr-recomp` (sources/discovered/nintendo-switch.json): GitHub repository williamlavant7-dev/DKCR-Recomp not found. Failing 1 days; still listed, removed after 7.
-- `mad-riders-recomp` (sources/discovered/microsoft-xbox-360.json): GitHub repository Gandalf4212/mad-riders-recomp not found. Failing 4 days; still listed, removed after 7.
+- `adam` (sources/discovered/nintendo-64.json): GitHub repository evaa-01/adam not found. Failing 6 days; still listed, removed after 7.
+- `brave-fencer-musashi-decomp-port` (sources/discovered/sony-playstation.json): no release has an asset matching bfm-r48-*-windows-x64.zip. Failing 5 days; still listed, removed after 7.
+- `dkcr-recomp` (sources/discovered/nintendo-switch.json): GitHub repository williamlavant7-dev/DKCR-Recomp not found. Failing 2 days; still listed, removed after 7.
+- `mad-riders-recomp` (sources/discovered/microsoft-xbox-360.json): GitHub repository Gandalf4212/mad-riders-recomp not found. Failing 5 days; still listed, removed after 7.
 - `marioparty-recomp` (sources/discovered/nintendo-switch.json): no release has an asset matching MarioPartySuperstarsRecomp-*-Windows-x64.zip. Failing 0 days; still listed, removed after 7.
-- `skullburglar` (sources/discovered/microsoft-xbox-360.json): no release has an asset matching NOT-A-RELEASE-issue12-test-only-windows.zip. Failing 2 days; still listed, removed after 7.
-- `zuma-recomp` (sources/discovered/microsoft-xbox-360.json): GitHub repository springah/zuma_recomp not found. Failing 2 days; still listed, removed after 7.
+- `perfect-dark-2` (sources/discovered/nintendo-64.json): GitHub repository MikeHazeJr/perfect-dark-2 not found. Failing 0 days; still listed, removed after 7.
+- `skullburglar` (sources/discovered/microsoft-xbox-360.json): no release has an asset matching NOT-A-RELEASE-issue12-test-only-windows.zip. Failing 3 days; still listed, removed after 7.
+- `zuma-recomp` (sources/discovered/microsoft-xbox-360.json): GitHub repository springah/zuma_recomp not found. Failing 3 days; still listed, removed after 7.
 
 ## Removed (3)
 

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-01T23:07:56+00:00",
+  "generated": "2026-12-02T04:27:56+00:00",
   "ports": [
     {
       "id": "007-agentunderfire-recomp",
@@ -17,7 +17,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/hk21x/007-agentunderfire-recomp",
       "license": "MIT",
-      "stars": 84,
+      "stars": 85,
       "added": "2026-10-30T13:26:16+00:00",
       "updated": "2026-11-15T19:27:35+00:00",
       "colors": [],
@@ -212,7 +212,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/TGP482/007FRWL-XBERecomp",
       "license": "",
-      "stars": 198,
+      "stars": 199,
       "added": "2026-09-30T09:40:40+00:00",
       "updated": "2026-10-29T15:39:55+00:00",
       "colors": [],
@@ -266,7 +266,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/TGP482/007Nightfire-XBERecomp",
       "license": "MIT",
-      "stars": 179,
+      "stars": 180,
       "added": "2026-10-10T22:29:50+00:00",
       "updated": "2026-11-30T17:13:30+00:00",
       "colors": [],
@@ -1234,7 +1234,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/khorne-hub/4u-native",
       "license": "GPL-3.0",
-      "stars": 159,
+      "stars": 160,
       "added": "2026-11-08T17:33:31+00:00",
       "updated": "2026-11-30T18:09:14+00:00",
       "colors": [],
@@ -1375,7 +1375,7 @@
       "license": "",
       "stars": 0,
       "added": "2026-10-10T19:48:34+00:00",
-      "updated": "2026-12-01T05:28:15+00:00",
+      "updated": "2026-12-01T23:45:44+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -1389,6 +1389,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v0.4.1",
+          "published": "2026-12-01T23:45:44+00:00",
+          "sizeBytes": 10132619,
+          "prerelease": false
+        },
         {
           "version": "v0.4.0",
           "published": "2026-12-01T05:28:15+00:00",
@@ -2518,7 +2524,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/Nycolazs/ProjectDodo",
       "license": "MIT",
-      "stars": 434,
+      "stars": 439,
       "added": "2026-10-21T19:25:48+00:00",
       "updated": "2026-12-01T20:37:17+00:00",
       "colors": [],
@@ -3006,7 +3012,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/Junior-Jones/Adventure-Island-II-NES-Static-Recomp",
       "license": "",
-      "stars": 5,
+      "stars": 6,
       "added": "2026-08-26T11:13:24+00:00",
       "updated": "2026-08-26T11:15:01+00:00",
       "colors": [],
@@ -3657,9 +3663,9 @@
       "pick": false,
       "repositoryUrl": "https://github.com/eliasm4r/AgeOfCalamityRecomp",
       "license": "GPL-3.0",
-      "stars": 149,
+      "stars": 151,
       "added": "2026-11-19T16:55:39+00:00",
-      "updated": "2026-12-01T11:18:26+00:00",
+      "updated": "2026-12-02T00:18:36+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -3673,6 +3679,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v0.3.11-alpha",
+          "published": "2026-12-02T00:18:36+00:00",
+          "sizeBytes": 72135200,
+          "prerelease": false
+        },
         {
           "version": "v0.3.10-alpha",
           "published": "2026-12-01T11:18:26+00:00",
@@ -3695,12 +3707,6 @@
           "version": "v0.3.7-alpha",
           "published": "2026-11-26T15:01:51+00:00",
           "sizeBytes": 71980896,
-          "prerelease": false
-        },
-        {
-          "version": "v0.3.6-alpha",
-          "published": "2026-11-25T11:36:58+00:00",
-          "sizeBytes": 71974322,
           "prerelease": false
         }
       ],
@@ -4441,7 +4447,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/spacestate1/albw-native",
       "license": "MIT",
-      "stars": 219,
+      "stars": 220,
       "added": "2026-11-19T03:43:34+00:00",
       "updated": "2026-12-01T22:49:16+00:00",
       "colors": [],
@@ -5008,9 +5014,9 @@
       "pick": false,
       "repositoryUrl": "https://github.com/saulob/alienation-pc",
       "license": "GPL-2.0",
-      "stars": 45,
+      "stars": 46,
       "added": "2026-11-07T22:24:58+00:00",
-      "updated": "2026-11-28T19:26:18+00:00",
+      "updated": "2026-12-02T03:12:14+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -5024,6 +5030,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v0.2.2",
+          "published": "2026-12-02T03:12:14+00:00",
+          "sizeBytes": 20968517,
+          "prerelease": false
+        },
         {
           "version": "v0.2.1",
           "published": "2026-11-28T19:26:18+00:00",
@@ -8505,7 +8517,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/rigaz29/Ascension-R",
       "license": "",
-      "stars": 219,
+      "stars": 220,
       "added": "2026-10-26T16:03:59+00:00",
       "updated": "2026-11-25T13:57:28+00:00",
       "colors": [],
@@ -10494,7 +10506,7 @@
       "pick": true,
       "repositoryUrl": "https://github.com/BanjoRecomp/BanjoRecomp",
       "license": "GPL-3.0",
-      "stars": 2161,
+      "stars": 2160,
       "added": "2025-02-18T02:45:37+00:00",
       "updated": "2026-07-31T19:43:17+00:00",
       "colors": [
@@ -11285,7 +11297,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/razzconnect/basara4-native-pc",
       "license": "GPL-2.0",
-      "stars": 91,
+      "stars": 92,
       "added": "2026-10-23T11:56:20+00:00",
       "updated": "2026-11-21T12:28:01+00:00",
       "colors": [],
@@ -12168,7 +12180,7 @@
       "verified": true,
       "repositoryUrl": "https://github.com/JRickey/BattleShip",
       "license": "",
-      "stars": 546,
+      "stars": 547,
       "added": "2026-04-04T19:48:25+00:00",
       "updated": "2026-08-12T03:19:33+00:00",
       "colors": [],
@@ -12460,7 +12472,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/aoxzh/bayo3-recomp",
       "license": "GPL-3.0",
-      "stars": 61,
+      "stars": 62,
       "added": "2026-11-07T16:46:49+00:00",
       "updated": "2026-11-30T16:43:34+00:00",
       "colors": [],
@@ -12538,7 +12550,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/droogie/bbhost",
       "license": "GPL-3.0",
-      "stars": 898,
+      "stars": 901,
       "added": "2026-10-07T14:22:17+00:00",
       "updated": "2026-11-15T04:57:38+00:00",
       "colors": [],
@@ -13712,7 +13724,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/Spark198rus/black-pc",
       "license": "GPL-2.0",
-      "stars": 410,
+      "stars": 411,
       "added": "2026-10-14T13:00:33+00:00",
       "updated": "2026-11-14T12:52:13+00:00",
       "colors": [],
@@ -13783,7 +13795,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/TGP482/BLACK-XBERecomp",
       "license": "",
-      "stars": 1016,
+      "stars": 1017,
       "added": "2026-10-03T22:11:56+00:00",
       "updated": "2026-10-29T14:24:11+00:00",
       "colors": [],
@@ -14920,7 +14932,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/deadinside28/bloodborne_pc",
       "license": "GPL-2.0",
-      "stars": 4246,
+      "stars": 4247,
       "added": "2026-10-01T05:50:31+00:00",
       "updated": "2026-10-28T23:58:29+00:00",
       "colors": [],
@@ -15506,7 +15518,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/chrissotraidis/bluewake",
       "license": "GPL-3.0",
-      "stars": 694,
+      "stars": 698,
       "added": "2026-09-28T10:30:33+00:00",
       "updated": "2026-12-01T08:42:03+00:00",
       "colors": [],
@@ -16666,7 +16678,7 @@
       "license": "CC0-1.0",
       "stars": 25,
       "added": "2026-08-14T15:00:24+00:00",
-      "updated": "2026-11-05T01:16:46+00:00",
+      "updated": "2026-12-02T00:04:19+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -16680,6 +16692,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v1.0",
+          "published": "2026-12-02T00:04:19+00:00",
+          "sizeBytes": 15407402,
+          "prerelease": false
+        },
         {
           "version": "v0.991",
           "published": "2026-11-05T01:16:46+00:00",
@@ -16702,12 +16720,6 @@
           "version": "v0.97",
           "published": "2026-11-03T23:04:28+00:00",
           "sizeBytes": 6891881,
-          "prerelease": false
-        },
-        {
-          "version": "v0.96",
-          "published": "2026-11-03T21:00:55+00:00",
-          "sizeBytes": 5897860,
           "prerelease": false
         }
       ],
@@ -17259,7 +17271,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/kerokline/BreathOfFire3PCPort",
       "license": "",
-      "stars": 34,
+      "stars": 35,
       "added": "2026-09-18T15:14:26+00:00",
       "updated": "2026-11-28T02:20:04+00:00",
       "colors": [],
@@ -17296,7 +17308,7 @@
         {
           "version": "latest",
           "published": "2026-10-15T23:55:40+00:00",
-          "sizeBytes": 43224283,
+          "sizeBytes": 43224284,
           "prerelease": false
         }
       ],
@@ -17465,7 +17477,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/jorjbarbosa/broken-bond-recomp",
       "license": "GPL-3.0",
-      "stars": 90,
+      "stars": 91,
       "added": "2026-10-16T04:28:10+00:00",
       "updated": "2026-11-02T05:51:22+00:00",
       "colors": [],
@@ -17641,7 +17653,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/gminustwo/bros35",
       "license": "",
-      "stars": 74,
+      "stars": 75,
       "added": "2026-11-21T21:47:42+00:00",
       "updated": "2026-11-30T04:56:23+00:00",
       "colors": [],
@@ -18790,7 +18802,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/u0rhs/burnout3-native",
       "license": "MIT",
-      "stars": 135,
+      "stars": 136,
       "added": "2026-11-10T04:42:04+00:00",
       "updated": "2026-11-24T07:26:06+00:00",
       "colors": [],
@@ -19815,7 +19827,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/SilvioDiaz/cadence-pc-recomp",
       "license": "MIT",
-      "stars": 8,
+      "stars": 9,
       "added": "2026-11-04T22:55:36+00:00",
       "updated": "2026-11-11T12:24:45+00:00",
       "colors": [],
@@ -20739,7 +20751,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/jmafort/CastlevaniaCOD-PC",
       "license": "GPL-2.0",
-      "stars": 89,
+      "stars": 90,
       "added": "2026-11-01T20:56:40+00:00",
       "updated": "2026-11-30T07:12:31+00:00",
       "colors": [],
@@ -20925,7 +20937,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/ThreeToucansInATrenchcoat/catherinefullbody",
       "license": "",
-      "stars": 86,
+      "stars": 87,
       "added": "2026-11-25T17:23:46+00:00",
       "updated": "2026-11-29T20:25:11+00:00",
       "colors": [],
@@ -21004,7 +21016,7 @@
       "verified": true,
       "repositoryUrl": "https://github.com/sciaschi/CBFD-Recompiled",
       "license": "MIT",
-      "stars": 352,
+      "stars": 353,
       "added": "2026-09-26T00:23:25+00:00",
       "updated": "2026-11-19T02:38:18+00:00",
       "colors": [],
@@ -21101,7 +21113,7 @@
       "license": "",
       "stars": 43,
       "added": "2026-11-22T18:33:04+00:00",
-      "updated": "2026-12-01T17:56:10+00:00",
+      "updated": "2026-12-01T23:35:19+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -21115,6 +21127,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v1.4.0",
+          "published": "2026-12-01T23:35:19+00:00",
+          "sizeBytes": 76174571,
+          "prerelease": false
+        },
         {
           "version": "v1.3.1",
           "published": "2026-12-01T17:56:10+00:00",
@@ -21137,12 +21155,6 @@
           "version": "v1.2.1",
           "published": "2026-11-26T13:39:46+00:00",
           "sizeBytes": 75895164,
-          "prerelease": false
-        },
-        {
-          "version": "v1.2.0",
-          "published": "2026-11-25T22:12:30+00:00",
-          "sizeBytes": 76389572,
           "prerelease": false
         }
       ],
@@ -21853,7 +21865,7 @@
       "license": "",
       "stars": 11,
       "added": "2026-11-12T08:03:21+00:00",
-      "updated": "2026-11-17T10:40:12+00:00",
+      "updated": "2026-12-02T03:07:35+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -21867,6 +21879,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v1.0.5",
+          "published": "2026-12-02T03:07:35+00:00",
+          "sizeBytes": 92378466,
+          "prerelease": false
+        },
         {
           "version": "v1.0.4",
           "published": "2026-11-17T10:40:12+00:00",
@@ -21889,12 +21907,6 @@
           "version": "v1.0.1",
           "published": "2026-11-12T23:15:17+00:00",
           "sizeBytes": 92357002,
-          "prerelease": false
-        },
-        {
-          "version": "v1.0.0",
-          "published": "2026-11-12T08:21:17+00:00",
-          "sizeBytes": 92343507,
           "prerelease": false
         }
       ],
@@ -22885,7 +22897,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/GaetanVigner/CoDBoRewrite",
       "license": "",
-      "stars": 0,
+      "stars": 1,
       "added": "2026-11-11T09:46:07+00:00",
       "updated": "2026-11-27T21:18:53+00:00",
       "colors": [],
@@ -22950,7 +22962,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/Shagg88/COGBox",
       "license": "MIT",
-      "stars": 643,
+      "stars": 645,
       "added": "2026-10-27T04:28:46+00:00",
       "updated": "2026-11-30T20:55:39+00:00",
       "colors": [],
@@ -24139,7 +24151,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/linkssy2/Condemned-2-Bloodshot-Bloodier-Edition",
       "license": "MIT",
-      "stars": 42,
+      "stars": 44,
       "added": "2026-11-28T18:38:01+00:00",
       "updated": "2026-11-30T08:49:32+00:00",
       "colors": [],
@@ -24217,7 +24229,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/psxrestore/Condemned2Recomp",
       "license": "BSD-3-Clause",
-      "stars": 318,
+      "stars": 319,
       "added": "2026-08-02T22:07:20+00:00",
       "updated": "2026-11-16T09:46:59+00:00",
       "colors": [],
@@ -24369,7 +24381,7 @@
       "license": "",
       "stars": 35,
       "added": "2026-10-30T22:06:05+00:00",
-      "updated": "2026-11-30T14:42:48+00:00",
+      "updated": "2026-12-02T01:26:21+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -24383,6 +24395,18 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v0.8.2",
+          "published": "2026-12-02T01:26:21+00:00",
+          "sizeBytes": 47293162,
+          "prerelease": false
+        },
+        {
+          "version": "v0.8.1",
+          "published": "2026-12-02T00:36:57+00:00",
+          "sizeBytes": 47293185,
+          "prerelease": false
+        },
         {
           "version": "v0.8.0",
           "published": "2026-11-30T14:42:48+00:00",
@@ -24399,18 +24423,6 @@
           "version": "v0.6.0",
           "published": "2026-11-25T18:23:34+00:00",
           "sizeBytes": 46934535,
-          "prerelease": false
-        },
-        {
-          "version": "v0.5.0",
-          "published": "2026-11-23T06:02:26+00:00",
-          "sizeBytes": 46836940,
-          "prerelease": false
-        },
-        {
-          "version": "v0.4.0",
-          "published": "2026-11-21T20:06:27+00:00",
-          "sizeBytes": 46785929,
           "prerelease": false
         }
       ],
@@ -24818,7 +24830,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/gabbycat4/ContraRecomp",
       "license": "",
-      "stars": 5,
+      "stars": 6,
       "added": "2026-11-15T09:07:43+00:00",
       "updated": "2026-11-15T09:59:55+00:00",
       "colors": [],
@@ -25769,7 +25781,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/saulob/crackdown-xbox360-recompiled",
       "license": "GPL-2.0",
-      "stars": 149,
+      "stars": 150,
       "added": "2026-10-12T01:58:32+00:00",
       "updated": "2026-10-25T17:23:52+00:00",
       "colors": [],
@@ -25849,7 +25861,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/GaetanVigner/CrackdownRewrite",
       "license": "GPL-2.0",
-      "stars": 1,
+      "stars": 2,
       "added": "2026-10-18T23:44:54+00:00",
       "updated": "2026-11-27T21:20:47+00:00",
       "colors": [],
@@ -28773,7 +28785,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/linkssy2/DarkwatchDarkerEdition",
       "license": "",
-      "stars": 252,
+      "stars": 253,
       "added": "2026-10-18T13:09:32+00:00",
       "updated": "2026-11-25T06:47:17+00:00",
       "colors": [],
@@ -28922,7 +28934,7 @@
       "license": "",
       "stars": 3,
       "added": "2026-11-21T04:39:00+00:00",
-      "updated": "2026-12-01T15:36:42+00:00",
+      "updated": "2026-12-02T02:36:42+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -28936,6 +28948,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v1.0.2",
+          "published": "2026-12-02T02:36:42+00:00",
+          "sizeBytes": 11310026,
+          "prerelease": false
+        },
         {
           "version": "v1.0.1",
           "published": "2026-12-01T15:36:42+00:00",
@@ -28958,12 +28976,6 @@
           "version": "v0.2.4",
           "published": "2026-11-29T07:48:42+00:00",
           "sizeBytes": 10938752,
-          "prerelease": false
-        },
-        {
-          "version": "v0.2.3",
-          "published": "2026-11-29T06:21:37+00:00",
-          "sizeBytes": 10936088,
           "prerelease": false
         }
       ],
@@ -29467,7 +29479,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/recomp-code/dbz-bt4-recomp",
       "license": "GPL-3.0",
-      "stars": 33,
+      "stars": 34,
       "added": "2026-10-18T23:05:38+00:00",
       "updated": "2026-10-25T21:33:54+00:00",
       "colors": [],
@@ -29549,7 +29561,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/NauTaro/-Stopped-DBZ-BT4-Tag-Team-Decomp",
       "license": "AGPL-3.0",
-      "stars": 142,
+      "stars": 143,
       "added": "2026-10-23T13:06:29+00:00",
       "updated": "2026-11-28T12:19:23+00:00",
       "colors": [],
@@ -30430,7 +30442,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/rcostanza/dead-nation-ps4-recomp",
       "license": "GPL-2.0",
-      "stars": 55,
+      "stars": 56,
       "added": "2026-11-12T21:58:43+00:00",
       "updated": "2026-11-17T14:57:52+00:00",
       "colors": [],
@@ -32119,7 +32131,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/Razoc/DemonsSoulsPC",
       "license": "",
-      "stars": 58,
+      "stars": 60,
       "added": "2026-11-19T14:08:00+00:00",
       "updated": "2026-11-27T13:08:11+00:00",
       "colors": [],
@@ -36001,9 +36013,9 @@
       "pick": false,
       "repositoryUrl": "https://github.com/Lucas-blip-png/dkb-pc-recomp",
       "license": "GPL-3.0",
-      "stars": 1541,
+      "stars": 1546,
       "added": "2026-11-01T15:03:52+00:00",
-      "updated": "2026-11-28T14:56:53+00:00",
+      "updated": "2026-12-02T04:11:38+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -36017,6 +36029,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v0.5.5",
+          "published": "2026-12-02T04:11:38+00:00",
+          "sizeBytes": 132336877,
+          "prerelease": false
+        },
         {
           "version": "v0.5.4",
           "published": "2026-11-28T14:56:53+00:00",
@@ -36039,12 +36057,6 @@
           "version": "v0.5.1",
           "published": "2026-11-20T10:42:54+00:00",
           "sizeBytes": 130787185,
-          "prerelease": false
-        },
-        {
-          "version": "v0.5.0",
-          "published": "2026-11-20T06:34:47+00:00",
-          "sizeBytes": 130786719,
           "prerelease": false
         }
       ],
@@ -36407,7 +36419,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/ThatGuyMcd/DKR-R",
       "license": "MIT",
-      "stars": 277,
+      "stars": 278,
       "added": "2026-08-05T10:01:34+00:00",
       "updated": "2026-11-28T06:56:16+00:00",
       "colors": [],
@@ -38650,7 +38662,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/skuza-oss/downhill-revived",
       "license": "GPL-3.0",
-      "stars": 259,
+      "stars": 260,
       "added": "2026-10-17T14:50:17+00:00",
       "updated": "2026-11-25T00:36:53+00:00",
       "colors": [],
@@ -39558,7 +39570,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/recompsmith/Dragon-Quest-IX-Modern",
       "license": "GPL-3.0",
-      "stars": 36,
+      "stars": 39,
       "added": "2026-10-20T05:43:48+00:00",
       "updated": "2026-11-29T23:39:53+00:00",
       "colors": [],
@@ -40537,7 +40549,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/nathanialf/dream",
       "license": "MIT",
-      "stars": 1,
+      "stars": 2,
       "added": "2026-09-10T06:51:52+00:00",
       "updated": "2026-09-11T05:12:56+00:00",
       "colors": [],
@@ -40841,7 +40853,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/dorPXP/driftdroid",
       "license": "GPL-3.0",
-      "stars": 184,
+      "stars": 185,
       "added": "2026-09-04T03:21:02+00:00",
       "updated": "2026-11-02T23:46:46+00:00",
       "colors": [],
@@ -41052,7 +41064,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/OverkillLabs3/driveclub-recomp",
       "license": "GPL-2.0",
-      "stars": 1118,
+      "stars": 1119,
       "added": "2026-10-16T20:43:28+00:00",
       "updated": "2026-11-09T09:37:56+00:00",
       "colors": [],
@@ -42524,7 +42536,7 @@
       "pick": true,
       "repositoryUrl": "https://github.com/TwilitRealm/dusklight",
       "license": "CC0-1.0",
-      "stars": 6598,
+      "stars": 6602,
       "added": "2025-11-30T01:27:51+00:00",
       "updated": "2026-09-30T07:06:44+00:00",
       "colors": [
@@ -42842,7 +42854,7 @@
       "license": "MIT",
       "stars": 0,
       "added": "2026-11-04T02:13:57+00:00",
-      "updated": "2026-12-01T05:20:43+00:00",
+      "updated": "2026-12-01T23:42:41+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -42856,6 +42868,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v2.2.1",
+          "published": "2026-12-01T23:42:41+00:00",
+          "sizeBytes": 133208907,
+          "prerelease": false
+        },
         {
           "version": "v2.2.0",
           "published": "2026-12-01T05:20:43+00:00",
@@ -42878,12 +42896,6 @@
           "version": "v1.1.0",
           "published": "2026-11-05T04:35:38+00:00",
           "sizeBytes": 15397004,
-          "prerelease": false
-        },
-        {
-          "version": "v1.0.0",
-          "published": "2026-11-04T02:14:28+00:00",
-          "sizeBytes": 15195417,
           "prerelease": false
         }
       ],
@@ -43505,7 +43517,7 @@
       "license": "",
       "stars": 61,
       "added": "2026-10-04T15:03:59+00:00",
-      "updated": "2026-12-01T00:20:31+00:00",
+      "updated": "2026-12-02T03:06:24+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -43519,6 +43531,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v1.0.36",
+          "published": "2026-12-02T03:06:24+00:00",
+          "sizeBytes": 129378185,
+          "prerelease": false
+        },
         {
           "version": "v1.0.35",
           "published": "2026-12-01T00:20:31+00:00",
@@ -43541,12 +43559,6 @@
           "version": "v1.0.32",
           "published": "2026-11-29T23:58:26+00:00",
           "sizeBytes": 129376297,
-          "prerelease": false
-        },
-        {
-          "version": "v1.0.31",
-          "published": "2026-11-29T22:37:27+00:00",
-          "sizeBytes": 129375698,
           "prerelease": false
         }
       ],
@@ -44369,7 +44381,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/strider973/Einhander-Recompiled",
       "license": "",
-      "stars": 108,
+      "stars": 109,
       "added": "2026-08-20T23:58:57+00:00",
       "updated": "2026-08-29T11:47:17+00:00",
       "colors": [],
@@ -45266,7 +45278,7 @@
         {
           "version": "dev",
           "published": "2026-10-22T04:26:39+00:00",
-          "sizeBytes": 10466781,
+          "sizeBytes": 10482820,
           "prerelease": false
         }
       ],
@@ -46076,7 +46088,7 @@
       "license": "GPL-3.0",
       "stars": 13,
       "added": "2026-11-18T04:39:52+00:00",
-      "updated": "2026-12-01T20:25:29+00:00",
+      "updated": "2026-12-02T01:45:57+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -46099,6 +46111,12 @@
       "setup": null,
       "releases": [
         {
+          "version": "v0.1.31",
+          "published": "2026-12-02T01:45:57+00:00",
+          "sizeBytes": 22698387,
+          "prerelease": false
+        },
+        {
           "version": "v0.1.30",
           "published": "2026-12-01T20:25:29+00:00",
           "sizeBytes": 22692049,
@@ -46120,12 +46138,6 @@
           "version": "v0.1.27",
           "published": "2026-11-30T20:30:45+00:00",
           "sizeBytes": 22685613,
-          "prerelease": false
-        },
-        {
-          "version": "v0.1.26",
-          "published": "2026-11-28T08:08:11+00:00",
-          "sizeBytes": 22671359,
           "prerelease": false
         }
       ],
@@ -46791,7 +46803,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/himdo/Fable-2-Recomp",
       "license": "MIT",
-      "stars": 741,
+      "stars": 745,
       "added": "2026-08-30T18:16:58+00:00",
       "updated": "2026-11-15T20:38:46+00:00",
       "colors": [],
@@ -46869,7 +46881,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/Fable2Recomp/Fable-Return-to-Albion",
       "license": "",
-      "stars": 677,
+      "stars": 679,
       "added": "2025-03-07T03:00:11+00:00",
       "updated": "2026-11-22T01:26:58+00:00",
       "colors": [],
@@ -47870,7 +47882,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/TGP482/FCIP-XEXRecomp",
       "license": "MIT",
-      "stars": 91,
+      "stars": 92,
       "added": "2026-11-08T14:21:52+00:00",
       "updated": "2026-11-27T19:35:52+00:00",
       "colors": [],
@@ -48853,7 +48865,7 @@
       "license": "",
       "stars": 32,
       "added": "2026-11-22T18:34:47+00:00",
-      "updated": "2026-11-30T00:49:49+00:00",
+      "updated": "2026-12-02T00:07:34+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -48867,6 +48879,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v0.5.2",
+          "published": "2026-12-02T00:07:34+00:00",
+          "sizeBytes": 26928907,
+          "prerelease": false
+        },
         {
           "version": "v0.5.1",
           "published": "2026-11-30T00:49:49+00:00",
@@ -50160,7 +50178,7 @@
       "verified": true,
       "repositoryUrl": "https://github.com/tmcleroy/fighters-megamix-recomp",
       "license": "GPL-3.0",
-      "stars": 44,
+      "stars": 45,
       "added": "2026-11-01T17:53:43+00:00",
       "updated": "2026-12-01T06:55:41+00:00",
       "colors": [],
@@ -52317,7 +52335,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/FH1-ReImagined/ForzaHorizon1-ReImagined",
       "license": "GPL-3.0",
-      "stars": 520,
+      "stars": 521,
       "added": "2026-10-10T13:37:16+00:00",
       "updated": "2026-11-29T19:01:29+00:00",
       "colors": [],
@@ -52373,7 +52391,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/ASarafanov/fracturerecomp",
       "license": "",
-      "stars": 27,
+      "stars": 28,
       "added": "2026-10-27T20:51:58+00:00",
       "updated": "2026-10-29T21:21:46+00:00",
       "colors": [],
@@ -52666,7 +52684,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/FrightWorks/FrightWorks-no100f",
       "license": "GPL-3.0",
-      "stars": 13,
+      "stars": 14,
       "added": "2026-10-31T23:38:10+00:00",
       "updated": "2026-11-26T23:42:55+00:00",
       "colors": [],
@@ -52966,7 +52984,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/mamesj/fulldex",
       "license": "GPL-3.0",
-      "stars": 1439,
+      "stars": 1468,
       "added": "2026-10-25T22:17:49+00:00",
       "updated": "2026-11-26T17:18:41+00:00",
       "colors": [],
@@ -53104,7 +53122,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/nikolaygorb/FuseRecomp",
       "license": "MIT",
-      "stars": 24,
+      "stars": 26,
       "added": "2026-10-18T07:36:56+00:00",
       "updated": "2026-11-28T08:42:25+00:00",
       "colors": [],
@@ -53242,7 +53260,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/hiburn8/Futurama-The-Game-The-Recomp",
       "license": "CC0-1.0",
-      "stars": 69,
+      "stars": 70,
       "added": "2026-10-25T15:36:46+00:00",
       "updated": "2026-11-06T11:54:48+00:00",
       "colors": [],
@@ -55473,7 +55491,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/bryanthaboi/gen1recomp",
       "license": "",
-      "stars": 4229,
+      "stars": 4230,
       "added": "2026-07-18T00:29:27+00:00",
       "updated": "2026-11-17T01:16:00+00:00",
       "colors": [],
@@ -57426,7 +57444,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/God-Hand-Rearmed/God-Hand-Rearmed",
       "license": "GPL-3.0",
-      "stars": 277,
+      "stars": 278,
       "added": "2026-10-22T07:07:39+00:00",
       "updated": "2026-11-24T19:58:54+00:00",
       "colors": [],
@@ -58653,7 +58671,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/bc160201983/GoW-Ascension-Recomp",
       "license": "",
-      "stars": 245,
+      "stars": 246,
       "added": "2026-11-14T18:53:22+00:00",
       "updated": "2026-11-22T18:51:46+00:00",
       "colors": [],
@@ -59029,7 +59047,7 @@
       "license": "",
       "stars": 415,
       "added": "2026-11-17T23:06:07+00:00",
-      "updated": "2026-12-01T18:44:51+00:00",
+      "updated": "2026-12-02T01:54:28+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -59043,6 +59061,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v0.3.3-alpha",
+          "published": "2026-12-02T01:54:28+00:00",
+          "sizeBytes": 11598612,
+          "prerelease": false
+        },
         {
           "version": "v0.3.2-alpha",
           "published": "2026-12-01T18:44:51+00:00",
@@ -59065,12 +59089,6 @@
           "version": "v0.2.7-alpha",
           "published": "2026-11-27T16:39:01+00:00",
           "sizeBytes": 11137898,
-          "prerelease": false
-        },
-        {
-          "version": "v0.2.6-alpha",
-          "published": "2026-11-26T21:14:55+00:00",
-          "sizeBytes": 11127042,
           "prerelease": false
         }
       ],
@@ -59245,7 +59263,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/junminlee2004/GR2port",
       "license": "GPL-2.0",
-      "stars": 311,
+      "stars": 314,
       "added": "2026-11-04T17:44:06+00:00",
       "updated": "2026-11-30T11:22:20+00:00",
       "colors": [],
@@ -59435,9 +59453,9 @@
       "pick": false,
       "repositoryUrl": "https://github.com/Dipshet/GracemeriaRecomp",
       "license": "GPL-3.0",
-      "stars": 164,
+      "stars": 168,
       "added": "2026-11-18T00:05:33+00:00",
-      "updated": "2026-11-25T23:54:46+00:00",
+      "updated": "2026-12-01T23:04:56+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -59451,6 +59469,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v1.1.3",
+          "published": "2026-12-01T23:04:56+00:00",
+          "sizeBytes": 16855135,
+          "prerelease": false
+        },
         {
           "version": "v1.1.2",
           "published": "2026-11-25T23:54:46+00:00",
@@ -59473,12 +59497,6 @@
           "version": "v1.0.1",
           "published": "2026-11-21T03:49:34+00:00",
           "sizeBytes": 15289710,
-          "prerelease": false
-        },
-        {
-          "version": "v1.0.0",
-          "published": "2026-11-18T00:10:07+00:00",
-          "sizeBytes": 15191947,
           "prerelease": false
         }
       ],
@@ -60415,7 +60433,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/qnfn/GRport",
       "license": "GPL-2.0",
-      "stars": 204,
+      "stars": 205,
       "added": "2026-10-29T08:44:05+00:00",
       "updated": "2026-11-20T18:23:48+00:00",
       "colors": [],
@@ -60549,7 +60567,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/Shmargus/GSRecomp",
       "license": "",
-      "stars": 172,
+      "stars": 173,
       "added": "2026-09-25T10:05:06+00:00",
       "updated": "2026-12-01T20:03:09+00:00",
       "colors": [],
@@ -60858,7 +60876,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/matt-pulsipher/GT4-revisited",
       "license": "MIT",
-      "stars": 173,
+      "stars": 175,
       "added": "2026-11-23T06:58:34+00:00",
       "updated": "2026-11-30T09:53:20+00:00",
       "colors": [],
@@ -61087,7 +61105,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/batinium/gta-stories-recompiled",
       "license": "GPL-3.0",
-      "stars": 94,
+      "stars": 95,
       "added": "2026-11-19T11:31:53+00:00",
       "updated": "2026-11-19T16:36:48+00:00",
       "colors": [],
@@ -61287,7 +61305,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/andrewnakas/gtav-recomp",
       "license": "GPL-3.0",
-      "stars": 370,
+      "stars": 372,
       "added": "2026-11-02T06:05:20+00:00",
       "updated": "2026-11-02T16:40:53+00:00",
       "colors": [],
@@ -61401,7 +61419,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/khorne-hub/gu-native",
       "license": "",
-      "stars": 325,
+      "stars": 326,
       "added": "2026-11-01T21:24:06+00:00",
       "updated": "2026-11-21T01:39:09+00:00",
       "colors": [],
@@ -63372,7 +63390,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/kirklandsig/halo-ce-anbernic-rg35xx",
       "license": "CC0-1.0",
-      "stars": 51,
+      "stars": 52,
       "added": "2026-09-30T13:35:42+00:00",
       "updated": "2026-11-17T00:40:33+00:00",
       "colors": [],
@@ -63452,7 +63470,7 @@
       "license": "AGPL-3.0",
       "stars": 31,
       "added": "2026-10-31T13:51:21+00:00",
-      "updated": "2026-11-29T22:54:01+00:00",
+      "updated": "2026-12-02T03:34:44+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -63466,6 +63484,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v1.0.0-rc10",
+          "published": "2026-12-02T03:34:44+00:00",
+          "sizeBytes": 117617673,
+          "prerelease": false
+        },
         {
           "version": "v1.0.0-rc9.1",
           "published": "2026-11-29T22:54:01+00:00",
@@ -63488,12 +63512,6 @@
           "version": "v1.0.0-rc8",
           "published": "2026-11-26T05:56:02+00:00",
           "sizeBytes": 117490642,
-          "prerelease": false
-        },
-        {
-          "version": "v1.0.0-rc7",
-          "published": "2026-11-24T22:09:26+00:00",
-          "sizeBytes": 116318148,
           "prerelease": false
         }
       ],
@@ -63654,9 +63672,9 @@
       "pick": false,
       "repositoryUrl": "https://github.com/dalves408/halo2-recomp",
       "license": "GPL-3.0",
-      "stars": 17,
+      "stars": 18,
       "added": "2026-11-18T07:29:43+00:00",
-      "updated": "2026-12-01T21:28:24+00:00",
+      "updated": "2026-12-02T01:42:34+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -63670,6 +63688,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v1.1.8",
+          "published": "2026-12-02T01:42:34+00:00",
+          "sizeBytes": 21062095,
+          "prerelease": false
+        },
         {
           "version": "v1.1.7",
           "published": "2026-12-01T21:28:24+00:00",
@@ -63692,12 +63716,6 @@
           "version": "v1.1.4",
           "published": "2026-11-30T05:42:19+00:00",
           "sizeBytes": 20954087,
-          "prerelease": false
-        },
-        {
-          "version": "v1.1.3",
-          "published": "2026-11-29T23:45:53+00:00",
-          "sizeBytes": 20856652,
           "prerelease": false
         }
       ],
@@ -64174,7 +64192,7 @@
       "license": "GPL-3.0",
       "stars": 10,
       "added": "2026-11-09T03:47:39+00:00",
-      "updated": "2026-11-30T06:30:07+00:00",
+      "updated": "2026-12-02T04:27:56+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -64188,6 +64206,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v0.2.8",
+          "published": "2026-12-02T04:27:56+00:00",
+          "sizeBytes": 327931009,
+          "prerelease": false
+        },
         {
           "version": "v0.2.7",
           "published": "2026-11-30T06:30:07+00:00",
@@ -64210,12 +64234,6 @@
           "version": "v0.2.4",
           "published": "2026-11-25T02:17:33+00:00",
           "sizeBytes": 327572825,
-          "prerelease": false
-        },
-        {
-          "version": "v0.2.3",
-          "published": "2026-11-24T09:22:49+00:00",
-          "sizeBytes": 327565892,
           "prerelease": false
         }
       ],
@@ -64319,7 +64337,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/N900x4/HauntingGround-Recomp-Project",
       "license": "GPL-3.0",
-      "stars": 68,
+      "stars": 69,
       "added": "2026-10-27T15:39:18+00:00",
       "updated": "2026-10-31T23:51:18+00:00",
       "colors": [],
@@ -64567,7 +64585,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/BigDaddyJRich/hctp-recomp",
       "license": "GPL-3.0",
-      "stars": 74,
+      "stars": 75,
       "added": "2026-10-13T09:53:13+00:00",
       "updated": "2026-11-21T03:28:49+00:00",
       "colors": [],
@@ -65046,7 +65064,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/florinp93/hells-gate-recomp",
       "license": "",
-      "stars": 981,
+      "stars": 982,
       "added": "2026-08-31T08:32:13+00:00",
       "updated": "2026-11-08T00:00:17+00:00",
       "colors": [],
@@ -65183,7 +65201,7 @@
       "license": "",
       "stars": 132,
       "added": "2026-10-13T08:52:44+00:00",
-      "updated": "2026-11-18T22:48:20+00:00",
+      "updated": "2026-12-01T23:40:30+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -65197,6 +65215,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v0.5.9",
+          "published": "2026-12-01T23:40:30+00:00",
+          "sizeBytes": 122069529,
+          "prerelease": false
+        },
         {
           "version": "v0.5.8",
           "published": "2026-11-18T22:48:20+00:00",
@@ -65219,12 +65243,6 @@
           "version": "v0.5.5",
           "published": "2026-10-18T11:19:53+00:00",
           "sizeBytes": 121879462,
-          "prerelease": false
-        },
-        {
-          "version": "v0.5.4",
-          "published": "2026-10-15T20:34:45+00:00",
-          "sizeBytes": 121873960,
           "prerelease": false
         }
       ],
@@ -65433,7 +65451,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/Sacrappy/HeyListen",
       "license": "GPL-3.0",
-      "stars": 317,
+      "stars": 318,
       "added": "2026-11-08T21:16:14+00:00",
       "updated": "2026-11-29T20:39:34+00:00",
       "colors": [],
@@ -66125,7 +66143,7 @@
       "license": "GPL-3.0",
       "stars": 15,
       "added": "2026-11-04T02:24:48+00:00",
-      "updated": "2026-11-30T06:04:42+00:00",
+      "updated": "2026-12-02T04:03:41+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -66139,6 +66157,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v0.4.7",
+          "published": "2026-12-02T04:03:41+00:00",
+          "sizeBytes": 157545224,
+          "prerelease": false
+        },
         {
           "version": "v0.4.6",
           "published": "2026-11-30T06:04:42+00:00",
@@ -66161,12 +66185,6 @@
           "version": "v0.4.3",
           "published": "2026-11-24T08:25:50+00:00",
           "sizeBytes": 157491263,
-          "prerelease": false
-        },
-        {
-          "version": "v0.4.2",
-          "published": "2026-11-17T00:05:50+00:00",
-          "sizeBytes": 157466855,
           "prerelease": false
         }
       ],
@@ -66398,7 +66416,7 @@
       "license": "",
       "stars": 4,
       "added": "2026-11-18T01:01:31+00:00",
-      "updated": "2026-11-25T04:56:27+00:00",
+      "updated": "2026-12-02T02:51:26+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -66412,6 +66430,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v0.4.0",
+          "published": "2026-12-02T02:51:26+00:00",
+          "sizeBytes": 166846425,
+          "prerelease": false
+        },
         {
           "version": "v0.3.0",
           "published": "2026-11-25T04:56:27+00:00",
@@ -66434,12 +66458,6 @@
           "version": "v0.1.2",
           "published": "2026-11-22T23:46:19+00:00",
           "sizeBytes": 71138926,
-          "prerelease": false
-        },
-        {
-          "version": "v0.1.1",
-          "published": "2026-11-22T15:46:42+00:00",
-          "sizeBytes": 71138046,
           "prerelease": false
         }
       ],
@@ -66476,7 +66494,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/davidptrssvea/HOTD4-recomp",
       "license": "",
-      "stars": 68,
+      "stars": 69,
       "added": "2026-11-17T11:51:41+00:00",
       "updated": "2026-11-28T19:18:01+00:00",
       "colors": [],
@@ -66556,7 +66574,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/Zexyen/Hotel-Luigi",
       "license": "GPL-3.0",
-      "stars": 112,
+      "stars": 113,
       "added": "2026-11-12T13:12:41+00:00",
       "updated": "2026-11-24T20:06:44+00:00",
       "colors": [],
@@ -67742,7 +67760,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/blocker-3/HWDER",
       "license": "",
-      "stars": 146,
+      "stars": 147,
       "added": "2026-10-23T19:16:25+00:00",
       "updated": "2026-11-21T21:09:51+00:00",
       "colors": [],
@@ -68337,7 +68355,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/nathanialf/ico-pc",
       "license": "",
-      "stars": 602,
+      "stars": 603,
       "added": "2026-10-03T02:06:56+00:00",
       "updated": "2026-11-25T19:28:39+00:00",
       "colors": [],
@@ -69522,7 +69540,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/Castlesea/infamous-second-son-pc-port",
       "license": "",
-      "stars": 199,
+      "stars": 200,
       "added": "2026-10-19T20:22:29+00:00",
       "updated": "2026-11-05T22:14:37+00:00",
       "colors": [],
@@ -69992,7 +70010,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/mario-ttide/Inhale",
       "license": "GPL-3.0",
-      "stars": 75,
+      "stars": 78,
       "added": "2026-11-18T16:54:25+00:00",
       "updated": "2026-11-25T18:01:40+00:00",
       "colors": [],
@@ -70457,7 +70475,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/HayatoG/iss_pc",
       "license": "",
-      "stars": 1302,
+      "stars": 1303,
       "added": "2026-10-13T21:48:17+00:00",
       "updated": "2026-10-22T07:11:21+00:00",
       "colors": [],
@@ -71454,7 +71472,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/Hotwire114/jailbreak-recomp",
       "license": "LGPL-2.1",
-      "stars": 21,
+      "stars": 22,
       "added": "2026-11-10T19:03:43+00:00",
       "updated": "2026-11-30T23:48:32+00:00",
       "colors": [],
@@ -71536,7 +71554,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/open-goal/jak-project",
       "license": "ISC",
-      "stars": 3678,
+      "stars": 3677,
       "added": "2020-08-22T23:55:21+00:00",
       "updated": "2026-10-15T23:15:46+00:00",
       "colors": [],
@@ -73085,7 +73103,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/spriteice/JSRF-PC",
       "license": "GPL-2.0",
-      "stars": 25,
+      "stars": 34,
       "added": "2026-10-19T09:03:18+00:00",
       "updated": "2026-11-26T14:03:12+00:00",
       "colors": [],
@@ -74155,7 +74173,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/MIXIDtheSilly/kart-recomp",
       "license": "GPL-3.0",
-      "stars": 122,
+      "stars": 123,
       "added": "2026-11-01T21:48:34+00:00",
       "updated": "2026-11-17T22:50:33+00:00",
       "colors": [],
@@ -74695,7 +74713,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/Lorentz114514/KidoRecomp",
       "license": "",
-      "stars": 3,
+      "stars": 4,
       "added": "2026-11-29T04:19:32+00:00",
       "updated": "2026-11-29T04:32:34+00:00",
       "colors": [],
@@ -74831,7 +74849,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/lesca-191204/killzone-shadowfall-pc",
       "license": "GPL-2.0",
-      "stars": 386,
+      "stars": 387,
       "added": "2026-10-16T15:32:27+00:00",
       "updated": "2026-10-31T21:21:52+00:00",
       "colors": [],
@@ -74972,7 +74990,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/TekRantGaming/king-kong-recompiled",
       "license": "GPL-3.0",
-      "stars": 305,
+      "stars": 307,
       "added": "2026-10-05T00:43:46+00:00",
       "updated": "2026-12-01T02:47:48+00:00",
       "colors": [],
@@ -75847,7 +75865,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/scarxity/kirby-forgotten-land-recompiled",
       "license": "",
-      "stars": 35,
+      "stars": 36,
       "added": "2026-11-13T09:02:45+00:00",
       "updated": "2026-11-27T04:56:35+00:00",
       "colors": [],
@@ -76539,7 +76557,7 @@
       "license": "GPL-2.0",
       "stars": 68,
       "added": "2026-10-22T17:35:49+00:00",
-      "updated": "2026-11-12T03:36:58+00:00",
+      "updated": "2026-12-02T01:46:40+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -76553,6 +76571,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v0.1.15",
+          "published": "2026-12-02T01:46:40+00:00",
+          "sizeBytes": 78487269,
+          "prerelease": false
+        },
         {
           "version": "v0.1.14",
           "published": "2026-11-12T03:36:58+00:00",
@@ -76575,12 +76599,6 @@
           "version": "v0.1.11",
           "published": "2026-11-06T03:34:54+00:00",
           "sizeBytes": 75820384,
-          "prerelease": false
-        },
-        {
-          "version": "v0.1.10",
-          "published": "2026-11-04T08:32:02+00:00",
-          "sizeBytes": 75795214,
           "prerelease": false
         }
       ],
@@ -77138,7 +77156,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/spita90/konami-viper-recomp",
       "license": "",
-      "stars": 73,
+      "stars": 74,
       "added": "2026-09-29T20:22:25+00:00",
       "updated": "2026-12-01T13:37:24+00:00",
       "colors": [],
@@ -78415,7 +78433,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/Awakenchan/LanternEngine",
       "license": "GPL-3.0",
-      "stars": 2053,
+      "stars": 2055,
       "added": "2026-10-11T19:52:46+00:00",
       "updated": "2026-11-17T06:28:05+00:00",
       "colors": [],
@@ -78554,7 +78572,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/peiikai/LASRecomp",
       "license": "",
-      "stars": 2658,
+      "stars": 2664,
       "added": "2026-10-08T22:42:12+00:00",
       "updated": "2026-11-23T07:40:13+00:00",
       "colors": [],
@@ -78837,7 +78855,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/NicoWayne95/lcs-ps2-recomp",
       "license": "",
-      "stars": 146,
+      "stars": 149,
       "added": "2026-11-15T14:33:47+00:00",
       "updated": "2026-11-24T20:21:31+00:00",
       "colors": [],
@@ -78909,7 +78927,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/elmasas/lcs-recomp",
       "license": "MIT",
-      "stars": 319,
+      "stars": 320,
       "added": "2026-09-24T22:35:41+00:00",
       "updated": "2026-10-07T22:43:34+00:00",
       "colors": [],
@@ -79123,7 +79141,7 @@
       "license": "Unlicense",
       "stars": 45,
       "added": "2026-05-05T10:34:45+00:00",
-      "updated": "2026-12-01T22:39:39+00:00",
+      "updated": "2026-12-02T01:39:39+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -79137,6 +79155,18 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v1.46.2",
+          "published": "2026-12-02T01:39:39+00:00",
+          "sizeBytes": 58311824,
+          "prerelease": false
+        },
+        {
+          "version": "v1.46.1",
+          "published": "2026-12-02T00:10:53+00:00",
+          "sizeBytes": 58311452,
+          "prerelease": false
+        },
         {
           "version": "v1.46.0",
           "published": "2026-12-01T22:39:39+00:00",
@@ -79153,18 +79183,6 @@
           "version": "v1.44.0",
           "published": "2026-12-01T09:39:47+00:00",
           "sizeBytes": 58078672,
-          "prerelease": false
-        },
-        {
-          "version": "v1.43.0",
-          "published": "2026-12-01T01:06:48+00:00",
-          "sizeBytes": 47770249,
-          "prerelease": false
-        },
-        {
-          "version": "v1.42.0",
-          "published": "2026-11-29T16:30:55+00:00",
-          "sizeBytes": 47575366,
           "prerelease": false
         }
       ],
@@ -80431,7 +80449,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/giacomozama/live-and-recompiled",
       "license": "GPL-3.0",
-      "stars": 52,
+      "stars": 56,
       "added": "2026-10-27T16:21:40+00:00",
       "updated": "2026-11-27T17:49:44+00:00",
       "colors": [],
@@ -81290,7 +81308,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/freefrank/LostOdysseyRecomp",
       "license": "GPL-3.0",
-      "stars": 1072,
+      "stars": 1073,
       "added": "2026-09-05T07:01:47+00:00",
       "updated": "2026-11-25T11:29:34+00:00",
       "colors": [],
@@ -81754,7 +81772,7 @@
       "license": "",
       "stars": 384,
       "added": "2026-10-14T04:54:29+00:00",
-      "updated": "2026-11-03T06:58:33+00:00",
+      "updated": "2026-12-02T00:11:02+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -81768,6 +81786,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v1.1.7",
+          "published": "2026-12-02T00:11:02+00:00",
+          "sizeBytes": 88493577,
+          "prerelease": false
+        },
         {
           "version": "v1.1.6",
           "published": "2026-11-03T06:58:33+00:00",
@@ -81790,12 +81814,6 @@
           "version": "v1.1.3",
           "published": "2026-10-22T03:04:51+00:00",
           "sizeBytes": 88037688,
-          "prerelease": false
-        },
-        {
-          "version": "v1.1.2",
-          "published": "2026-10-22T00:27:35+00:00",
-          "sizeBytes": 88002431,
           "prerelease": false
         }
       ],
@@ -83174,7 +83192,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/sonicnext-dev/MarathonRecomp",
       "license": "GPL-3.0",
-      "stars": 1019,
+      "stars": 1022,
       "added": "2025-03-27T17:51:45+00:00",
       "updated": "2026-11-14T16:18:12+00:00",
       "colors": [],
@@ -85752,10 +85770,10 @@
       "features": [],
       "pick": false,
       "repositoryUrl": "https://github.com/mchughalex/skate3recomp",
-      "license": "",
-      "stars": 1852,
+      "license": "BSD-3-Clause",
+      "stars": 1854,
       "added": "2026-06-04T20:48:10+00:00",
-      "updated": "2026-07-24T21:21:06+00:00",
+      "updated": "2026-12-02T02:39:40+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -85769,6 +85787,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v2.1.0",
+          "published": "2026-12-02T02:39:40+00:00",
+          "sizeBytes": 30398527,
+          "prerelease": false
+        },
         {
           "version": "v2.0.2",
           "published": "2026-07-24T21:21:06+00:00",
@@ -85791,12 +85815,6 @@
           "version": "v1.0.5",
           "published": "2026-06-30T23:14:29+00:00",
           "sizeBytes": 27939081,
-          "prerelease": false
-        },
-        {
-          "version": "v1.0.4",
-          "published": "2026-06-14T08:55:53+00:00",
-          "sizeBytes": 27747199,
           "prerelease": false
         }
       ],
@@ -85913,7 +85931,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/holdmysocks/mcla-recomp",
       "license": "GPL-3.0",
-      "stars": 251,
+      "stars": 252,
       "added": "2026-10-03T19:57:05+00:00",
       "updated": "2026-10-29T15:55:01+00:00",
       "colors": [],
@@ -88635,7 +88653,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/999sian/melee-pc",
       "license": "",
-      "stars": 624,
+      "stars": 623,
       "added": "2026-09-14T03:42:52+00:00",
       "updated": "2026-10-21T00:08:51+00:00",
       "colors": [],
@@ -88702,7 +88720,7 @@
       "license": "GPL-3.0",
       "stars": 226,
       "added": "2026-09-12T01:54:19+00:00",
-      "updated": "2026-12-01T19:08:34+00:00",
+      "updated": "2026-12-01T23:15:43+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -88716,6 +88734,18 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v1.0.51",
+          "published": "2026-12-01T23:15:43+00:00",
+          "sizeBytes": 180056401,
+          "prerelease": false
+        },
+        {
+          "version": "parts-1.0.51",
+          "published": "2026-12-01T23:15:22+00:00",
+          "sizeBytes": 23664605,
+          "prerelease": false
+        },
         {
           "version": "v1.0.50",
           "published": "2026-12-01T19:08:34+00:00",
@@ -88732,18 +88762,6 @@
           "version": "v1.0.49",
           "published": "2026-11-30T23:55:26+00:00",
           "sizeBytes": 179996557,
-          "prerelease": false
-        },
-        {
-          "version": "parts-1.0.49",
-          "published": "2026-11-30T23:55:04+00:00",
-          "sizeBytes": 23639008,
-          "prerelease": false
-        },
-        {
-          "version": "v1.0.48",
-          "published": "2026-11-30T17:13:14+00:00",
-          "sizeBytes": 179985894,
           "prerelease": false
         }
       ],
@@ -89740,7 +89758,7 @@
       "license": "",
       "stars": 11,
       "added": "2026-10-21T23:45:22+00:00",
-      "updated": "2026-11-27T07:15:39+00:00",
+      "updated": "2026-12-02T02:05:18+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -89754,6 +89772,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v0.3.0",
+          "published": "2026-12-02T02:05:18+00:00",
+          "sizeBytes": 7253370,
+          "prerelease": false
+        },
         {
           "version": "v0.2.0",
           "published": "2026-11-27T07:15:39+00:00",
@@ -89860,7 +89884,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/metrist38/fefw-recomp",
       "license": "GPL-3.0",
-      "stars": 564,
+      "stars": 568,
       "added": "2026-11-10T11:04:14+00:00",
       "updated": "2026-11-30T03:52:54+00:00",
       "colors": [],
@@ -90762,7 +90786,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/gminustwo/mgs-snakes",
       "license": "MIT",
-      "stars": 282,
+      "stars": 299,
       "added": "2026-11-28T04:04:59+00:00",
       "updated": "2026-12-01T06:22:59+00:00",
       "colors": [],
@@ -91256,7 +91280,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/morerokk/MHGURecomp",
       "license": "MIT",
-      "stars": 818,
+      "stars": 823,
       "added": "2026-10-22T13:43:06+00:00",
       "updated": "2026-12-01T18:12:02+00:00",
       "colors": [],
@@ -91745,7 +91769,7 @@
         {
           "version": "nightly",
           "published": "2026-06-04T02:54:21+00:00",
-          "sizeBytes": 71881165,
+          "sizeBytes": 71881168,
           "prerelease": false
         }
       ],
@@ -92586,9 +92610,9 @@
       "pick": false,
       "repositoryUrl": "https://github.com/nvd123-YT/MK7Recomp",
       "license": "GPL-3.0",
-      "stars": 109,
+      "stars": 110,
       "added": "2026-11-16T15:46:52+00:00",
-      "updated": "2026-12-01T12:38:07+00:00",
+      "updated": "2026-12-02T03:41:06+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -92602,6 +92626,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v1.0.9",
+          "published": "2026-12-02T03:41:06+00:00",
+          "sizeBytes": 11408901,
+          "prerelease": false
+        },
         {
           "version": "v1.0.8",
           "published": "2026-12-01T12:38:07+00:00",
@@ -92624,12 +92654,6 @@
           "version": "v1.0.5",
           "published": "2026-11-18T19:36:01+00:00",
           "sizeBytes": 8993534,
-          "prerelease": false
-        },
-        {
-          "version": "v1.0.4",
-          "published": "2026-11-17T19:24:13+00:00",
-          "sizeBytes": 8959905,
           "prerelease": false
         }
       ],
@@ -92666,7 +92690,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/machinebreak/mk9-lauta",
       "license": "GPL-3.0",
-      "stars": 68,
+      "stars": 69,
       "added": "2026-11-09T16:07:50+00:00",
       "updated": "2026-11-25T00:27:26+00:00",
       "colors": [],
@@ -93122,7 +93146,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/adriadam10/mkw-recomp",
       "license": "MIT",
-      "stars": 1963,
+      "stars": 1978,
       "added": "2026-11-09T15:40:06+00:00",
       "updated": "2026-12-01T17:19:28+00:00",
       "colors": [],
@@ -93875,7 +93899,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/boodyandmustafa-create/MOH-EuropeanAssault-PC-Port",
       "license": "",
-      "stars": 18,
+      "stars": 19,
       "added": "2026-10-22T21:18:08+00:00",
       "updated": "2026-11-20T22:58:30+00:00",
       "colors": [],
@@ -95046,7 +95070,7 @@
       "license": "GPL-3.0",
       "stars": 28,
       "added": "2026-11-25T02:23:06+00:00",
-      "updated": "2026-12-01T10:49:52+00:00",
+      "updated": "2026-12-02T02:52:19+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -95060,6 +95084,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v0.7.1",
+          "published": "2026-12-02T02:52:19+00:00",
+          "sizeBytes": 115763070,
+          "prerelease": false
+        },
         {
           "version": "v0.7.0",
           "published": "2026-12-01T10:49:52+00:00",
@@ -95082,12 +95112,6 @@
           "version": "v0.5.0",
           "published": "2026-11-28T23:47:01+00:00",
           "sizeBytes": 115743496,
-          "prerelease": false
-        },
-        {
-          "version": "v0.4.0",
-          "published": "2026-11-27T18:25:56+00:00",
-          "sizeBytes": 115729247,
           "prerelease": false
         }
       ],
@@ -96232,7 +96256,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/linuxopt/mp4-recomp",
       "license": "GPL-3.0",
-      "stars": 131,
+      "stars": 132,
       "added": "2026-11-03T03:16:51+00:00",
       "updated": "2026-11-23T02:55:57+00:00",
       "colors": [],
@@ -96664,7 +96688,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/gminustwo/msr2ds",
       "license": "GPL-2.0",
-      "stars": 306,
+      "stars": 309,
       "added": "2026-10-29T23:21:31+00:00",
       "updated": "2026-11-28T23:00:31+00:00",
       "colors": [],
@@ -96744,7 +96768,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/Lea23VC/mssaga-recomp",
       "license": "",
-      "stars": 1,
+      "stars": 2,
       "added": "2026-11-25T01:19:32+00:00",
       "updated": "2026-12-01T17:00:10+00:00",
       "colors": [],
@@ -97023,7 +97047,7 @@
       "license": "",
       "stars": 37,
       "added": "2026-11-08T13:28:24+00:00",
-      "updated": "2026-11-26T10:02:19+00:00",
+      "updated": "2026-12-02T00:14:01+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -97037,6 +97061,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v0.4.6",
+          "published": "2026-12-02T00:14:01+00:00",
+          "sizeBytes": 51675532,
+          "prerelease": false
+        },
         {
           "version": "v0.4.5",
           "published": "2026-11-26T10:02:19+00:00",
@@ -97059,12 +97089,6 @@
           "version": "v0.4.2",
           "published": "2026-11-24T15:15:41+00:00",
           "sizeBytes": 45023221,
-          "prerelease": false
-        },
-        {
-          "version": "v0.4.1",
-          "published": "2026-11-23T10:12:26+00:00",
-          "sizeBytes": 42825042,
           "prerelease": false
         }
       ],
@@ -97525,7 +97549,7 @@
       "license": "AGPL-3.0",
       "stars": 104,
       "added": "2026-11-10T11:09:51+00:00",
-      "updated": "2026-12-01T08:00:23+00:00",
+      "updated": "2026-12-02T00:11:58+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -97539,6 +97563,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "0.8",
+          "published": "2026-12-02T00:11:58+00:00",
+          "sizeBytes": 8418804,
+          "prerelease": false
+        },
         {
           "version": "0.7.5",
           "published": "2026-12-01T08:00:23+00:00",
@@ -97561,12 +97591,6 @@
           "version": "0.7.2",
           "published": "2026-11-28T08:31:10+00:00",
           "sizeBytes": 7549058,
-          "prerelease": false
-        },
-        {
-          "version": "0.7.1",
-          "published": "2026-11-26T23:23:16+00:00",
-          "sizeBytes": 7546517,
           "prerelease": false
         }
       ],
@@ -97897,7 +97921,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/CyberLifeYT/mw2-crossplay",
       "license": "",
-      "stars": 11,
+      "stars": 12,
       "added": "2026-10-13T01:52:18+00:00",
       "updated": "2026-10-14T13:33:10+00:00",
       "colors": [],
@@ -97979,7 +98003,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/PaulCombal/mw2-recompiled",
       "license": "GPL-3.0",
-      "stars": 226,
+      "stars": 229,
       "added": "2026-09-26T15:23:06+00:00",
       "updated": "2026-11-24T19:12:06+00:00",
       "colors": [],
@@ -98595,7 +98619,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/jorjbarbosa/naruto-rise-recomp",
       "license": "GPL-3.0",
-      "stars": 265,
+      "stars": 266,
       "added": "2026-10-01T23:32:33+00:00",
       "updated": "2026-11-01T17:38:30+00:00",
       "colors": [],
@@ -99073,7 +99097,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/TheLostPantheon/nativ",
       "license": "GPL-2.0",
-      "stars": 331,
+      "stars": 333,
       "added": "2026-10-27T20:37:13+00:00",
       "updated": "2026-11-25T05:21:51+00:00",
       "colors": [],
@@ -101166,7 +101190,7 @@
       "verified": true,
       "repositoryUrl": "https://github.com/gamboozino/ngbrecomp",
       "license": "GPL-3.0",
-      "stars": 417,
+      "stars": 418,
       "added": "2026-10-15T14:54:44+00:00",
       "updated": "2026-12-01T18:32:31+00:00",
       "colors": [],
@@ -101311,7 +101335,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/thegh0sts/NHL-21-PS4-PORT",
       "license": "GPL-2.0",
-      "stars": 23,
+      "stars": 24,
       "added": "2026-11-10T10:44:55+00:00",
       "updated": "2026-11-18T05:53:37+00:00",
       "colors": [],
@@ -101513,7 +101537,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/HajDEO/nhl24pc",
       "license": "GPL-2.0",
-      "stars": 126,
+      "stars": 127,
       "added": "2026-10-12T12:38:48+00:00",
       "updated": "2026-11-25T14:18:52+00:00",
       "colors": [],
@@ -102335,7 +102359,7 @@
       "license": "",
       "stars": 45,
       "added": "2026-11-02T05:14:32+00:00",
-      "updated": "2026-11-30T04:14:04+00:00",
+      "updated": "2026-12-01T23:35:43+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -102349,6 +102373,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "alpha-2.4.1",
+          "published": "2026-12-01T23:35:43+00:00",
+          "sizeBytes": 598799390,
+          "prerelease": false
+        },
         {
           "version": "alpha-2.4",
           "published": "2026-11-30T04:14:04+00:00",
@@ -102371,12 +102401,6 @@
           "version": "alpha-2.2.1",
           "published": "2026-11-18T00:02:09+00:00",
           "sizeBytes": 411892627,
-          "prerelease": false
-        },
-        {
-          "version": "alpha-2.2",
-          "published": "2026-11-17T15:08:16+00:00",
-          "sizeBytes": 409978642,
           "prerelease": false
         }
       ],
@@ -103172,7 +103196,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/flyngmt/Nookery",
       "license": "",
-      "stars": 1617,
+      "stars": 1618,
       "added": "2026-03-09T20:31:09+00:00",
       "updated": "2026-11-02T19:31:17+00:00",
       "colors": [],
@@ -104065,7 +104089,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/sostenesfreitas/ocarina-recomp",
       "license": "GPL-3.0",
-      "stars": 1256,
+      "stars": 1257,
       "added": "2026-11-06T22:24:03+00:00",
       "updated": "2026-11-09T01:08:14+00:00",
       "colors": [],
@@ -104147,7 +104171,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/OTPR26/Ocarina-ReTuned",
       "license": "",
-      "stars": 163,
+      "stars": 165,
       "added": "2026-10-20T03:15:12+00:00",
       "updated": "2026-11-25T07:35:23+00:00",
       "colors": [],
@@ -105471,7 +105495,7 @@
       "license": "AGPL-3.0",
       "stars": 2054,
       "added": "2026-09-26T06:12:04+00:00",
-      "updated": "2026-11-30T11:01:34+00:00",
+      "updated": "2026-12-02T01:43:39+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -105485,6 +105509,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "build-435",
+          "published": "2026-12-02T01:43:39+00:00",
+          "sizeBytes": 15678929,
+          "prerelease": false
+        },
         {
           "version": "build-410",
           "published": "2026-11-30T11:01:34+00:00",
@@ -105507,12 +105537,6 @@
           "version": "build-402",
           "published": "2026-11-26T20:09:26+00:00",
           "sizeBytes": 15629170,
-          "prerelease": false
-        },
-        {
-          "version": "build-387",
-          "published": "2026-11-16T21:44:23+00:00",
-          "sizeBytes": 15628199,
           "prerelease": false
         }
       ],
@@ -105631,7 +105655,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/ausnick2001/OpenFF3-Enhanced",
       "license": "",
-      "stars": 76,
+      "stars": 77,
       "added": "2026-11-19T08:49:21+00:00",
       "updated": "2026-12-01T09:45:35+00:00",
       "colors": [],
@@ -105709,7 +105733,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/OpenGP-dev/OpenGP",
       "license": "GPL-3.0",
-      "stars": 112,
+      "stars": 113,
       "added": "2026-10-25T13:22:58+00:00",
       "updated": "2026-11-17T22:07:00+00:00",
       "colors": [],
@@ -105975,7 +105999,7 @@
       "license": "GPL-3.0",
       "stars": 2,
       "added": "2026-10-20T08:57:54+00:00",
-      "updated": "2026-12-01T19:32:08+00:00",
+      "updated": "2026-12-02T03:05:57+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -105990,9 +106014,9 @@
       "setup": null,
       "releases": [
         {
-          "version": "v0.8.2",
-          "published": "2026-12-01T19:32:08+00:00",
-          "sizeBytes": 69678286,
+          "version": "v0.8.3",
+          "published": "2026-12-02T03:05:57+00:00",
+          "sizeBytes": 69678668,
           "prerelease": false
         }
       ],
@@ -106107,7 +106131,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/FIZL0/openmx",
       "license": "GPL-3.0",
-      "stars": 17,
+      "stars": 18,
       "added": "2026-10-15T13:58:24+00:00",
       "updated": "2026-11-23T22:59:16+00:00",
       "colors": [],
@@ -106266,7 +106290,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/tyscorp/openpete",
       "license": "MIT",
-      "stars": 30,
+      "stars": 31,
       "added": "2026-11-20T00:16:49+00:00",
       "updated": "2026-11-20T02:28:46+00:00",
       "colors": [],
@@ -106939,7 +106963,7 @@
       "verified": true,
       "repositoryUrl": "https://github.com/kirby-letsgo/oracles-decomp",
       "license": "GPL-3.0",
-      "stars": 136,
+      "stars": 137,
       "added": "2026-09-25T07:56:17+00:00",
       "updated": "2026-11-28T10:42:31+00:00",
       "colors": [],
@@ -107099,7 +107123,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/Dimi-Sama/OrbitalsPCRecomp",
       "license": "AGPL-3.0",
-      "stars": 158,
+      "stars": 160,
       "added": "2026-11-25T19:04:41+00:00",
       "updated": "2026-11-27T17:51:02+00:00",
       "colors": [],
@@ -107489,7 +107513,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/gminustwo/otherm-recomp",
       "license": "GPL-3.0",
-      "stars": 106,
+      "stars": 108,
       "added": "2026-11-24T04:09:52+00:00",
       "updated": "2026-12-01T05:57:29+00:00",
       "colors": [],
@@ -107844,7 +107868,7 @@
       "verified": true,
       "repositoryUrl": "https://github.com/cheviman/outrunners-port",
       "license": "BSD-3-Clause",
-      "stars": 153,
+      "stars": 154,
       "added": "2026-10-29T17:11:14+00:00",
       "updated": "2026-12-01T02:25:41+00:00",
       "colors": [],
@@ -108541,7 +108565,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/LLCOOLT/paper-cut",
       "license": "MIT",
-      "stars": 192,
+      "stars": 193,
       "added": "2026-10-19T10:36:19+00:00",
       "updated": "2026-11-28T18:23:10+00:00",
       "colors": [],
@@ -108715,7 +108739,7 @@
       "verified": true,
       "repositoryUrl": "https://github.com/HarbourMasters/PaperBoat",
       "license": "CC0-1.0",
-      "stars": 591,
+      "stars": 590,
       "added": "2026-03-07T05:56:41+00:00",
       "updated": "2026-10-11T17:56:48+00:00",
       "colors": [],
@@ -109032,7 +109056,7 @@
       "verified": true,
       "repositoryUrl": "https://github.com/khasinski/parasite-eve-ii-pc",
       "license": "CC0-1.0",
-      "stars": 16,
+      "stars": 17,
       "added": "2026-11-01T19:01:28+00:00",
       "updated": "2026-12-01T01:46:38+00:00",
       "colors": [],
@@ -109119,7 +109143,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/khasinski/parasite-eve-pc",
       "license": "",
-      "stars": 127,
+      "stars": 129,
       "added": "2026-10-09T09:06:00+00:00",
       "updated": "2026-11-27T22:42:10+00:00",
       "colors": [],
@@ -109903,7 +109927,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/imnotsharingmyname/pcportastrobot",
       "license": "",
-      "stars": 1331,
+      "stars": 1336,
       "added": "2026-11-08T20:22:33+00:00",
       "updated": "2026-11-29T02:55:33+00:00",
       "colors": [],
@@ -110042,7 +110066,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/Snaity-CORE/pe2-pc-port",
       "license": "CC0-1.0",
-      "stars": 112,
+      "stars": 113,
       "added": "2026-10-21T22:17:13+00:00",
       "updated": "2026-12-01T01:20:29+00:00",
       "colors": [],
@@ -110794,7 +110818,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/nikolaygorb/PerfectDarkZeroRecomp",
       "license": "MIT",
-      "stars": 102,
+      "stars": 103,
       "added": "2026-09-02T17:27:26+00:00",
       "updated": "2026-11-27T16:18:09+00:00",
       "colors": [],
@@ -110876,7 +110900,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/PDZRestored/PerfectDarkZeroRestored",
       "license": "MIT",
-      "stars": 50,
+      "stars": 55,
       "added": "2026-11-05T21:47:46+00:00",
       "updated": "2026-11-30T19:55:34+00:00",
       "colors": [],
@@ -112594,7 +112618,7 @@
       "license": "Apache-2.0",
       "stars": 37,
       "added": "2026-09-28T07:31:12+00:00",
-      "updated": "2026-11-29T06:52:49+00:00",
+      "updated": "2026-12-02T00:49:54+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -112608,6 +112632,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v0.1.3",
+          "published": "2026-12-02T00:49:54+00:00",
+          "sizeBytes": 16837752,
+          "prerelease": false
+        },
         {
           "version": "v0.1.2",
           "published": "2026-11-29T06:52:49+00:00",
@@ -112662,7 +112692,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/arcanite24/pinyon-shift",
       "license": "BSD-3-Clause",
-      "stars": 1108,
+      "stars": 1109,
       "added": "2026-08-25T21:37:12+00:00",
       "updated": "2026-11-20T02:38:00+00:00",
       "colors": [],
@@ -112744,7 +112774,7 @@
       "license": "MIT",
       "stars": 1,
       "added": "2026-11-15T18:17:44+00:00",
-      "updated": "2026-11-25T18:01:06+00:00",
+      "updated": "2026-12-01T23:36:06+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -112758,6 +112788,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v0.4.0",
+          "published": "2026-12-01T23:36:06+00:00",
+          "sizeBytes": 159245699,
+          "prerelease": false
+        },
         {
           "version": "v0.3.0",
           "published": "2026-11-25T18:01:06+00:00",
@@ -112780,12 +112816,6 @@
           "version": "v0.1.1",
           "published": "2026-11-18T22:30:36+00:00",
           "sizeBytes": 157913902,
-          "prerelease": false
-        },
-        {
-          "version": "v0.1.0",
-          "published": "2026-11-18T20:15:10+00:00",
-          "sizeBytes": 157913991,
           "prerelease": false
         }
       ],
@@ -113284,7 +113314,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/KakaoXI/PlayroomNative",
       "license": "GPL-2.0",
-      "stars": 36,
+      "stars": 40,
       "added": "2026-11-28T14:56:14+00:00",
       "updated": "2026-12-01T20:01:07+00:00",
       "colors": [],
@@ -114097,7 +114127,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/mamesj/pokemon-fulldex",
       "license": "",
-      "stars": 8,
+      "stars": 9,
       "added": "2026-11-26T21:01:35+00:00",
       "updated": "2026-11-26T21:01:46+00:00",
       "colors": [],
@@ -114850,7 +114880,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/privacymatters42069-del/PokiNative",
       "license": "MIT",
-      "stars": 62,
+      "stars": 63,
       "added": "2026-11-18T13:32:02+00:00",
       "updated": "2026-12-01T18:07:10+00:00",
       "colors": [],
@@ -114932,7 +114962,7 @@
       "license": "GPL-3.0",
       "stars": 3,
       "added": "2026-11-20T16:40:06+00:00",
-      "updated": "2026-11-24T17:34:46+00:00",
+      "updated": "2026-12-02T01:48:10+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -114946,6 +114976,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v1.2.1",
+          "published": "2026-12-02T01:48:10+00:00",
+          "sizeBytes": 356698561,
+          "prerelease": false
+        },
         {
           "version": "v1.2",
           "published": "2026-11-24T17:34:46+00:00",
@@ -115759,7 +115795,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/gminustwo/primerecomp",
       "license": "",
-      "stars": 372,
+      "stars": 374,
       "added": "2026-10-25T17:46:03+00:00",
       "updated": "2026-11-28T23:28:46+00:00",
       "colors": [],
@@ -116874,7 +116910,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/murkantor/Project-Midas",
       "license": "",
-      "stars": 462,
+      "stars": 463,
       "added": "2026-10-16T12:23:00+00:00",
       "updated": "2026-10-23T10:15:03+00:00",
       "colors": [],
@@ -117360,7 +117396,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/gustavomorinaga/project-vekta",
       "license": "MIT",
-      "stars": 120,
+      "stars": 122,
       "added": "2026-10-30T04:48:46+00:00",
       "updated": "2026-11-28T19:42:50+00:00",
       "colors": [],
@@ -118118,7 +118154,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/Newbie1337x/ProvingGroundRecomp",
       "license": "",
-      "stars": 28,
+      "stars": 29,
       "added": "2026-10-23T21:08:13+00:00",
       "updated": "2026-11-11T20:02:15+00:00",
       "colors": [],
@@ -119309,7 +119345,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/Mr-Shizzy/Punch-Drunk",
       "license": "MIT",
-      "stars": 13,
+      "stars": 14,
       "added": "2026-11-25T15:04:10+00:00",
       "updated": "2026-11-27T01:30:03+00:00",
       "colors": [],
@@ -119985,7 +120021,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/undecuple/qwarks-awakening",
       "license": "MIT",
-      "stars": 33,
+      "stars": 34,
       "added": "2026-10-20T00:47:36+00:00",
       "updated": "2026-11-25T11:09:40+00:00",
       "colors": [],
@@ -120623,7 +120659,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/galarianpikachu2021-hue/Racing-8-DX-Recomp",
       "license": "GPL-3.0",
-      "stars": 135,
+      "stars": 136,
       "added": "2026-10-23T21:03:53+00:00",
       "updated": "2026-11-12T17:09:52+00:00",
       "colors": [],
@@ -120701,7 +120737,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/HighDrexler/RACiT",
       "license": "",
-      "stars": 215,
+      "stars": 216,
       "added": "2026-10-22T04:10:13+00:00",
       "updated": "2026-11-28T04:21:19+00:00",
       "colors": [],
@@ -120960,7 +120996,7 @@
       "verified": true,
       "repositoryUrl": "https://github.com/ArtfulRascal8/rage-wars-recompiled",
       "license": "GPL-3.0",
-      "stars": 15,
+      "stars": 16,
       "added": "2026-10-02T08:55:35+00:00",
       "updated": "2026-10-15T18:47:34+00:00",
       "colors": [],
@@ -121616,7 +121652,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/sneid1/ratchet3-pc-remaster",
       "license": "GPL-3.0",
-      "stars": 59,
+      "stars": 60,
       "added": "2026-11-24T15:33:21+00:00",
       "updated": "2026-12-01T18:00:09+00:00",
       "colors": [],
@@ -122243,7 +122279,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/TGP482/RDR-XBERecomp",
       "license": "",
-      "stars": 193,
+      "stars": 194,
       "added": "2026-10-23T21:07:06+00:00",
       "updated": "2026-11-11T16:15:09+00:00",
       "colors": [],
@@ -122414,7 +122450,7 @@
       "license": "MIT",
       "stars": 240,
       "added": "2026-10-13T03:43:46+00:00",
-      "updated": "2026-11-29T17:30:18+00:00",
+      "updated": "2026-12-02T03:09:50+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -122428,6 +122464,18 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v2.4.5",
+          "published": "2026-12-02T03:09:50+00:00",
+          "sizeBytes": 281695287,
+          "prerelease": false
+        },
+        {
+          "version": "v2.4.4",
+          "published": "2026-12-02T00:20:00+00:00",
+          "sizeBytes": 281695531,
+          "prerelease": false
+        },
         {
           "version": "v2.4.3",
           "published": "2026-11-29T17:30:18+00:00",
@@ -122444,18 +122492,6 @@
           "version": "v2.4.0",
           "published": "2026-11-29T01:39:57+00:00",
           "sizeBytes": 281334990,
-          "prerelease": false
-        },
-        {
-          "version": "v2.3.0",
-          "published": "2026-11-28T21:08:02+00:00",
-          "sizeBytes": 281274982,
-          "prerelease": false
-        },
-        {
-          "version": "v2.2.9",
-          "published": "2026-11-28T19:05:36+00:00",
-          "sizeBytes": 281270385,
           "prerelease": false
         }
       ],
@@ -123004,7 +123040,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/zolaware/reblue",
       "license": "BSD-3-Clause",
-      "stars": 950,
+      "stars": 952,
       "added": "2026-02-07T20:19:26+00:00",
       "updated": "2026-11-29T18:16:28+00:00",
       "colors": [],
@@ -123299,7 +123335,7 @@
       "license": "GPL-3.0",
       "stars": 4,
       "added": "2026-11-28T18:56:03+00:00",
-      "updated": "2026-12-01T09:02:53+00:00",
+      "updated": "2026-12-02T01:14:46+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -123313,6 +123349,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v0.9.1",
+          "published": "2026-12-02T01:14:46+00:00",
+          "sizeBytes": 50709813,
+          "prerelease": false
+        },
         {
           "version": "v0.9.0",
           "published": "2026-12-01T09:02:53+00:00",
@@ -123335,12 +123377,6 @@
           "version": "v0.8.0",
           "published": "2026-11-30T10:53:55+00:00",
           "sizeBytes": 50195795,
-          "prerelease": false
-        },
-        {
-          "version": "v0.7.0",
-          "published": "2026-11-29T22:03:44+00:00",
-          "sizeBytes": 50156490,
           "prerelease": false
         }
       ],
@@ -123375,9 +123411,9 @@
       "pick": false,
       "repositoryUrl": "https://github.com/Dittobyte/Recompia",
       "license": "GPL-3.0",
-      "stars": 1131,
+      "stars": 1140,
       "added": "2026-11-02T21:44:06+00:00",
-      "updated": "2026-12-01T20:22:10+00:00",
+      "updated": "2026-12-02T03:17:17+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -123391,6 +123427,18 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v0.22.2",
+          "published": "2026-12-02T03:17:17+00:00",
+          "sizeBytes": 196803243,
+          "prerelease": false
+        },
+        {
+          "version": "v0.22.1",
+          "published": "2026-12-02T01:41:11+00:00",
+          "sizeBytes": 196779258,
+          "prerelease": false
+        },
         {
           "version": "v0.22.0",
           "published": "2026-12-01T20:22:10+00:00",
@@ -123407,18 +123455,6 @@
           "version": "v0.20.1",
           "published": "2026-11-30T19:11:10+00:00",
           "sizeBytes": 196436291,
-          "prerelease": false
-        },
-        {
-          "version": "v0.20.0",
-          "published": "2026-11-30T17:57:23+00:00",
-          "sizeBytes": 196436047,
-          "prerelease": false
-        },
-        {
-          "version": "v0.19.0",
-          "published": "2026-11-30T00:01:40+00:00",
-          "sizeBytes": 196345170,
           "prerelease": false
         }
       ],
@@ -123453,7 +123489,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/tokeneffortports/ReCompiledSteel",
       "license": "GPL-3.0",
-      "stars": 33,
+      "stars": 34,
       "added": "2026-10-12T18:58:17+00:00",
       "updated": "2026-10-15T18:36:03+00:00",
       "colors": [],
@@ -123525,7 +123561,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/aikatore/recvx-enhanced-port",
       "license": "MIT",
-      "stars": 294,
+      "stars": 295,
       "added": "2026-10-13T15:10:42+00:00",
       "updated": "2026-11-29T22:53:31+00:00",
       "colors": [],
@@ -124203,7 +124239,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/DivxPlays/redline-recompiled",
       "license": "",
-      "stars": 79,
+      "stars": 80,
       "added": "2026-11-06T06:01:05+00:00",
       "updated": "2026-11-13T00:56:39+00:00",
       "colors": [],
@@ -124499,7 +124535,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/SulphurS16/Regaliant",
       "license": "GPL-3.0",
-      "stars": 566,
+      "stars": 567,
       "added": "2026-11-23T12:11:38+00:00",
       "updated": "2026-11-27T10:01:30+00:00",
       "colors": [],
@@ -124598,7 +124634,7 @@
         {
           "version": "nightly",
           "published": "2026-11-23T06:13:08+00:00",
-          "sizeBytes": 75742269,
+          "sizeBytes": 75744105,
           "prerelease": false
         }
       ],
@@ -124966,7 +125002,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/masterspike52/reNut",
       "license": "",
-      "stars": 250,
+      "stars": 253,
       "added": "2026-02-28T00:14:49+00:00",
       "updated": "2026-11-12T18:27:20+00:00",
       "colors": [],
@@ -125024,7 +125060,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/Ninjacornix/reo",
       "license": "GPL-3.0",
-      "stars": 156,
+      "stars": 157,
       "added": "2026-10-08T16:46:58+00:00",
       "updated": "2026-11-04T19:13:21+00:00",
       "colors": [],
@@ -125491,9 +125527,9 @@
       "pick": false,
       "repositoryUrl": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port",
       "license": "CC0-1.0",
-      "stars": 92,
+      "stars": 93,
       "added": "2026-09-25T12:47:56+00:00",
-      "updated": "2026-12-01T22:37:29+00:00",
+      "updated": "2026-12-02T04:25:26+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -125507,6 +125543,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "nightly-20261202-1",
+          "published": "2026-12-02T04:25:26+00:00",
+          "sizeBytes": 10161020,
+          "prerelease": false
+        },
         {
           "version": "nightly-20261201-4",
           "published": "2026-12-01T22:37:29+00:00",
@@ -126399,7 +126441,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/peiikai/ReTri",
       "license": "",
-      "stars": 78,
+      "stars": 86,
       "added": "2026-11-10T07:03:05+00:00",
       "updated": "2026-11-27T09:58:36+00:00",
       "colors": [],
@@ -127382,7 +127424,7 @@
       "license": "GPL-2.0",
       "stars": 202,
       "added": "2026-08-24T01:20:33+00:00",
-      "updated": "2026-11-25T12:21:05+00:00",
+      "updated": "2026-12-02T00:57:45+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -127396,6 +127438,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v2.0.2",
+          "published": "2026-12-02T00:57:45+00:00",
+          "sizeBytes": 246446175,
+          "prerelease": false
+        },
         {
           "version": "v2.0.1",
           "published": "2026-11-25T12:21:05+00:00",
@@ -127418,12 +127466,6 @@
           "version": "v1.6.10",
           "published": "2026-10-21T03:45:23+00:00",
           "sizeBytes": 242268222,
-          "prerelease": false
-        },
-        {
-          "version": "v1.6.9",
-          "published": "2026-10-15T20:32:46+00:00",
-          "sizeBytes": 242247312,
           "prerelease": false
         }
       ],
@@ -130738,7 +130780,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/FridiNaTor1/SafeHouse",
       "license": "",
-      "stars": 231,
+      "stars": 232,
       "added": "2026-11-02T22:35:58+00:00",
       "updated": "2026-11-29T23:02:04+00:00",
       "colors": [],
@@ -131456,7 +131498,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/CaduGimenes/SanctuaryPort",
       "license": "GPL-2.0",
-      "stars": 217,
+      "stars": 219,
       "added": "2026-11-10T13:53:55+00:00",
       "updated": "2026-11-27T16:32:11+00:00",
       "colors": [],
@@ -131674,9 +131716,9 @@
       "pick": false,
       "repositoryUrl": "https://github.com/Revivedx/SavageWindRecomp",
       "license": "",
-      "stars": 5464,
+      "stars": 5481,
       "added": "2026-10-16T17:34:55+00:00",
-      "updated": "2026-12-01T23:07:56+00:00",
+      "updated": "2026-12-02T02:31:16+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -131692,8 +131734,8 @@
       "releases": [
         {
           "version": "nightly",
-          "published": "2026-12-01T23:07:56+00:00",
-          "sizeBytes": 128486825,
+          "published": "2026-12-02T02:31:16+00:00",
+          "sizeBytes": 128486234,
           "prerelease": false
         },
         {
@@ -132129,7 +132171,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/TGP482/SCDA-XBERecomp",
       "license": "MIT",
-      "stars": 525,
+      "stars": 527,
       "added": "2026-09-27T07:17:18+00:00",
       "updated": "2026-11-30T17:26:21+00:00",
       "colors": [],
@@ -132404,7 +132446,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/josiahg2502-glitch/Scooby-Doo-Refrightened",
       "license": "GPL-3.0",
-      "stars": 35,
+      "stars": 36,
       "added": "2026-10-17T19:16:24+00:00",
       "updated": "2026-10-18T12:39:39+00:00",
       "colors": [],
@@ -134026,7 +134068,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/mattkuhnQAAI/sfiii-native",
       "license": "MIT",
-      "stars": 27,
+      "stars": 28,
       "added": "2026-10-19T12:55:54+00:00",
       "updated": "2026-11-18T15:51:16+00:00",
       "colors": [],
@@ -134512,7 +134554,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/NfgOdin/Shadow-Hearts-Nocturne",
       "license": "MIT",
-      "stars": 34,
+      "stars": 37,
       "added": "2026-11-19T04:39:01+00:00",
       "updated": "2026-11-25T03:35:46+00:00",
       "colors": [],
@@ -134706,7 +134748,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/saulob/shadow-of-the-beast-pc",
       "license": "GPL-2.0",
-      "stars": 44,
+      "stars": 45,
       "added": "2026-11-17T22:50:38+00:00",
       "updated": "2026-11-26T17:25:20+00:00",
       "colors": [],
@@ -135324,9 +135366,9 @@
       "pick": false,
       "repositoryUrl": "https://github.com/LemonHaze420/shenmue",
       "license": "",
-      "stars": 76,
+      "stars": 78,
       "added": "2026-10-07T09:58:55+00:00",
-      "updated": "2026-11-29T19:47:53+00:00",
+      "updated": "2026-12-01T23:56:45+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -135340,6 +135382,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "pc-5dedce3191aae889cc36c75db8ec339d4a6f93f737673c5de5b0a30b52e819ef",
+          "published": "2026-12-01T23:56:45+00:00",
+          "sizeBytes": 7623822,
+          "prerelease": false
+        },
         {
           "version": "pc-96087e6037aca35798b91454aa8d43746ab35897",
           "published": "2026-11-29T19:47:53+00:00",
@@ -135362,12 +135410,6 @@
           "version": "pc-f1198d1a4f75df0e1947dac9bd0a3b822c0ca063",
           "published": "2026-11-29T08:39:37+00:00",
           "sizeBytes": 7560231,
-          "prerelease": false
-        },
-        {
-          "version": "pc-a493c8fc1a5b485f6e78c60eed141d2b1ba54dd5",
-          "published": "2026-11-28T03:16:24+00:00",
-          "sizeBytes": 7560224,
           "prerelease": false
         }
       ],
@@ -135706,7 +135748,7 @@
       "pick": true,
       "repositoryUrl": "https://github.com/HarbourMasters/Shipwright",
       "license": "",
-      "stars": 6197,
+      "stars": 6198,
       "added": "2022-03-22T01:42:52+00:00",
       "updated": "2026-10-18T21:06:27+00:00",
       "colors": [
@@ -136148,7 +136190,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/SlickAmogus/silent-hill-decomp",
       "license": "GPL-3.0",
-      "stars": 934,
+      "stars": 936,
       "added": "2026-03-06T02:58:47+00:00",
       "updated": "2026-09-04T08:39:34+00:00",
       "colors": [],
@@ -137479,7 +137521,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/ASarafanov/skate2recomp",
       "license": "MIT",
-      "stars": 1,
+      "stars": 2,
       "added": "2026-11-13T08:02:22+00:00",
       "updated": "2026-11-13T09:26:30+00:00",
       "colors": [],
@@ -138097,7 +138139,7 @@
       "license": "GPL-3.0",
       "stars": 1,
       "added": "2026-11-24T23:48:59+00:00",
-      "updated": "2026-12-01T15:51:42+00:00",
+      "updated": "2026-12-02T00:12:15+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -138111,6 +138153,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v0.6.7-alpha",
+          "published": "2026-12-02T00:12:15+00:00",
+          "sizeBytes": 94253957,
+          "prerelease": false
+        },
         {
           "version": "v0.6.6-alpha",
           "published": "2026-12-01T15:51:42+00:00",
@@ -138133,12 +138181,6 @@
           "version": "v0.5.5-alpha",
           "published": "2026-11-28T17:32:45+00:00",
           "sizeBytes": 93691601,
-          "prerelease": false
-        },
-        {
-          "version": "v0.5.4-alpha",
-          "published": "2026-11-28T17:12:55+00:00",
-          "sizeBytes": 93665447,
           "prerelease": false
         }
       ],
@@ -138175,9 +138217,9 @@
       "pick": false,
       "repositoryUrl": "https://github.com/Ramasanjaya22/SkywardRecomp",
       "license": "",
-      "stars": 40,
+      "stars": 41,
       "added": "2026-11-16T03:17:36+00:00",
-      "updated": "2026-12-01T15:31:24+00:00",
+      "updated": "2026-12-02T03:42:57+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -138191,6 +138233,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v0.8.6",
+          "published": "2026-12-02T03:42:57+00:00",
+          "sizeBytes": 162849607,
+          "prerelease": false
+        },
         {
           "version": "v0.8.5",
           "published": "2026-12-01T15:31:24+00:00",
@@ -138213,12 +138261,6 @@
           "version": "v0.8.2",
           "published": "2026-11-23T11:53:40+00:00",
           "sizeBytes": 98142637,
-          "prerelease": false
-        },
-        {
-          "version": "v0.8.1",
-          "published": "2026-11-23T10:04:17+00:00",
-          "sizeBytes": 98140759,
           "prerelease": false
         }
       ],
@@ -140465,7 +140507,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/sonsegajp/Sonic-Adventure-2-Battle-Recompiled",
       "license": "",
-      "stars": 11,
+      "stars": 12,
       "added": "2026-10-21T19:40:49+00:00",
       "updated": "2026-10-23T01:30:36+00:00",
       "colors": [],
@@ -141780,7 +141822,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/JonathanDC64/Soulbrandt",
       "license": "",
-      "stars": 631,
+      "stars": 635,
       "added": "2026-06-29T19:19:04+00:00",
       "updated": "2026-11-28T20:23:47+00:00",
       "colors": [],
@@ -141858,7 +141900,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/tmcleroy/soulcalibur2-recomp",
       "license": "GPL-3.0",
-      "stars": 183,
+      "stars": 184,
       "added": "2026-11-02T22:43:42+00:00",
       "updated": "2026-11-30T22:45:00+00:00",
       "colors": [],
@@ -142376,7 +142418,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/SerenityG4K/SpaceAnimalsRecomp",
       "license": "GPL-3.0",
-      "stars": 323,
+      "stars": 324,
       "added": "2026-11-10T01:46:45+00:00",
       "updated": "2026-11-21T18:02:07+00:00",
       "colors": [],
@@ -144575,7 +144617,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/vita-recomps/ss-delta",
       "license": "",
-      "stars": 98,
+      "stars": 101,
       "added": "2026-10-15T10:59:46+00:00",
       "updated": "2026-11-30T12:21:56+00:00",
       "colors": [],
@@ -144733,7 +144775,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/OpenSmash-Ultimate/ssbu-recomp",
       "license": "GPL-3.0",
-      "stars": 638,
+      "stars": 639,
       "added": "2026-10-12T10:30:45+00:00",
       "updated": "2026-10-21T15:36:48+00:00",
       "colors": [],
@@ -145032,7 +145074,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/AmarilloNL/ssx-recomp",
       "license": "",
-      "stars": 44,
+      "stars": 47,
       "added": "2026-11-01T20:33:45+00:00",
       "updated": "2026-12-01T22:10:31+00:00",
       "colors": [],
@@ -146076,7 +146118,7 @@
       "pick": true,
       "repositoryUrl": "https://github.com/sonicdcer/Starfox64Recomp",
       "license": "GPL-3.0",
-      "stars": 414,
+      "stars": 415,
       "added": "2024-08-25T13:30:07+00:00",
       "updated": "2025-12-30T04:13:00+00:00",
       "colors": [
@@ -148891,7 +148933,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/Simon3Sarkis/super-odyssey-pc-recomp",
       "license": "",
-      "stars": 775,
+      "stars": 780,
       "added": "2026-11-12T01:49:10+00:00",
       "updated": "2026-12-01T19:49:15+00:00",
       "colors": [],
@@ -149285,7 +149327,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/vfjoo888/Super3D",
       "license": "MIT",
-      "stars": 150,
+      "stars": 153,
       "added": "2026-11-25T09:45:54+00:00",
       "updated": "2026-12-01T12:47:10+00:00",
       "colors": [],
@@ -149787,7 +149829,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/Darhkfox/SuperMarioAllStars",
       "license": "",
-      "stars": 405,
+      "stars": 406,
       "added": "2026-11-05T13:58:29+00:00",
       "updated": "2026-11-06T14:59:41+00:00",
       "colors": [],
@@ -150551,7 +150593,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/mstan/SuperMetroidRecomp",
       "license": "",
-      "stars": 170,
+      "stars": 171,
       "added": "2026-06-08T20:17:18+00:00",
       "updated": "2026-11-29T02:30:30+00:00",
       "colors": [],
@@ -151006,7 +151048,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/vfjoo888/SuperWonders",
       "license": "MIT",
-      "stars": 288,
+      "stars": 289,
       "added": "2026-11-09T18:18:39+00:00",
       "updated": "2026-11-29T15:12:49+00:00",
       "colors": [],
@@ -152022,7 +152064,7 @@
       "license": "GPL-3.0",
       "stars": 24,
       "added": "2026-10-23T18:04:19+00:00",
-      "updated": "2026-12-01T22:56:49+00:00",
+      "updated": "2026-12-02T04:17:49+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -152037,33 +152079,33 @@
       "setup": null,
       "releases": [
         {
-          "version": "playtest-99-24f091d3",
-          "published": "2026-12-01T22:56:49+00:00",
-          "sizeBytes": 10658798,
+          "version": "playtest-109-362fbc63",
+          "published": "2026-12-02T04:17:49+00:00",
+          "sizeBytes": 10677541,
           "prerelease": false
         },
         {
-          "version": "playtest-98-14640ddd",
-          "published": "2026-12-01T22:25:58+00:00",
-          "sizeBytes": 10658367,
+          "version": "playtest-108-d1e91004",
+          "published": "2026-12-02T03:54:28+00:00",
+          "sizeBytes": 10674610,
           "prerelease": false
         },
         {
-          "version": "playtest-97-b24e89e9",
-          "published": "2026-12-01T21:54:41+00:00",
-          "sizeBytes": 10657579,
+          "version": "playtest-107-4d2a17cf",
+          "published": "2026-12-02T03:14:36+00:00",
+          "sizeBytes": 10670664,
           "prerelease": false
         },
         {
-          "version": "playtest-96-9f4b68c1",
-          "published": "2026-12-01T21:31:36+00:00",
-          "sizeBytes": 10657577,
+          "version": "playtest-106-3bd8ff05",
+          "published": "2026-12-02T02:43:51+00:00",
+          "sizeBytes": 10670474,
           "prerelease": false
         },
         {
-          "version": "playtest-94-79ca89d3",
-          "published": "2026-12-01T20:59:45+00:00",
-          "sizeBytes": 10656569,
+          "version": "playtest-105-3cf3f850",
+          "published": "2026-12-02T02:04:34+00:00",
+          "sizeBytes": 10668261,
           "prerelease": false
         }
       ],
@@ -152321,7 +152363,7 @@
       "license": "MIT",
       "stars": 2,
       "added": "2026-11-26T18:05:01+00:00",
-      "updated": "2026-11-29T18:54:58+00:00",
+      "updated": "2026-12-02T01:26:05+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -152335,6 +152377,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v0.8.7",
+          "published": "2026-12-02T01:26:05+00:00",
+          "sizeBytes": 10201783,
+          "prerelease": false
+        },
         {
           "version": "v0.8.6",
           "published": "2026-11-29T18:54:58+00:00",
@@ -152357,12 +152405,6 @@
           "version": "v0.8.3",
           "published": "2026-11-28T02:45:19+00:00",
           "sizeBytes": 10200137,
-          "prerelease": false
-        },
-        {
-          "version": "v0.8.2",
-          "published": "2026-11-27T15:18:02+00:00",
-          "sizeBytes": 10199801,
           "prerelease": false
         }
       ],
@@ -154592,7 +154634,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/z3xox/Tenkaichi3Decomp",
       "license": "AGPL-3.0",
-      "stars": 805,
+      "stars": 806,
       "added": "2026-10-06T07:39:08+00:00",
       "updated": "2026-11-03T07:24:59+00:00",
       "colors": [],
@@ -155229,7 +155271,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/portingpete/The-Darkness-Recomp",
       "license": "GPL-3.0",
-      "stars": 438,
+      "stars": 439,
       "added": "2026-09-15T22:41:10+00:00",
       "updated": "2026-11-12T03:54:30+00:00",
       "colors": [],
@@ -155939,9 +155981,9 @@
       "pick": false,
       "repositoryUrl": "https://github.com/tabnul/the-last-guardian-definitive",
       "license": "",
-      "stars": 101,
+      "stars": 100,
       "added": "2026-10-19T12:35:39+00:00",
-      "updated": "2026-12-01T15:24:49+00:00",
+      "updated": "2026-12-01T23:44:50+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -155955,6 +155997,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v0.16.0-release",
+          "published": "2026-12-01T23:44:50+00:00",
+          "sizeBytes": 170240217,
+          "prerelease": false
+        },
         {
           "version": "v0.15.0-release",
           "published": "2026-12-01T15:24:49+00:00",
@@ -155977,12 +156025,6 @@
           "version": "v0.14.0",
           "published": "2026-11-26T12:13:17+00:00",
           "sizeBytes": 170234182,
-          "prerelease": false
-        },
-        {
-          "version": "v0.13.0",
-          "published": "2026-11-26T09:03:04+00:00",
-          "sizeBytes": 170163172,
           "prerelease": false
         }
       ],
@@ -157000,7 +157042,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/YesterMester/TheSimpsonsGameRecomp",
       "license": "GPL-3.0",
-      "stars": 460,
+      "stars": 462,
       "added": "2026-07-04T22:50:59+00:00",
       "updated": "2026-11-15T12:48:24+00:00",
       "colors": [],
@@ -157140,7 +157182,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/Anthonyp85/TheSuffering-Recomp",
       "license": "GPL-2.0",
-      "stars": 39,
+      "stars": 40,
       "added": "2026-11-21T16:23:18+00:00",
       "updated": "2026-11-28T10:07:41+00:00",
       "colors": [],
@@ -159051,7 +159093,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/SolarCookies/TiP-Recomp",
       "license": "",
-      "stars": 272,
+      "stars": 273,
       "added": "2026-03-14T13:43:01+00:00",
       "updated": "2026-11-10T04:15:12+00:00",
       "colors": [],
@@ -160003,7 +160045,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/godofknife/TMSRecomp",
       "license": "GPL-2.0",
-      "stars": 26,
+      "stars": 27,
       "added": "2026-11-23T17:49:29+00:00",
       "updated": "2026-11-28T20:33:08+00:00",
       "colors": [],
@@ -162353,7 +162395,7 @@
         {
           "version": "2.0.3",
           "published": "2026-11-18T12:58:22+00:00",
-          "sizeBytes": 178401690,
+          "sizeBytes": 178404277,
           "prerelease": false
         },
         {
@@ -162874,7 +162916,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/shaneomac1337/Top-Spin-4-Recomp",
       "license": "",
-      "stars": 50,
+      "stars": 51,
       "added": "2026-11-01T23:14:21+00:00",
       "updated": "2026-11-07T06:55:23+00:00",
       "colors": [],
@@ -163339,7 +163381,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/valentderah/totk-pc-recomp",
       "license": "MIT",
-      "stars": 8629,
+      "stars": 8646,
       "added": "2026-10-29T12:32:46+00:00",
       "updated": "2026-11-27T19:07:07+00:00",
       "colors": [],
@@ -164066,7 +164108,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/coccofresco/TriAevum",
       "license": "GPL-3.0",
-      "stars": 777,
+      "stars": 778,
       "added": "2026-09-07T20:47:12+00:00",
       "updated": "2026-11-12T20:36:23+00:00",
       "colors": [],
@@ -164146,7 +164188,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/TekRantGaming/Trials-ReVolution-Collection",
       "license": "",
-      "stars": 49,
+      "stars": 48,
       "added": "2026-10-29T02:17:05+00:00",
       "updated": "2026-10-30T16:30:07+00:00",
       "colors": [],
@@ -164399,7 +164441,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/Azrapha3l/trirod",
       "license": "",
-      "stars": 4,
+      "stars": 5,
       "added": "2026-11-23T17:23:40+00:00",
       "updated": "2026-11-29T23:40:31+00:00",
       "colors": [],
@@ -164658,7 +164700,7 @@
       "license": "",
       "stars": 89,
       "added": "2026-11-08T01:40:53+00:00",
-      "updated": "2026-12-01T21:08:05+00:00",
+      "updated": "2026-12-02T02:22:44+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -164672,6 +164714,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v0.9.2-beta.6.1",
+          "published": "2026-12-02T02:22:44+00:00",
+          "sizeBytes": 189949791,
+          "prerelease": false
+        },
         {
           "version": "v0.9.2-beta.6",
           "published": "2026-12-01T21:08:05+00:00",
@@ -164694,12 +164742,6 @@
           "version": "v0.9.2-beta.5.1",
           "published": "2026-11-23T17:36:46+00:00",
           "sizeBytes": 189839802,
-          "prerelease": false
-        },
-        {
-          "version": "v0.9.2-beta.5",
-          "published": "2026-11-22T18:21:00+00:00",
-          "sizeBytes": 189827313,
           "prerelease": false
         }
       ],
@@ -164736,7 +164778,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/LostArtefacts/TRX",
       "license": "GPL-3.0",
-      "stars": 1050,
+      "stars": 1049,
       "added": "2021-02-07T22:17:54+00:00",
       "updated": "2026-11-02T22:13:18+00:00",
       "colors": [],
@@ -167087,7 +167129,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/kuraeow/ultratears",
       "license": "GPL-3.0",
-      "stars": 985,
+      "stars": 986,
       "added": "2026-10-25T00:04:08+00:00",
       "updated": "2026-11-11T22:52:05+00:00",
       "colors": [],
@@ -167358,7 +167400,7 @@
       "license": "GPL-2.0",
       "stars": 20,
       "added": "2026-11-11T23:56:41+00:00",
-      "updated": "2026-11-29T21:03:52+00:00",
+      "updated": "2026-12-02T02:32:27+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -167372,6 +167414,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v2026.12.02-1",
+          "published": "2026-12-02T02:32:27+00:00",
+          "sizeBytes": 129653482,
+          "prerelease": false
+        },
         {
           "version": "v2026.11.29-1",
           "published": "2026-11-29T21:03:52+00:00",
@@ -167422,7 +167470,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/Supermedo/uncharted_pc",
       "license": "GPL-2.0",
-      "stars": 2401,
+      "stars": 2406,
       "added": "2026-10-15T00:17:23+00:00",
       "updated": "2026-11-28T21:12:08+00:00",
       "colors": [],
@@ -167703,7 +167751,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/hachi23/unicorn_overlord_pc",
       "license": "GPL-2.0",
-      "stars": 300,
+      "stars": 301,
       "added": "2026-10-13T10:25:36+00:00",
       "updated": "2026-11-15T20:52:45+00:00",
       "colors": [],
@@ -167873,7 +167921,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/hedge-dev/UnleashedRecomp",
       "license": "GPL-3.0",
-      "stars": 5446,
+      "stars": 5449,
       "added": "2024-09-30T07:47:13+00:00",
       "updated": "2025-04-03T22:04:45+00:00",
       "colors": [
@@ -168288,7 +168336,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/linkssy2/UrbanChaosRiotResponseBurnerEdition",
       "license": "",
-      "stars": 143,
+      "stars": 144,
       "added": "2026-10-10T04:51:52+00:00",
       "updated": "2026-11-20T20:38:50+00:00",
       "colors": [],
@@ -170049,7 +170097,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/Voicedrew11/verdite1",
       "license": "MIT",
-      "stars": 77,
+      "stars": 78,
       "added": "2026-09-27T04:35:52+00:00",
       "updated": "2026-11-22T17:18:04+00:00",
       "colors": [],
@@ -170616,7 +170664,7 @@
       "license": "MIT",
       "stars": 59,
       "added": "2026-11-12T16:12:53+00:00",
-      "updated": "2026-11-29T03:02:16+00:00",
+      "updated": "2026-12-02T03:13:24+00:00",
       "colors": [],
       "install": "download",
       "recipe": "",
@@ -170630,6 +170678,12 @@
       "modOrderFile": "",
       "setup": null,
       "releases": [
+        {
+          "version": "v0.5.31",
+          "published": "2026-12-02T03:13:24+00:00",
+          "sizeBytes": 18437812,
+          "prerelease": false
+        },
         {
           "version": "v0.5.30",
           "published": "2026-11-29T03:02:16+00:00",
@@ -170652,12 +170706,6 @@
           "version": "v0.5.27",
           "published": "2026-11-27T19:14:56+00:00",
           "sizeBytes": 18031077,
-          "prerelease": false
-        },
-        {
-          "version": "v0.5.26",
-          "published": "2026-11-27T11:23:04+00:00",
-          "sizeBytes": 17974592,
           "prerelease": false
         }
       ],
@@ -174028,7 +174076,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/Supermedo/wet-recomp",
       "license": "",
-      "stars": 128,
+      "stars": 127,
       "added": "2026-09-21T18:05:48+00:00",
       "updated": "2026-10-05T20:19:04+00:00",
       "colors": [],
@@ -175642,7 +175690,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/Zexyen/Witch-Time",
       "license": "GPL-3.0",
-      "stars": 482,
+      "stars": 485,
       "added": "2026-10-24T20:57:38+00:00",
       "updated": "2026-11-30T13:40:25+00:00",
       "colors": [],
@@ -176179,7 +176227,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/Kendoismebutmaybenot/wondershot",
       "license": "GPL-3.0",
-      "stars": 138,
+      "stars": 141,
       "added": "2026-11-23T23:58:26+00:00",
       "updated": "2026-11-30T16:54:47+00:00",
       "colors": [],
@@ -177606,7 +177654,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/itsbybanshee/wwe2k14-pc",
       "license": "",
-      "stars": 38,
+      "stars": 39,
       "added": "2026-10-16T15:08:29+00:00",
       "updated": "2026-11-05T00:47:12+00:00",
       "colors": [],
@@ -178574,7 +178622,7 @@
       "pick": true,
       "repositoryUrl": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp",
       "license": "MPL-2.0",
-      "stars": 1828,
+      "stars": 1830,
       "added": "2026-10-01T12:28:45+00:00",
       "updated": "2026-11-27T05:17:41+00:00",
       "colors": [
@@ -179245,7 +179293,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/weile10000/xc2-ns2-recomp",
       "license": "GPL-3.0",
-      "stars": 264,
+      "stars": 265,
       "added": "2026-11-16T15:01:20+00:00",
       "updated": "2026-12-01T14:36:15+00:00",
       "colors": [],
@@ -179323,7 +179371,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/AksharDP/xc2-recomp",
       "license": "MIT",
-      "stars": 423,
+      "stars": 425,
       "added": "2026-11-02T14:58:44+00:00",
       "updated": "2026-11-27T01:46:14+00:00",
       "colors": [],
@@ -179479,7 +179527,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/jmars125/xc3-recomp",
       "license": "MIT",
-      "stars": 268,
+      "stars": 269,
       "added": "2026-11-02T19:58:51+00:00",
       "updated": "2026-12-01T12:07:12+00:00",
       "colors": [],
@@ -179631,7 +179679,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/jmars125/xcx-recomp",
       "license": "MIT",
-      "stars": 416,
+      "stars": 417,
       "added": "2026-10-31T20:49:30+00:00",
       "updated": "2026-11-28T19:19:44+00:00",
       "colors": [],
@@ -182263,7 +182311,7 @@
       "pick": true,
       "repositoryUrl": "https://github.com/Zelda64Recomp/Zelda64Recomp",
       "license": "GPL-3.0",
-      "stars": 7787,
+      "stars": 7786,
       "added": "2023-10-23T19:54:50+00:00",
       "updated": "2025-08-27T00:58:35+00:00",
       "colors": [
@@ -183306,7 +183354,7 @@
       "pick": false,
       "repositoryUrl": "https://github.com/Dittobyte/Zonith",
       "license": "MIT",
-      "stars": 17,
+      "stars": 19,
       "added": "2026-10-30T22:10:28+00:00",
       "updated": "2026-11-29T22:52:30+00:00",
       "colors": [],

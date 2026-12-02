@@ -31,6 +31,10 @@
     "firstFailed": "2026-11-23T03:45:52.8209114+00:00",
     "lastError": "no release has an asset matching openhuey-*dcd-windows-x64.zip"
   },
+  "perfect-dark-2": {
+    "firstFailed": "2026-12-02T04:31:03.1296725+00:00",
+    "lastError": "GitHub repository MikeHazeJr/perfect-dark-2 not found"
+  },
   "skullburglar": {
     "firstFailed": "2026-11-29T04:23:48.5086357+00:00",
     "lastError": "no release has an asset matching NOT-A-RELEASE-issue12-test-only-windows.zip"
