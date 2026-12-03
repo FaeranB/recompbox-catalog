@@ -25,7 +25,11 @@ jobs:
     # Generous: if GitHub's hourly API limit runs out, the generator waits for the reset instead of failing.
     timeout-minutes: 360
     steps:
+      # Runs wait for each other, so a queued run starts from the newest main,
+      # not from the commit that triggered it.
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-dotnet@v4
         with:
@@ -61,5 +65,21 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Update catalog"
-          git pull --rebase
+          git fetch origin main
+          if ! git rebase origin/main; then
+            # main moved while this run was generating. The generated files from this run win;
+            # a conflict anywhere else (a hand edit in sources) stops the run instead of guessing.
+            for f in $(git diff --name-only --diff-filter=U); do
+              case "$f" in
+                catalog.json|health.json|maintenance.md|candidates/*)
+                  git checkout --theirs -- "$f"
+                  git add -- "$f" ;;
+                *)
+                  echo "::error::Conflict in $f, which this run doesn't own."
+                  git rebase --abort
+                  exit 1 ;;
+              esac
+            done
+            GIT_EDITOR=true git rebase --continue
+          fi
           git push
