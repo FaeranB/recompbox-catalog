@@ -3,13 +3,13 @@
     "firstFailed": "2026-11-26T04:24:11.9939482+00:00",
     "lastError": "GitHub repository evaa-01/adam not found"
   },
-  "brave-fencer-musashi-decomp-port": {
-    "firstFailed": "2026-11-27T04:24:18.278386+00:00",
-    "lastError": "no release has an asset matching bfm-r48-*-windows-x64.zip"
-  },
   "dkcr-recomp": {
     "firstFailed": "2026-11-30T03:47:45.8415659+00:00",
     "lastError": "GitHub repository williamlavant7-dev/DKCR-Recomp not found"
+  },
+  "extinction": {
+    "firstFailed": "2026-12-03T04:30:11.2608111+00:00",
+    "lastError": "GitHub repository StarlingK/extinction not found"
   },
   "mad-riders-recomp": {
     "firstFailed": "2026-11-27T04:24:18.278386+00:00",
@@ -22,14 +22,6 @@
   "marioparty-recomp": {
     "firstFailed": "2026-12-01T22:55:05.1616404+00:00",
     "lastError": "no release has an asset matching MarioPartySuperstarsRecomp-*-Windows-x64.zip"
-  },
-  "openantigrav": {
-    "firstFailed": "2026-11-23T03:45:52.8209114+00:00",
-    "lastError": "no release has an asset matching OpenAntiGrav-*-*d4-windows-x86_64.zip"
-  },
-  "openhuey": {
-    "firstFailed": "2026-11-23T03:45:52.8209114+00:00",
-    "lastError": "no release has an asset matching openhuey-*dcd-windows-x64.zip"
   },
   "perfect-dark-2": {
     "firstFailed": "2026-12-02T04:31:03.1296725+00:00",
