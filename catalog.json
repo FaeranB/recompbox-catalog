@@ -10551,7 +10551,7 @@
           "adds": "Sharper character portraits in conversations: all 865 frames from BK Reloaded, upscaled 4x.",
           "category": "graphics",
           "sizeBytes": 70118496,
-          "url": "https://github.com/unbrokensoftware/recompbox-mods/releases/download/bk-talking-portraits-1.2.0/bk-hd-talking-portraits-1.2.0.rtz",
+          "url": "https://github.com/FaeranB/recompbox-mods/releases/download/bk-talking-portraits-1.2.0/bk-hd-talking-portraits-1.2.0.rtz",
           "sha256": "02062b2f074618ba87fea997066bf27e0a641af743b03a06c4d5d824c1813f4f",
           "defaultOn": true,
           "required": false,

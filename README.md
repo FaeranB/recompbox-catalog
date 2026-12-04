@@ -110,7 +110,7 @@ Add a JSON file under `sources/community/` and open a pull request. A check runs
   against `sha256` before it's used.
 
 Mods we make ourselves, like the Banjo-Kazooie talking portraits, are released from
-[recompbox-mods](https://github.com/unbrokensoftware/recompbox-mods).
+[recompbox-mods](https://github.com/FaeranB/recompbox-mods).
 
 We list ports and mods that enhance the original game. Total conversions and romhack campaigns are not listed.
 `picks.json` holds the LaunchBox picks.
