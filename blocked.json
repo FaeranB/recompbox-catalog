@@ -1,3 +1,4 @@
 [
-  { "repo": "Wyrelade/DW2-PC", "reason": "Windows Defender blocked its Windows release download as a virus or potentially unwanted software.", "date": "2026-11-22" }
+  { "repo": "Wyrelade/DW2-PC", "reason": "Windows Defender blocked its Windows release download as a virus or potentially unwanted software.", "date": "2026-11-22" },
+  { "repo": "sal063/AC6_recomp", "reason": "GitHub took the repository down for legal reasons (HTTP 451).", "date": "2026-12-04" }
 ]

@@ -518,7 +518,8 @@ internal static partial class Program
                     using var cached = JsonDocument.Parse(File.ReadAllText(key + ".json"));
                     return cached.RootElement.Clone();
                 }
-                if (response.StatusCode == HttpStatusCode.NotFound) return null;
+                // 451: taken down for legal reasons. Like a deleted repo, it is gone, not a failed run.
+                if (response.StatusCode is HttpStatusCode.NotFound or HttpStatusCode.UnavailableForLegalReasons) return null;
                 if (response.IsSuccessStatusCode)
                 {
                     string body = await response.Content.ReadAsStringAsync();
