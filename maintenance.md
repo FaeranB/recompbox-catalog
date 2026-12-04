@@ -1,30 +1,38 @@
 # Catalog upkeep
 
-Written by the catalog job. 2559 ports listed.
+Written by the catalog job. 2557 ports listed.
 
 ## Moved (1)
 
 GitHub reports these repositories moved. The catalog and our source files now use the new address.
 
-- `dbz-bt4-tag-team-decomp`: NauTaro/-Stopped-DBZ-BT4-Tag-Team-Decomp → NauTaro/DBZ-BT4-Tag-Team-Decomp
+- `silent-hill-decomp`: SlickAmogus/silent-hill-decomp → SlickAmogus/sh1pc
 
-## Failing (7)
+## Failing (14)
 
 Stopped working recently. Still listed as last seen, in case it's temporary.
 
-- `dkcr-recomp` (sources/discovered/nintendo-switch.json): GitHub repository williamlavant7-dev/DKCR-Recomp not found. Failing 3 days; still listed, removed after 7.
-- `extinction` (sources/discovered/microsoft-xbox.json): GitHub repository StarlingK/extinction not found. Failing 0 days; still listed, removed after 7.
-- `mad-riders-recomp` (sources/discovered/microsoft-xbox-360.json): GitHub repository Gandalf4212/mad-riders-recomp not found. Failing 6 days; still listed, removed after 7.
-- `marioparty-recomp` (sources/discovered/nintendo-switch.json): no release has an asset matching MarioPartySuperstarsRecomp-*-Windows-x64.zip. Failing 1 days; still listed, removed after 7.
-- `perfect-dark-2` (sources/discovered/nintendo-64.json): GitHub repository MikeHazeJr/perfect-dark-2 not found. Failing 0 days; still listed, removed after 7.
-- `skullburglar` (sources/discovered/microsoft-xbox-360.json): no release has an asset matching NOT-A-RELEASE-issue12-test-only-windows.zip. Failing 4 days; still listed, removed after 7.
-- `zuma-recomp` (sources/discovered/microsoft-xbox-360.json): GitHub repository springah/zuma_recomp not found. Failing 4 days; still listed, removed after 7.
+- `dkcr-recomp` (sources/discovered/nintendo-switch.json): GitHub repository williamlavant7-dev/DKCR-Recomp not found. Failing 4 days; still listed, removed after 7.
+- `extinction` (sources/discovered/microsoft-xbox.json): GitHub repository StarlingK/extinction not found. Failing 1 days; still listed, removed after 7.
+- `gracemeriarecomp` (sources/discovered/microsoft-xbox-360.json): no release has an asset matching GracemeriaRecomp-*-windows-x64.zip. Failing 0 days; still listed, removed after 7.
+- `marioparty-recomp` (sources/discovered/nintendo-switch.json): no release has an asset matching MarioPartySuperstarsRecomp-*-Windows-x64.zip. Failing 2 days; still listed, removed after 7.
+- `pcesplatterhouse-recomp` (sources/discovered/nec-turbografx-16.json): GitHub repository ijezabella/pcesplatterhouse-recomp not found. Failing 0 days; still listed, removed after 7.
+- `perfect-dark-2` (sources/discovered/nintendo-64.json): GitHub repository MikeHazeJr/perfect-dark-2 not found. Failing 2 days; still listed, removed after 7.
+- `rage-racer-pc` (sources/discovered/sony-playstation.json): GitHub repository khasinski/rage-racer-pc not found. Failing 0 days; still listed, removed after 7.
+- `ridge-racer-type-4-pc` (sources/discovered/sony-playstation.json): GitHub repository khasinski/ridge-racer-type-4-pc not found. Failing 0 days; still listed, removed after 7.
+- `s1forever` (sources/discovered/sega-genesis.json): GitHub repository ElspethThePict/S1Forever not found. Failing 0 days; still listed, removed after 7.
+- `saturntaisen` (sources/discovered/sega-saturn.json): GitHub repository MatyMeatBoy/SaturnTaisen not found. Failing 0 days; still listed, removed after 7.
+- `skullburglar` (sources/discovered/microsoft-xbox-360.json): no release has an asset matching NOT-A-RELEASE-issue12-test-only-windows.zip. Failing 5 days; still listed, removed after 7.
+- `tekken6-native-online` (sources/discovered/microsoft-xbox-360.json): GitHub repository Ekspym/Tekken6-native-online not found. Failing 0 days; still listed, removed after 7.
+- `tekken6-recomp` (sources/discovered/microsoft-xbox-360.json): GitHub repository mahmoud-mess/tekken6-recomp not found. Failing 0 days; still listed, removed after 7.
+- `zuma-recomp` (sources/discovered/microsoft-xbox-360.json): GitHub repository springah/zuma_recomp not found. Failing 5 days; still listed, removed after 7.
 
-## Removed (2)
+## Removed (3)
 
 Stopped working for too long and left out of the catalog. Their entries stay, so they return once they work again.
 
 - `adam` (sources/discovered/nintendo-64.json): GitHub repository evaa-01/adam not found. Failing since 2026-11-26; comes back on its own once it works.
+- `mad-riders-recomp` (sources/discovered/microsoft-xbox-360.json): GitHub repository Gandalf4212/mad-riders-recomp not found. Failing since 2026-11-27; comes back on its own once it works.
 - `magiciansquest-recomp` (sources/discovered/nintendo-ds.json): no release has an asset matching MagiciansQuest-Recomp-0.1.0-alpha-windows-x64.zip. Failing since 2026-11-22; comes back on its own once it works.
 
 ## Rejected (1)

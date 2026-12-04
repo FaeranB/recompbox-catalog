@@ -11,6 +11,10 @@
     "firstFailed": "2026-12-03T04:30:11.2608111+00:00",
     "lastError": "GitHub repository StarlingK/extinction not found"
   },
+  "gracemeriarecomp": {
+    "firstFailed": "2026-12-04T17:10:30.7949497+00:00",
+    "lastError": "no release has an asset matching GracemeriaRecomp-*-windows-x64.zip"
+  },
   "mad-riders-recomp": {
     "firstFailed": "2026-11-27T04:24:18.278386+00:00",
     "lastError": "GitHub repository Gandalf4212/mad-riders-recomp not found"
@@ -23,13 +27,41 @@
     "firstFailed": "2026-12-01T22:55:05.1616404+00:00",
     "lastError": "no release has an asset matching MarioPartySuperstarsRecomp-*-Windows-x64.zip"
   },
+  "pcesplatterhouse-recomp": {
+    "firstFailed": "2026-12-04T17:10:30.7949497+00:00",
+    "lastError": "GitHub repository ijezabella/pcesplatterhouse-recomp not found"
+  },
   "perfect-dark-2": {
     "firstFailed": "2026-12-02T04:31:03.1296725+00:00",
     "lastError": "GitHub repository MikeHazeJr/perfect-dark-2 not found"
   },
+  "rage-racer-pc": {
+    "firstFailed": "2026-12-04T17:10:30.7949497+00:00",
+    "lastError": "GitHub repository khasinski/rage-racer-pc not found"
+  },
+  "ridge-racer-type-4-pc": {
+    "firstFailed": "2026-12-04T17:10:30.7949497+00:00",
+    "lastError": "GitHub repository khasinski/ridge-racer-type-4-pc not found"
+  },
+  "s1forever": {
+    "firstFailed": "2026-12-04T17:10:30.7949497+00:00",
+    "lastError": "GitHub repository ElspethThePict/S1Forever not found"
+  },
+  "saturntaisen": {
+    "firstFailed": "2026-12-04T17:10:30.7949497+00:00",
+    "lastError": "GitHub repository MatyMeatBoy/SaturnTaisen not found"
+  },
   "skullburglar": {
     "firstFailed": "2026-11-29T04:23:48.5086357+00:00",
     "lastError": "no release has an asset matching NOT-A-RELEASE-issue12-test-only-windows.zip"
+  },
+  "tekken6-native-online": {
+    "firstFailed": "2026-12-04T17:10:30.7949497+00:00",
+    "lastError": "GitHub repository Ekspym/Tekken6-native-online not found"
+  },
+  "tekken6-recomp": {
+    "firstFailed": "2026-12-04T17:10:30.7949497+00:00",
+    "lastError": "GitHub repository mahmoud-mess/tekken6-recomp not found"
   },
   "zuma-recomp": {
     "firstFailed": "2026-11-29T04:23:48.5086357+00:00",
