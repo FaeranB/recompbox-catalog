@@ -6,16 +6,17 @@ Written by the catalog job. 2557 ports listed.
 
 GitHub reports these repositories moved. The catalog and our source files now use the new address.
 
-- `silent-hill-decomp`: SlickAmogus/silent-hill-decomp → SlickAmogus/sh1pc
+- `project8recomp`: theokyr/Project8Recomp → theokyr/Project8Native
 
-## Failing (14)
+## Failing (15)
 
 Stopped working recently. Still listed as last seen, in case it's temporary.
 
-- `dkcr-recomp` (sources/discovered/nintendo-switch.json): GitHub repository williamlavant7-dev/DKCR-Recomp not found. Failing 4 days; still listed, removed after 7.
+- `dkcr-recomp` (sources/discovered/nintendo-switch.json): GitHub repository williamlavant7-dev/DKCR-Recomp not found. Failing 5 days; still listed, removed after 7.
 - `extinction` (sources/discovered/microsoft-xbox.json): GitHub repository StarlingK/extinction not found. Failing 1 days; still listed, removed after 7.
-- `gracemeriarecomp` (sources/discovered/microsoft-xbox-360.json): no release has an asset matching GracemeriaRecomp-*-windows-x64.zip. Failing 0 days; still listed, removed after 7.
-- `marioparty-recomp` (sources/discovered/nintendo-switch.json): no release has an asset matching MarioPartySuperstarsRecomp-*-Windows-x64.zip. Failing 2 days; still listed, removed after 7.
+- `gracemeriarecomp` (sources/discovered/microsoft-xbox-360.json): GitHub repository Dipshet/GracemeriaRecomp not found. Failing 0 days; still listed, removed after 7.
+- `jojo-eoh-pc-poc` (sources/discovered/sony-playstation-4.json): GitHub repository Mevlock/jojo-eoh-pc-poc not found. Failing 0 days; still listed, removed after 7.
+- `marioparty-recomp` (sources/discovered/nintendo-switch.json): no release has an asset matching MarioPartySuperstarsRecomp-*-Windows-x64.zip. Failing 3 days; still listed, removed after 7.
 - `pcesplatterhouse-recomp` (sources/discovered/nec-turbografx-16.json): GitHub repository ijezabella/pcesplatterhouse-recomp not found. Failing 0 days; still listed, removed after 7.
 - `perfect-dark-2` (sources/discovered/nintendo-64.json): GitHub repository MikeHazeJr/perfect-dark-2 not found. Failing 2 days; still listed, removed after 7.
 - `rage-racer-pc` (sources/discovered/sony-playstation.json): GitHub repository khasinski/rage-racer-pc not found. Failing 0 days; still listed, removed after 7.

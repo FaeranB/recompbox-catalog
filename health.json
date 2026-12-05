@@ -13,7 +13,11 @@
   },
   "gracemeriarecomp": {
     "firstFailed": "2026-12-04T17:10:30.7949497+00:00",
-    "lastError": "no release has an asset matching GracemeriaRecomp-*-windows-x64.zip"
+    "lastError": "GitHub repository Dipshet/GracemeriaRecomp not found"
+  },
+  "jojo-eoh-pc-poc": {
+    "firstFailed": "2026-12-05T04:22:45.4178258+00:00",
+    "lastError": "GitHub repository Mevlock/jojo-eoh-pc-poc not found"
   },
   "mad-riders-recomp": {
     "firstFailed": "2026-11-27T04:24:18.278386+00:00",
