@@ -1,4 +1,8 @@
 {
+  "720-degrees-pc-port": {
+    "firstFailed": "2026-12-06T04:22:37.7878329+00:00",
+    "lastError": "GitHub repository PlasticCog/720_Degrees-PC_Port not found"
+  },
   "adam": {
     "firstFailed": "2026-11-26T04:24:11.9939482+00:00",
     "lastError": "GitHub repository evaa-01/adam not found"
@@ -6,6 +10,10 @@
   "dkcr-recomp": {
     "firstFailed": "2026-11-30T03:47:45.8415659+00:00",
     "lastError": "GitHub repository williamlavant7-dev/DKCR-Recomp not found"
+  },
+  "eragon-ps2-recomp": {
+    "firstFailed": "2026-12-06T04:22:37.7878329+00:00",
+    "lastError": "no release has an asset matching Eragon-windows.zip"
   },
   "extinction": {
     "firstFailed": "2026-12-03T04:30:11.2608111+00:00",
@@ -30,6 +38,14 @@
   "marioparty-recomp": {
     "firstFailed": "2026-12-01T22:55:05.1616404+00:00",
     "lastError": "no release has an asset matching MarioPartySuperstarsRecomp-*-Windows-x64.zip"
+  },
+  "mhgu-relink": {
+    "firstFailed": "2026-12-06T04:22:37.7878329+00:00",
+    "lastError": "GitHub repository MEKCCK/MHGU-Relink not found"
+  },
+  "mk-3d-rollback": {
+    "firstFailed": "2026-12-06T04:22:37.7878329+00:00",
+    "lastError": "no release has an asset matching MK3D-Online-*-windows.zip"
   },
   "pcesplatterhouse-recomp": {
     "firstFailed": "2026-12-04T17:10:30.7949497+00:00",
@@ -66,6 +82,10 @@
   "tekken6-recomp": {
     "firstFailed": "2026-12-04T17:10:30.7949497+00:00",
     "lastError": "GitHub repository mahmoud-mess/tekken6-recomp not found"
+  },
+  "vagrant": {
+    "firstFailed": "2026-12-06T04:22:37.7878329+00:00",
+    "lastError": "no release has an asset matching ProjectVagrant-*-windows-x64.zip"
   },
   "zuma-recomp": {
     "firstFailed": "2026-11-29T04:23:48.5086357+00:00",

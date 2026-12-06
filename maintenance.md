@@ -6,27 +6,32 @@ Written by the catalog job. 2557 ports listed.
 
 GitHub reports these repositories moved. The catalog and our source files now use the new address.
 
-- `project8recomp`: theokyr/Project8Recomp → theokyr/Project8Native
+- `moonengine`: Jonhline/MoonEngine → CastleLine/MoonEngine
 
-## Failing (15)
+## Failing (20)
 
 Stopped working recently. Still listed as last seen, in case it's temporary.
 
-- `dkcr-recomp` (sources/discovered/nintendo-switch.json): GitHub repository williamlavant7-dev/DKCR-Recomp not found. Failing 5 days; still listed, removed after 7.
-- `extinction` (sources/discovered/microsoft-xbox.json): GitHub repository StarlingK/extinction not found. Failing 1 days; still listed, removed after 7.
-- `gracemeriarecomp` (sources/discovered/microsoft-xbox-360.json): GitHub repository Dipshet/GracemeriaRecomp not found. Failing 0 days; still listed, removed after 7.
+- `720-degrees-pc-port` (sources/discovered/arcade.json): GitHub repository PlasticCog/720_Degrees-PC_Port not found. Failing 0 days; still listed, removed after 7.
+- `dkcr-recomp` (sources/discovered/nintendo-switch.json): GitHub repository williamlavant7-dev/DKCR-Recomp not found. Failing 6 days; still listed, removed after 7.
+- `eragon-ps2-recomp` (sources/discovered/sony-playstation-2.json): no release has an asset matching Eragon-windows.zip. Failing 0 days; still listed, removed after 7.
+- `extinction` (sources/discovered/microsoft-xbox.json): GitHub repository StarlingK/extinction not found. Failing 2 days; still listed, removed after 7.
+- `gracemeriarecomp` (sources/discovered/microsoft-xbox-360.json): GitHub repository Dipshet/GracemeriaRecomp not found. Failing 1 days; still listed, removed after 7.
 - `jojo-eoh-pc-poc` (sources/discovered/sony-playstation-4.json): GitHub repository Mevlock/jojo-eoh-pc-poc not found. Failing 0 days; still listed, removed after 7.
-- `marioparty-recomp` (sources/discovered/nintendo-switch.json): no release has an asset matching MarioPartySuperstarsRecomp-*-Windows-x64.zip. Failing 3 days; still listed, removed after 7.
-- `pcesplatterhouse-recomp` (sources/discovered/nec-turbografx-16.json): GitHub repository ijezabella/pcesplatterhouse-recomp not found. Failing 0 days; still listed, removed after 7.
-- `perfect-dark-2` (sources/discovered/nintendo-64.json): GitHub repository MikeHazeJr/perfect-dark-2 not found. Failing 2 days; still listed, removed after 7.
-- `rage-racer-pc` (sources/discovered/sony-playstation.json): GitHub repository khasinski/rage-racer-pc not found. Failing 0 days; still listed, removed after 7.
-- `ridge-racer-type-4-pc` (sources/discovered/sony-playstation.json): GitHub repository khasinski/ridge-racer-type-4-pc not found. Failing 0 days; still listed, removed after 7.
-- `s1forever` (sources/discovered/sega-genesis.json): GitHub repository ElspethThePict/S1Forever not found. Failing 0 days; still listed, removed after 7.
-- `saturntaisen` (sources/discovered/sega-saturn.json): GitHub repository MatyMeatBoy/SaturnTaisen not found. Failing 0 days; still listed, removed after 7.
-- `skullburglar` (sources/discovered/microsoft-xbox-360.json): no release has an asset matching NOT-A-RELEASE-issue12-test-only-windows.zip. Failing 5 days; still listed, removed after 7.
-- `tekken6-native-online` (sources/discovered/microsoft-xbox-360.json): GitHub repository Ekspym/Tekken6-native-online not found. Failing 0 days; still listed, removed after 7.
-- `tekken6-recomp` (sources/discovered/microsoft-xbox-360.json): GitHub repository mahmoud-mess/tekken6-recomp not found. Failing 0 days; still listed, removed after 7.
-- `zuma-recomp` (sources/discovered/microsoft-xbox-360.json): GitHub repository springah/zuma_recomp not found. Failing 5 days; still listed, removed after 7.
+- `marioparty-recomp` (sources/discovered/nintendo-switch.json): no release has an asset matching MarioPartySuperstarsRecomp-*-Windows-x64.zip. Failing 4 days; still listed, removed after 7.
+- `mhgu-relink` (sources/discovered/nintendo-switch.json): GitHub repository MEKCCK/MHGU-Relink not found. Failing 0 days; still listed, removed after 7.
+- `mk-3d-rollback` (sources/discovered/microsoft-xbox.json): no release has an asset matching MK3D-Online-*-windows.zip. Failing 0 days; still listed, removed after 7.
+- `pcesplatterhouse-recomp` (sources/discovered/nec-turbografx-16.json): GitHub repository ijezabella/pcesplatterhouse-recomp not found. Failing 1 days; still listed, removed after 7.
+- `perfect-dark-2` (sources/discovered/nintendo-64.json): GitHub repository MikeHazeJr/perfect-dark-2 not found. Failing 3 days; still listed, removed after 7.
+- `rage-racer-pc` (sources/discovered/sony-playstation.json): GitHub repository khasinski/rage-racer-pc not found. Failing 1 days; still listed, removed after 7.
+- `ridge-racer-type-4-pc` (sources/discovered/sony-playstation.json): GitHub repository khasinski/ridge-racer-type-4-pc not found. Failing 1 days; still listed, removed after 7.
+- `s1forever` (sources/discovered/sega-genesis.json): GitHub repository ElspethThePict/S1Forever not found. Failing 1 days; still listed, removed after 7.
+- `saturntaisen` (sources/discovered/sega-saturn.json): GitHub repository MatyMeatBoy/SaturnTaisen not found. Failing 1 days; still listed, removed after 7.
+- `skullburglar` (sources/discovered/microsoft-xbox-360.json): no release has an asset matching NOT-A-RELEASE-issue12-test-only-windows.zip. Failing 6 days; still listed, removed after 7.
+- `tekken6-native-online` (sources/discovered/microsoft-xbox-360.json): GitHub repository Ekspym/Tekken6-native-online not found. Failing 1 days; still listed, removed after 7.
+- `tekken6-recomp` (sources/discovered/microsoft-xbox-360.json): GitHub repository mahmoud-mess/tekken6-recomp not found. Failing 1 days; still listed, removed after 7.
+- `vagrant` (sources/discovered/sony-playstation.json): no release has an asset matching ProjectVagrant-*-windows-x64.zip. Failing 0 days; still listed, removed after 7.
+- `zuma-recomp` (sources/discovered/microsoft-xbox-360.json): GitHub repository springah/zuma_recomp not found. Failing 6 days; still listed, removed after 7.
 
 ## Removed (3)
 
