@@ -20,6 +20,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -29,6 +33,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -52,6 +62,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -61,6 +75,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -88,6 +108,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -97,6 +121,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -122,6 +152,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -131,6 +165,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -154,6 +194,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -163,6 +207,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -186,6 +236,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -195,6 +249,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -223,6 +283,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -232,6 +296,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -257,6 +327,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -266,6 +340,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -291,6 +371,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -300,6 +384,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -323,6 +413,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -332,6 +426,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -357,6 +457,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -366,6 +470,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -392,6 +502,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -401,6 +515,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -424,6 +544,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -433,6 +557,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -458,6 +588,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -467,6 +601,100 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "doax3-fortune-pc",
+    "name": "DOAX3 Fortune PC",
+    "game": "Dead or Alive Xtreme 3 Fortune",
+    "shortName": "Dead or Alive Xtreme 3 Fortune",
+    "platform": "Sony Playstation 4",
+    "aliases": [
+      "Dead or Alive Xtreme 3"
+    ],
+    "developer": "negroISO",
+    "kind": "port",
+    "description": "Dead or Alive Xtreme 3 Fortune ported to run natively on PC from the PlayStation 4 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/negroISO/doax3-fortune-pc",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "DOAX3-Fortune-Windows-native-x86_64-candidate.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "doax3-scarlet-pc",
+    "name": "DOAX3 Scarlet PC",
+    "game": "Dead or Alive Xtreme 3 Scarlet",
+    "shortName": "Dead or Alive Xtreme 3 Scarlet",
+    "platform": "Sony Playstation 4",
+    "aliases": [
+      "Dead or Alive Xtreme 3"
+    ],
+    "developer": "negroISO",
+    "kind": "port",
+    "description": "Dead or Alive Xtreme 3 Scarlet ported to run natively on PC from the PlayStation 4 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/negroISO/doax3-scarlet-pc",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "DOAX3-Scarlet-Windows-native-x86_64-candidate.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -494,6 +722,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -503,6 +735,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -526,6 +764,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -535,6 +777,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -560,6 +808,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -569,6 +821,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -592,6 +850,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -601,6 +863,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -629,6 +897,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -638,6 +910,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -663,6 +941,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -672,6 +954,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -695,6 +983,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -704,6 +996,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -729,6 +1027,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -738,6 +1040,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -765,6 +1073,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -774,6 +1086,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -799,6 +1117,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -808,6 +1130,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -833,6 +1161,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -842,6 +1174,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -867,6 +1205,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -876,6 +1218,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -901,6 +1249,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -910,6 +1262,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -937,6 +1295,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -946,6 +1308,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -969,6 +1337,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -978,6 +1350,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1001,6 +1379,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1010,6 +1392,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1035,6 +1423,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1044,6 +1436,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1069,6 +1467,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1078,6 +1480,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1101,6 +1509,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1110,6 +1522,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1135,6 +1553,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1144,6 +1566,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1167,6 +1595,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1176,6 +1608,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1199,6 +1637,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1208,6 +1650,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1231,6 +1679,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1240,6 +1692,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1266,6 +1724,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1275,6 +1737,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1300,6 +1768,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1309,6 +1781,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1332,6 +1810,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1341,6 +1823,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1364,6 +1852,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1373,6 +1865,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1396,6 +1894,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1405,6 +1907,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1430,6 +1938,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1439,6 +1951,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1462,6 +1980,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1471,6 +1993,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1496,6 +2024,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1505,6 +2037,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1530,6 +2068,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1539,6 +2081,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1562,6 +2110,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1571,6 +2123,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1596,6 +2154,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1605,6 +2167,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1630,6 +2198,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1639,6 +2211,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1662,6 +2240,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1671,6 +2253,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1696,6 +2284,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1705,6 +2297,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1730,6 +2328,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1739,6 +2341,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1762,6 +2370,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1771,6 +2383,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1794,6 +2412,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1803,6 +2425,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1828,6 +2456,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1837,6 +2469,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1860,6 +2498,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1869,16 +2511,22 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
     "id": "nhl-20-ps4-port",
     "name": "NHL 20 PS4 PORT",
     "game": "EA SPORTS NHL 20",
-    "launchBoxDbId": 193205,
     "shortName": "EA SPORTS NHL 20",
     "platform": "Sony Playstation 4",
     "aliases": [],
+    "launchBoxDbId": 193205,
     "developer": "thegh0sts",
     "kind": "port",
     "description": "EA SPORTS NHL 20 ported to run natively on PC from the PlayStation 4 version.",
@@ -1893,6 +2541,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1902,6 +2554,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1927,6 +2585,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1936,6 +2598,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1959,6 +2627,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1968,6 +2640,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1991,6 +2669,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2000,6 +2682,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2025,6 +2713,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2034,6 +2726,101 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "nightwatchcoop",
+    "name": "NightwatchCoop",
+    "game": "Bloodborne",
+    "shortName": "Bloodborne",
+    "platform": "Sony Playstation 4",
+    "aliases": [
+      "Bloodborne (Nightwatch Co-op)"
+    ],
+    "developer": "vladtepes22",
+    "kind": "port",
+    "description": "Bloodborne ported to run natively on PC from the PlayStation 4 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/vladtepes22/NightwatchCoop",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "NightwatchCoop-*-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "nsd3recomp",
+    "name": "D3 Eternal Recomp",
+    "game": "Diablo III: Reaper of Souls - Ultimate Evil Edition",
+    "shortName": "Diablo III: Reaper of Souls - Ultimate Evil Edition",
+    "platform": "Sony Playstation 4",
+    "aliases": [],
+    "developer": "loremipsum1077",
+    "kind": "port",
+    "description": "Diablo III: Reaper of Souls - Ultimate Evil Edition ported to run natively on PC from the PlayStation 4 version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/loremipsum1077/NSD3Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "NSD3Recomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2059,6 +2846,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2068,6 +2859,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2095,6 +2892,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2104,6 +2905,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2127,6 +2934,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2136,6 +2947,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2161,6 +2978,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2170,6 +2991,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2193,6 +3020,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2202,6 +3033,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2225,6 +3062,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2234,6 +3075,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2257,6 +3104,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2266,6 +3117,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2291,6 +3148,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2300,6 +3161,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2323,6 +3190,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2332,6 +3203,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2358,6 +3235,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2367,6 +3248,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2392,6 +3279,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2401,6 +3292,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2424,6 +3321,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2433,6 +3334,54 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "pt-pc",
+    "name": "Pt Pc",
+    "game": "P.T.",
+    "shortName": "P.T.",
+    "platform": "Sony Playstation 4",
+    "aliases": [],
+    "developer": "ignusloki",
+    "kind": "port",
+    "description": "P.T. ported to run natively on PC from the PlayStation 4 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/ignusloki/pt-pc",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "P.T.PC.Port-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2456,6 +3405,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2465,6 +3418,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2488,6 +3447,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2497,6 +3460,57 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "rygt",
+    "name": "RyGT",
+    "game": "Gran Turismo Sport",
+    "shortName": "Gran Turismo Sport",
+    "platform": "Sony Playstation 4",
+    "aliases": [],
+    "developer": "RyGT-Team",
+    "kind": "port",
+    "description": "Gran Turismo Sport ported to run natively on PC from the PlayStation 4 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/RyGT-Team/RyGT",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "RyGT-2026-11-23.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2523,6 +3537,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2532,6 +3550,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2557,6 +3581,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2566,6 +3594,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2589,6 +3623,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2598,6 +3636,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2623,6 +3667,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2632,6 +3680,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2658,6 +3712,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2667,6 +3725,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2690,6 +3754,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2699,6 +3767,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2724,6 +3798,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2733,6 +3811,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2758,6 +3842,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2767,6 +3855,96 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "skylanderspc",
+    "name": "SkylandersPC",
+    "game": "Skylanders: Trap Team",
+    "shortName": "Skylanders: Trap Team",
+    "platform": "Sony Playstation 4",
+    "aliases": [],
+    "developer": "The-Crow-Den",
+    "kind": "port",
+    "description": "Skylanders: Trap Team ported to run natively on PC from the PlayStation 4 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/The-Crow-Den/SkylandersPC",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SkylandersPC-*-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "srwogmdrecomp",
+    "name": "SRWOGMDRecomp",
+    "game": "Super Robot Wars OG: The Moon Dwellers",
+    "shortName": "Super Robot Wars OG: The Moon Dwellers",
+    "platform": "Sony Playstation 4",
+    "aliases": [],
+    "developer": "Lorentz114514",
+    "kind": "port",
+    "description": "Super Robot Wars OG: The Moon Dwellers ported to run natively on PC from the PlayStation 4 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Lorentz114514/SRWOGMDRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SRWOGMDRecomp-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2790,6 +3968,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2799,6 +3981,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2822,6 +4010,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2831,6 +4023,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2856,6 +4054,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2865,6 +4067,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2890,6 +4098,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2899,6 +4111,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2922,6 +4140,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2931,6 +4153,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2954,6 +4182,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2963,6 +4195,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2986,6 +4224,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2995,6 +4237,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3020,6 +4268,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3029,6 +4281,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3056,6 +4314,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3065,6 +4327,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3088,6 +4356,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3097,6 +4369,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3120,6 +4398,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3129,6 +4411,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3152,6 +4440,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3161,16 +4453,22 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
     "id": "toarumajutsuvirtualon-recomp",
     "name": "ToaruMajutsuVirtualOn Recomp",
     "game": "A Certain Magical Virtual-On M.S.B.S. Ver. 55.55",
-    "launchBoxDbId": 208633,
     "shortName": "A Certain Magical Virtual-On M.S.B.S. Ver. 55.55",
     "platform": "Sony Playstation 4",
     "aliases": [],
+    "launchBoxDbId": 208633,
     "developer": "kitaaaaaa",
     "kind": "port",
     "description": "A Certain Magical Virtual-On M.S.B.S. Ver. 55.55 ported to run natively on PC from the PlayStation 4 version.",
@@ -3185,6 +4483,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3194,6 +4496,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3219,6 +4527,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3228,6 +4540,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3253,6 +4571,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3262,6 +4584,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3285,6 +4613,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3294,6 +4626,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3320,6 +4658,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3329,6 +4671,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3352,6 +4700,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3361,6 +4713,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3386,6 +4744,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3395,6 +4757,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3418,6 +4786,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3427,6 +4799,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3452,6 +4830,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3461,6 +4843,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3487,6 +4875,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3496,6 +4888,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3519,6 +4917,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3528,6 +4930,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3551,6 +4959,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3560,6 +4972,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3583,6 +5001,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3592,6 +5014,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3619,6 +5047,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3628,6 +5060,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   }
 ]

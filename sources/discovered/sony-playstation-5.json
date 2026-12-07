@@ -1,5 +1,51 @@
 [
   {
+    "id": "astroplayroom",
+    "name": "Astro Playroom",
+    "game": "Astro's Playroom",
+    "shortName": "Astro's Playroom",
+    "platform": "Sony Playstation 5",
+    "aliases": [
+      "Astro Bot"
+    ],
+    "developer": "imnotsharingmyname",
+    "kind": "port",
+    "description": "Astro's Playroom ported to run natively on PC from the PlayStation 5 version.",
+    "requirement": "",
+    "features": [
+      "mods"
+    ],
+    "repositoryUrl": "https://github.com/imnotsharingmyname/AstroPlayroom",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "AstroPlayroom-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "dc-ps5",
     "name": "Dead Cells PS5 Native",
     "game": "Dead Cells: Return to Castlevania Edition",
@@ -22,6 +68,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -31,6 +81,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -54,6 +110,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -63,6 +123,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -89,6 +155,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -98,6 +168,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -123,6 +199,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -132,6 +212,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -161,6 +247,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -170,6 +260,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -195,6 +291,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -204,6 +304,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -231,6 +337,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -240,6 +350,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   }
 ]

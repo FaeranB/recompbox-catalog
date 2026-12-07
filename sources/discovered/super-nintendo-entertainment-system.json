@@ -23,6 +23,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -32,6 +36,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -59,6 +69,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -68,6 +82,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -93,6 +113,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -102,6 +126,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -116,6 +146,7 @@
     "description": "The Legend of Zelda: A Link to the Past ported to run natively on PC from the SNES version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/ArgoxDevs/alttp-recomp",
     "license": "",
     "colors": [],
@@ -125,6 +156,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -140,11 +175,15 @@
         "sizeBytes": 1048576
       }
     ],
-    "mods": [],
+    "sourceTypes": [],
     "launchArgs": [
       "{rom}"
     ],
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "ar-recomp",
@@ -170,6 +209,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -179,6 +222,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -202,6 +251,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -211,6 +264,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -225,6 +284,7 @@
     "description": "Illusion of Gaia ported to run natively on PC from the SNES version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/mrOt4/babel-recomp",
     "license": "",
     "colors": [],
@@ -234,6 +294,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -249,12 +313,16 @@
         "sizeBytes": 2097152
       }
     ],
-    "mods": [],
+    "sourceTypes": [],
     "launchArgs": [
       "--rom",
       "{rom}"
     ],
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "beavisandbutthead-recomp",
@@ -277,6 +345,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -286,6 +358,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -300,6 +378,7 @@
     "description": "Blackthorne ported to run natively on PC from the SNES version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/Bentley734/Blackthorne-SNES-Recomp",
     "license": "",
     "colors": [],
@@ -309,6 +388,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -324,12 +407,16 @@
         "sizeBytes": 1048576
       }
     ],
-    "mods": [],
+    "sourceTypes": [],
     "launchArgs": [
       "--rom",
       "{rom}"
     ],
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "bombermanrecomp",
@@ -343,6 +430,7 @@
     "description": "Super Bomberman recompiled from the SNES version into a native PC game.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/elliotttate/BombermanRecomp",
     "license": "",
     "colors": [],
@@ -352,6 +440,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -367,11 +459,15 @@
         "sizeBytes": 524288
       }
     ],
-    "mods": [],
+    "sourceTypes": [],
     "launchArgs": [
       "{rom}"
     ],
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "bttsnesrecomp",
@@ -394,6 +490,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -403,6 +503,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -417,6 +523,7 @@
     "description": "Tiny Toon Adventures: Buster Busts Loose! ported to run natively on PC from the SNES version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/Darhkfox/BusterBustsLoose",
     "license": "",
     "colors": [],
@@ -426,6 +533,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -441,11 +552,15 @@
         "sizeBytes": 1048576
       }
     ],
-    "mods": [],
+    "sourceTypes": [],
     "launchArgs": [
       "{rom}"
     ],
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "civilization-snes-static-recomp",
@@ -468,6 +583,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -477,6 +596,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -502,6 +627,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -511,6 +640,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -534,6 +669,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -543,6 +682,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -569,6 +714,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -578,6 +727,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -594,6 +749,7 @@
     "description": "Tetris Attack ported to run natively on PC from the SNES version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/sirdankz/Dino-Block-Stacker",
     "license": "",
     "colors": [],
@@ -603,6 +759,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -618,12 +778,16 @@
         "sizeBytes": 1048576
       }
     ],
-    "mods": [],
+    "sourceTypes": [],
     "launchArgs": [
       "--rom",
       "{rom}"
     ],
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "dk1snesrecomp",
@@ -646,6 +810,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -655,6 +823,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -678,6 +852,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -687,6 +865,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -710,6 +894,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -719,6 +907,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -733,6 +927,7 @@
     "description": "Donkey Kong Country 3: Dixie Kong's Double Trouble! ported to run natively on PC from the SNES version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/aitorcachero/DKC-3-Recomp",
     "license": "",
     "colors": [],
@@ -742,6 +937,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -757,12 +956,16 @@
         "sizeBytes": 4194304
       }
     ],
-    "mods": [],
+    "sourceTypes": [],
     "launchArgs": [
       "--rom",
       "{rom}"
     ],
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "dkc1recomp",
@@ -788,6 +991,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -797,6 +1004,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -820,6 +1033,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -829,6 +1046,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -854,6 +1077,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -863,6 +1090,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -879,6 +1112,7 @@
     "description": "Doom ported to run natively on PC from the SNES version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/Cacodemontube/DoomSNESRecomp",
     "license": "",
     "colors": [],
@@ -888,6 +1122,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -903,12 +1141,16 @@
         "sizeBytes": 2097152
       }
     ],
-    "mods": [],
+    "sourceTypes": [],
     "launchArgs": [
       "--rom",
       "{rom}"
     ],
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "dream",
@@ -931,6 +1173,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -940,6 +1186,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -963,6 +1215,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -972,6 +1228,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -997,6 +1259,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1006,6 +1272,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1029,6 +1301,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1038,6 +1314,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1063,6 +1345,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1072,6 +1358,54 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "evosearchforedenrecomp",
+    "name": "EVOSearchForEdenRecomp",
+    "game": "E.V.O.: Search for Eden",
+    "shortName": "E.V.O.: Search for Eden",
+    "platform": "Super Nintendo Entertainment System",
+    "aliases": [],
+    "developer": "Zaxaerith",
+    "kind": "port",
+    "description": "E.V.O.: Search for Eden ported to run natively on PC from the SNES version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Zaxaerith/EVOSearchForEdenRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "evosearchforeden-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1098,6 +1432,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1107,6 +1445,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1130,6 +1474,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1139,6 +1487,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1164,6 +1518,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1173,6 +1531,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1198,6 +1562,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1207,6 +1575,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1230,6 +1604,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1239,6 +1617,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1262,6 +1646,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1271,6 +1659,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1294,6 +1688,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1303,6 +1701,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1326,6 +1730,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1335,6 +1743,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1353,6 +1767,7 @@
     "features": [
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/craigshaw/FZeroRecomp",
     "license": "",
     "colors": [],
@@ -1362,6 +1777,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1377,11 +1796,57 @@
         "sizeBytes": 524288
       }
     ],
-    "mods": [],
+    "sourceTypes": [],
     "launchArgs": [
       "{rom}"
     ],
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "ganpururecomp",
+    "name": "ganpururecomp",
+    "game": "Ganpuru: Gunman's Proof",
+    "shortName": "Ganpuru: Gunman's Proof",
+    "platform": "Super Nintendo Entertainment System",
+    "aliases": [],
+    "developer": "NineKain",
+    "kind": "port",
+    "description": "Ganpuru: Gunman's Proof ported to run natively on PC from the SNES version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/NineKain/ganpururecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "GunmansProof-*-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "gogoackman1recomp",
@@ -1409,6 +1874,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1418,6 +1887,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1441,6 +1916,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1450,6 +1929,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1478,6 +1963,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1487,6 +1976,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1503,6 +1998,7 @@
     "description": "Hagane: The Final Conflict ported to run natively on PC from the SNES version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/guimaraf/haga-sn-recomp",
     "license": "",
     "colors": [],
@@ -1512,6 +2008,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1527,12 +2027,16 @@
         "sizeBytes": 2097152
       }
     ],
-    "mods": [],
+    "sourceTypes": [],
     "launchArgs": [
       "--rom",
       "{rom}"
     ],
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "harvestmoonsnesdecomp",
@@ -1548,6 +2052,7 @@
     "description": "Harvest Moon ported to run natively on PC from the SNES version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/RodoLy/HarvestMoonSnesDecomp",
     "license": "",
     "colors": [],
@@ -1557,6 +2062,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1572,8 +2081,13 @@
         "sizeBytes": 2097152
       }
     ],
-    "mods": [],
-    "verified": true
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "illusion-recomp",
@@ -1596,6 +2110,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1605,6 +2123,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1628,6 +2152,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1637,6 +2165,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1660,6 +2194,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1669,6 +2207,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1692,6 +2236,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1701,6 +2249,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1724,6 +2278,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1733,6 +2291,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1747,6 +2311,7 @@
     "description": "Kirby's Dream Land 3 ported to run natively on PC from the SNES version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/marciliofilho/KirbysDreamLand3Recomp",
     "license": "",
     "colors": [],
@@ -1756,6 +2321,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1771,12 +2340,16 @@
         "sizeBytes": 4194304
       }
     ],
-    "mods": [],
+    "sourceTypes": [],
     "launchArgs": [
       "--rom",
       "{rom}"
     ],
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "kirbysuperstarpc",
@@ -1801,6 +2374,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1810,6 +2387,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1824,6 +2407,7 @@
     "description": "Krusty's Super Fun House ported to run natively on PC from the SNES version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/Bentley734/Krustys-Super-Fun-House-PC-Port",
     "license": "",
     "colors": [],
@@ -1833,6 +2417,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1848,12 +2436,16 @@
         "sizeBytes": 524288
       }
     ],
-    "mods": [],
+    "sourceTypes": [],
     "launchArgs": [
       "--rom",
       "{rom}"
     ],
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "ksssnesrecomp",
@@ -1876,6 +2468,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1885,6 +2481,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1901,6 +2503,7 @@
     "features": [
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/rages4calm/LagoonSNESRecomp",
     "license": "",
     "colors": [],
@@ -1910,6 +2513,10 @@
     "executable": "game/LagoonSNESRecomp.exe",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1925,12 +2532,16 @@
         "sizeBytes": 1048576
       }
     ],
-    "mods": [],
+    "sourceTypes": [],
     "launchArgs": [
       "--rom",
       "{rom}"
     ],
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "looney-tunes-b-ball-recomp",
@@ -1956,6 +2567,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1965,6 +2580,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1988,6 +2609,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1997,6 +2622,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2020,6 +2651,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2029,6 +2664,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2043,6 +2684,7 @@
     "description": "Lufia II: Rise of the Sinistrals recompiled from the SNES version into a native PC game.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/Cellenseres/Lufia2SNESRecomp",
     "license": "",
     "colors": [],
@@ -2052,6 +2694,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2067,11 +2713,15 @@
         "sizeBytes": 2621440
       }
     ],
-    "mods": [],
+    "sourceTypes": [],
     "launchArgs": [
       "{rom}"
     ],
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "magicalpopnrecomp",
@@ -2094,6 +2744,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2103,6 +2757,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2126,6 +2786,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2135,6 +2799,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2151,6 +2821,7 @@
     "features": [
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/Bentley734/Mario-All-Stars-World-Recomp",
     "license": "",
     "colors": [],
@@ -2160,6 +2831,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2175,12 +2850,16 @@
         "sizeBytes": 2621440
       }
     ],
-    "mods": [],
+    "sourceTypes": [],
     "launchArgs": [
       "--rom",
       "{rom}"
     ],
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "mario-all-stars-world-split-recomp",
@@ -2203,6 +2882,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2212,6 +2895,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2226,6 +2915,7 @@
     "description": "Mega Man 7 ported to run natively on PC from the SNES version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/omegakatana92/Mega-Man-7-Recomp",
     "license": "",
     "colors": [],
@@ -2235,6 +2925,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2250,12 +2944,16 @@
         "sizeBytes": 2097152
       }
     ],
-    "mods": [],
+    "sourceTypes": [],
     "launchArgs": [
       "--rom",
       "{rom}"
     ],
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "megaman7-recomp",
@@ -2278,6 +2976,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2287,6 +2989,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2304,6 +3012,7 @@
       "mods",
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/mstan/MegaManX2Recomp",
     "license": "",
     "colors": [],
@@ -2313,6 +3022,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2328,12 +3041,16 @@
         "sizeBytes": 1572864
       }
     ],
-    "mods": [],
+    "sourceTypes": [],
     "launchArgs": [
       "--rom",
       "{rom}"
     ],
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "megamanx3snesrecomp",
@@ -2349,6 +3066,7 @@
     "description": "Mega Man X3 recompiled from the SNES version into a native PC game.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/mstan/MegamanX3SNESRecomp",
     "license": "",
     "colors": [],
@@ -2358,6 +3076,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2373,12 +3095,16 @@
         "sizeBytes": 2097152
       }
     ],
-    "mods": [],
+    "sourceTypes": [],
     "launchArgs": [
       "--rom",
       "{rom}"
     ],
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "megamanxsnesrecomp",
@@ -2396,6 +3122,7 @@
       "online",
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/mstan/MegaManXSNESRecomp",
     "license": "",
     "colors": [],
@@ -2405,6 +3132,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2420,12 +3151,16 @@
         "sizeBytes": 1572864
       }
     ],
-    "mods": [],
+    "sourceTypes": [],
     "launchArgs": [
       "--rom",
       "{rom}"
     ],
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "mighty-morphin-power-rangers-the-movie-recomp",
@@ -2448,6 +3183,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2457,6 +3196,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2483,6 +3228,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2492,6 +3241,56 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "parodius-recomp",
+    "name": "Parodius Recomp",
+    "game": "Jikkyou Oshaberi Parodius",
+    "shortName": "Jikkyou Oshaberi Parodius",
+    "platform": "Super Nintendo Entertainment System",
+    "aliases": [
+      "Jikkyou Oshaberi Parodius (Parodius Recomp)"
+    ],
+    "developer": "parodius-project",
+    "kind": "port",
+    "description": "Jikkyou Oshaberi Parodius ported to run natively on PC from the SNES version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/parodius-project/parodius-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "JikkyouOshaberiParodiusRecomp-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2517,6 +3316,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2526,6 +3329,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2549,6 +3358,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2558,6 +3371,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2572,6 +3391,7 @@
     "description": "Uniracers recompiled from the SNES version into a native PC game.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/fselich/redcomp-dream",
     "license": "",
     "colors": [],
@@ -2581,6 +3401,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2596,12 +3420,16 @@
         "sizeBytes": 2097152
       }
     ],
-    "mods": [],
+    "sourceTypes": [],
     "launchArgs": [
       "--rom",
       "{rom}"
     ],
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "relic-of-the-past",
@@ -2624,6 +3452,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2633,6 +3465,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2647,6 +3485,7 @@
     "description": "Rock n' Roll Racing ported to run natively on PC from the SNES version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/Cris9870/rock-and-roll-racing-pc",
     "license": "",
     "colors": [],
@@ -2656,6 +3495,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2671,12 +3514,16 @@
         "sizeBytes": 1048576
       }
     ],
-    "mods": [],
+    "sourceTypes": [],
     "launchArgs": [
       "--rom",
       "{rom}"
     ],
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "rock-n-roll-racing-snes-static-recomp",
@@ -2699,6 +3546,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2708,6 +3559,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2731,6 +3588,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2740,6 +3601,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2763,6 +3630,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2772,6 +3643,54 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "secret-of-the-stars-companion",
+    "name": "Secret of the Stars Companion",
+    "game": "Secret of the Stars",
+    "shortName": "Secret of the Stars",
+    "platform": "Super Nintendo Entertainment System",
+    "aliases": [],
+    "developer": "rages4calm",
+    "kind": "port",
+    "description": "Secret of the Stars ported to run natively on PC from the SNES version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/rages4calm/secret-of-the-stars-companion",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "secret-of-the-stars-companion-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2795,6 +3714,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2804,6 +3727,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2827,6 +3756,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2836,6 +3769,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2859,6 +3798,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2868,6 +3811,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2891,6 +3840,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2900,6 +3853,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2923,6 +3882,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2932,6 +3895,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2955,6 +3924,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2964,6 +3937,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2990,6 +3969,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2999,6 +3982,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3013,6 +4002,7 @@
     "description": "Star Fox recompiled from the SNES version into a native PC game.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/mstan/StarFoxSNESRecomp",
     "license": "",
     "colors": [],
@@ -3022,6 +4012,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3037,12 +4031,16 @@
         "sizeBytes": 1048576
       }
     ],
-    "mods": [],
+    "sourceTypes": [],
     "launchArgs": [
       "--rom",
       "{rom}"
     ],
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "strike-gunner-stg-recomp",
@@ -3065,6 +4063,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3074,6 +4076,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3100,6 +4108,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3109,6 +4121,56 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "sunset-riders-recomp",
+    "name": "Sunset Riders Recomp",
+    "game": "Sunset Riders",
+    "shortName": "Sunset Riders",
+    "platform": "Super Nintendo Entertainment System",
+    "aliases": [
+      "Sunset Riders (sunset-riders-recomp)"
+    ],
+    "developer": "diogozarpelo",
+    "kind": "port",
+    "description": "Sunset Riders ported to run natively on PC from the SNES version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/diogozarpelo/sunset-riders-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "sunsetriders-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3132,6 +4194,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3141,6 +4207,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3164,6 +4236,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3173,6 +4249,98 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "superb-hunch-out",
+    "name": "Superb Hunch Out",
+    "game": "Super Punch-Out!!",
+    "shortName": "Super Punch-Out!!",
+    "platform": "Super Nintendo Entertainment System",
+    "aliases": [
+      "Super Punch-Out!! (Superb Hunch Out)"
+    ],
+    "developer": "bwasilewski",
+    "kind": "port",
+    "description": "Super Punch-Out!! ported to run natively on PC from the SNES version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/bwasilewski/superb-hunch-out",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "superb-hunch-out-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "superbomberman2recomp",
+    "name": "SuperBomberman2Recomp",
+    "game": "Super Bomberman 2",
+    "shortName": "Super Bomberman 2",
+    "platform": "Super Nintendo Entertainment System",
+    "aliases": [],
+    "developer": "Zaxaerith",
+    "kind": "port",
+    "description": "Super Bomberman 2 ported to run natively on PC from the SNES version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Zaxaerith/SuperBomberman2Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SuperBomberman2Recomp-windows-x64-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3199,6 +4367,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3208,6 +4380,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3231,6 +4409,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3240,6 +4422,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3263,6 +4451,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3272,6 +4464,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3297,6 +4495,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3306,6 +4508,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3323,6 +4531,7 @@
       "mods",
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/mstan/SuperMarioRPGRecomp",
     "license": "",
     "colors": [],
@@ -3332,6 +4541,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3347,11 +4560,15 @@
         "sizeBytes": 4194304
       }
     ],
-    "mods": [],
+    "sourceTypes": [],
     "launchArgs": [
       "{rom}"
     ],
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "supermarioworld2yoshisislandrecomp",
@@ -3376,6 +4593,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3385,6 +4606,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3411,6 +4638,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3420,6 +4651,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3443,6 +4680,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3452,6 +4693,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3475,6 +4722,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3484,6 +4735,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3510,6 +4767,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3519,6 +4780,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3533,6 +4800,7 @@
     "description": "Super Punch-Out!! recompiled from the SNES version into a native PC game.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/TanookiStudios/SuperPunchOutRecomp",
     "license": "",
     "colors": [],
@@ -3542,6 +4810,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3557,21 +4829,25 @@
         "sizeBytes": 2097152
       }
     ],
-    "mods": [],
+    "sourceTypes": [],
     "launchArgs": [
       "--rom",
       "{rom}"
     ],
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "superryuworld1-recomp",
     "name": "Super Ryu World 1 — Native PC Port (Recomp tooling)",
     "game": "Super Ryu World 1",
-    "launchBoxDbId": 164406,
     "shortName": "Super Ryu World 1",
     "platform": "Super Nintendo Entertainment System",
     "aliases": [],
+    "launchBoxDbId": 164406,
     "developer": "rac08241988",
     "kind": "port",
     "description": "Super Ryu World 1 ported to run natively on PC from the SNES version.",
@@ -3586,6 +4862,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3595,6 +4875,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3618,6 +4904,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3627,6 +4917,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3650,6 +4946,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3659,6 +4959,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3673,6 +4979,7 @@
     "description": "The Lion King ported to run natively on PC from the SNES version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/kinduff/TLKRecomp",
     "license": "",
     "colors": [],
@@ -3682,6 +4989,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3697,12 +5008,16 @@
         "sizeBytes": 3145728
       }
     ],
-    "mods": [],
+    "sourceTypes": [],
     "launchArgs": [
       "--rom",
       "{rom}"
     ],
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "top-gear-snes-static-recomp",
@@ -3725,6 +5040,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3734,6 +5053,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3760,6 +5085,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3769,6 +5098,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3794,6 +5129,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3803,6 +5142,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3826,6 +5171,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3835,6 +5184,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3858,6 +5213,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3867,6 +5226,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3881,6 +5246,7 @@
     "description": "Uniracers ported to run natively on PC from the SNES version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/baldosa/uniracers-recomp",
     "license": "",
     "colors": [],
@@ -3890,6 +5256,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3905,12 +5275,16 @@
         "sizeBytes": 2097152
       }
     ],
-    "mods": [],
+    "sourceTypes": [],
     "launchArgs": [
       "--rom",
       "{rom}"
     ],
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "urbanrecomp",
@@ -3926,6 +5300,7 @@
     "description": "SimCity ported to run natively on PC from the SNES version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/blackerking/UrbanRecomp",
     "license": "",
     "colors": [],
@@ -3935,6 +5310,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3950,11 +5329,15 @@
         "sizeBytes": 524288
       }
     ],
-    "mods": [],
+    "sourceTypes": [],
     "launchArgs": [
       "{rom}"
     ],
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "urbanstrike-recomp",
@@ -3977,6 +5360,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3986,6 +5373,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4002,6 +5395,7 @@
     "description": "Marvel Super Heroes in War of the Gems ported to run natively on PC from the SNES version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/VrilDox-Coluan/WarOfTheGemsRecomp",
     "license": "",
     "colors": [],
@@ -4011,6 +5405,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4026,12 +5424,16 @@
         "sizeBytes": 2097152
       }
     ],
-    "mods": [],
+    "sourceTypes": [],
     "launchArgs": [
       "--rom",
       "{rom}"
     ],
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "waynesworld-recomp",
@@ -4054,6 +5456,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4063,6 +5469,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4086,6 +5498,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4095,6 +5511,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4111,6 +5533,7 @@
     "description": "X-Men: Mutant Apocalypse ported to run natively on PC from the SNES version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/VrilDox-Coluan/XMenMutantApocalypseRecomp",
     "license": "",
     "colors": [],
@@ -4120,6 +5543,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4135,12 +5562,16 @@
         "sizeBytes": 2097152
       }
     ],
-    "mods": [],
+    "sourceTypes": [],
     "launchArgs": [
       "--rom",
       "{rom}"
     ],
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "yo-island-snes-recomp",
@@ -4163,6 +5594,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4172,6 +5607,56 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "ys-iii-recomp",
+    "name": "Ys III Recomp",
+    "game": "Ys III: Wanderers from Ys",
+    "shortName": "Ys III: Wanderers from Ys",
+    "platform": "Super Nintendo Entertainment System",
+    "aliases": [
+      "Ys III: Wanderers from Ys (Ys III Recomp)"
+    ],
+    "developer": "aitorcachero",
+    "kind": "port",
+    "description": "Ys III: Wanderers from Ys ported to run natively on PC from the SNES version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/aitorcachero/Ys-III-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Ys_III_Recompiled_*_Windows_x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4197,6 +5682,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4206,6 +5695,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4231,6 +5726,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4240,6 +5739,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4256,6 +5761,7 @@
     "features": [
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/mstan/ZeldaAlttPSNESRecomp",
     "license": "",
     "colors": [],
@@ -4265,6 +5771,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4280,12 +5790,16 @@
         "sizeBytes": 1048576
       }
     ],
-    "mods": [],
+    "sourceTypes": [],
     "launchArgs": [
       "--rom",
       "{rom}"
     ],
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "zombies-ate-my-neighbors-ultrawide",
@@ -4311,6 +5825,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4320,6 +5838,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   }
 ]

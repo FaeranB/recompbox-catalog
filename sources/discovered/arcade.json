@@ -11,6 +11,7 @@
     "description": "1944: The Loop Master ported to run natively on PC from the Arcade version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/omegakatana92/1944-The-Loop-Master-Recomp",
     "license": "",
     "colors": [],
@@ -20,6 +21,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -29,16 +34,18 @@
       }
     ],
     "roms": [],
-    "mods": [],
+    "sourceTypes": [
+      ".zip"
+    ],
     "launchArgs": [
       "--rom",
       "{source}"
     ],
-    "sourceTypes": [
-      ".zip"
-    ],
-    "verified": true,
-    "parentSet": "1944.zip"
+    "sourceFile": "",
+    "parentSet": "1944.zip",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "720-degrees-pc-port",
@@ -52,6 +59,7 @@
     "description": "720 Degrees ported to run natively on PC from the Arcade version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/PlasticCog/720_Degrees-PC_Port",
     "license": "",
     "colors": [],
@@ -61,6 +69,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -70,12 +82,15 @@
       }
     ],
     "roms": [],
-    "mods": [],
-    "sourceFile": "9.zip",
     "sourceTypes": [
       ".zip"
     ],
-    "verified": true
+    "launchArgs": [],
+    "sourceFile": "9.zip",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "afterburner2-recomp",
@@ -89,6 +104,7 @@
     "description": "After Burner II ported to run natively on PC from the Arcade version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/duduke/AfterBurner2-Recomp",
     "license": "",
     "colors": [],
@@ -98,6 +114,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -107,12 +127,15 @@
       }
     ],
     "roms": [],
-    "mods": [],
-    "sourceFile": "roms/aburner2.zip",
     "sourceTypes": [
       ".zip"
     ],
-    "verified": true
+    "launchArgs": [],
+    "sourceFile": "roms/aburner2.zip",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "alien-vs-predator-arcade-recomp",
@@ -128,6 +151,7 @@
     "description": "Alien vs. Predator ported to run natively on PC from the Arcade version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/omegakatana92/Alien-vs-Predator-arcade-Recomp-",
     "license": "",
     "colors": [],
@@ -137,6 +161,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -146,16 +174,18 @@
       }
     ],
     "roms": [],
-    "mods": [],
+    "sourceTypes": [
+      ".zip"
+    ],
     "launchArgs": [
       "--rom",
       "{source}"
     ],
-    "sourceTypes": [
-      ".zip"
-    ],
-    "verified": true,
-    "parentSet": "avsp.zip"
+    "sourceFile": "",
+    "parentSet": "avsp.zip",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "almazproud-metal-slug-x-recomp",
@@ -180,6 +210,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -189,6 +223,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -214,6 +254,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -223,6 +267,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -237,6 +287,7 @@
     "description": "Armored Warriors ported to run natively on PC from the Arcade version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/omegakatana92/Armored-Warriors-Recomp-",
     "license": "",
     "colors": [],
@@ -246,6 +297,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -255,16 +310,18 @@
       }
     ],
     "roms": [],
-    "mods": [],
+    "sourceTypes": [
+      ".zip"
+    ],
     "launchArgs": [
       "--rom",
       "{source}"
     ],
-    "sourceTypes": [
-      ".zip"
-    ],
-    "verified": true,
-    "parentSet": "armwar.zip"
+    "sourceFile": "",
+    "parentSet": "armwar.zip",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "atari-star-wars-arcade-recomp-edition",
@@ -287,6 +344,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -296,6 +357,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -319,6 +386,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -328,6 +399,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -351,6 +428,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -360,6 +441,54 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "cadillacs-and-dinosaurs-recomp",
+    "name": "Cadillacs And Dinosaurs Recomp",
+    "game": "Cadillacs and Dinosaurs",
+    "shortName": "Cadillacs and Dinosaurs",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "omegakatana92",
+    "kind": "port",
+    "description": "Cadillacs and Dinosaurs ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/omegakatana92/Cadillacs-and-Dinosaurs-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Cadillacs-and-Dinosaurs-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -383,6 +512,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -392,6 +525,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -415,6 +554,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -424,6 +567,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -447,6 +596,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -456,6 +609,96 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "castlevania-grimoire-of-souls-recomp",
+    "name": "Castlevania: Grimoire of Souls Recomp",
+    "game": "Castlevania: Grimoire of Souls",
+    "shortName": "Castlevania: Grimoire of Souls",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "BLSNCVS",
+    "kind": "recomp",
+    "description": "Castlevania: Grimoire of Souls recompiled from the Arcade version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/BLSNCVS/Castlevania-Grimoire-of-Souls-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "GoSRecomp-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "chihiro-recomp",
+    "name": "Chihiro Recomp",
+    "game": "Virtua Cop 3",
+    "shortName": "Virtua Cop 3",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "lialan",
+    "kind": "port",
+    "description": "Virtua Cop 3 ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/lialan/chihiro-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "VC3Recomp-*-Windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -481,6 +724,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -490,6 +737,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -518,6 +771,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -527,6 +784,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -541,6 +804,7 @@
     "description": "Cybattler ported to run natively on PC from the Arcade version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/omegakatana92/Cybattler-Recomp",
     "license": "",
     "colors": [],
@@ -550,6 +814,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -559,12 +827,15 @@
       }
     ],
     "roms": [],
-    "mods": [],
-    "sourceFile": "cybattlr.zip",
     "sourceTypes": [
       ".zip"
     ],
-    "verified": true
+    "launchArgs": [],
+    "sourceFile": "cybattlr.zip",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "cyberbots-full-metal-madness-recomp",
@@ -578,6 +849,7 @@
     "description": "Cyberbots: Fullmetal Madness ported to run natively on PC from the Arcade version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/omegakatana92/Cyberbots-Full-Metal-Madness-Recomp",
     "license": "",
     "colors": [],
@@ -587,6 +859,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -596,16 +872,18 @@
       }
     ],
     "roms": [],
-    "mods": [],
+    "sourceTypes": [
+      ".zip"
+    ],
     "launchArgs": [
       "--rom",
       "{source}"
     ],
-    "sourceTypes": [
-      ".zip"
-    ],
-    "verified": true,
-    "parentSet": "cybots.zip"
+    "sourceFile": "",
+    "parentSet": "cybots.zip",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "cyvern-the-dragon-weapons",
@@ -619,6 +897,7 @@
     "description": "Cyvern: The Dragon Weapons ported to run natively on PC from the Arcade version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/omegakatana92/cyvern-the-dragon-weapons",
     "license": "",
     "colors": [],
@@ -628,6 +907,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -637,12 +920,15 @@
       }
     ],
     "roms": [],
-    "mods": [],
-    "sourceFile": "cyvern.zip",
     "sourceTypes": [
       ".zip"
     ],
-    "verified": true
+    "launchArgs": [],
+    "sourceFile": "cyvern.zip",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "darius-gaiden-recomp",
@@ -667,6 +953,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -676,6 +966,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -692,6 +988,7 @@
     "description": "Darkstalkers: The Night Warriors ported to run natively on PC from the Arcade version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/omegakatana92/Darkstalkers-Recomp",
     "license": "",
     "colors": [],
@@ -701,6 +998,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -710,16 +1011,18 @@
       }
     ],
     "roms": [],
-    "mods": [],
+    "sourceTypes": [
+      ".zip"
+    ],
     "launchArgs": [
       "--rom",
       "{source}"
     ],
-    "sourceTypes": [
-      ".zip"
-    ],
-    "verified": true,
-    "parentSet": "dstlk.zip"
+    "sourceFile": "",
+    "parentSet": "dstlk.zip",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "daytonausa2",
@@ -745,6 +1048,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -754,6 +1061,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -779,6 +1092,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -788,6 +1105,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -813,6 +1136,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -822,6 +1149,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -847,6 +1180,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -856,6 +1193,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -881,6 +1224,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -890,6 +1237,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -915,6 +1268,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -924,6 +1281,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -949,6 +1312,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -958,6 +1325,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -974,6 +1347,7 @@
     "features": [
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/TekRantGaming/digdug-native",
     "license": "",
     "colors": [],
@@ -983,6 +1357,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -992,12 +1370,15 @@
       }
     ],
     "roms": [],
-    "mods": [],
-    "sourceFile": "digdug.zip",
     "sourceTypes": [
       ".zip"
     ],
-    "verified": true
+    "launchArgs": [],
+    "sourceFile": "digdug.zip",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "dodonpachi-dai-ou-jou-recomp-including-black-label",
@@ -1022,6 +1403,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1031,6 +1416,54 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "dodonpachi-daifukkatsu-recomp",
+    "name": "DoDonPachi DaiFukkatsu Recomp",
+    "game": "DoDonPachi Dai-Fukkatsu",
+    "shortName": "DoDonPachi Dai-Fukkatsu",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "omegakatana92",
+    "kind": "port",
+    "description": "DoDonPachi Dai-Fukkatsu ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/omegakatana92/DoDonPachi-DaiFukkatsu-Recomp-",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "DFKRecomp-Windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1045,6 +1478,7 @@
     "description": "DoDonPachi ported to run natively on PC from the Arcade version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/omegakatana92/Dodonpachi-Recomp",
     "license": "",
     "colors": [],
@@ -1054,6 +1488,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1063,12 +1501,15 @@
       }
     ],
     "roms": [],
-    "mods": [],
-    "sourceFile": "ddonpach.zip",
     "sourceTypes": [
       ".zip"
     ],
-    "verified": true
+    "launchArgs": [],
+    "sourceFile": "ddonpach.zip",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "donpachi-recomp",
@@ -1091,6 +1532,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1100,6 +1545,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1123,6 +1574,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1132,6 +1587,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1155,6 +1616,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1164,6 +1629,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1178,6 +1649,7 @@
     "description": "Dungeons & Dragons: Shadow over Mystara ported to run natively on PC from the Arcade version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/omegakatana92/Dungeons-and-Dragons-Shadow-over-Mystara-Recomp",
     "license": "",
     "colors": [],
@@ -1187,6 +1659,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1196,16 +1672,18 @@
       }
     ],
     "roms": [],
-    "mods": [],
+    "sourceTypes": [
+      ".zip"
+    ],
     "launchArgs": [
       "--rom",
       "{source}"
     ],
-    "sourceTypes": [
-      ".zip"
-    ],
-    "verified": true,
-    "parentSet": "ddsom.zip"
+    "sourceFile": "",
+    "parentSet": "ddsom.zip",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "dungeons-and-dragons-tower-of-doom-recomp",
@@ -1219,6 +1697,7 @@
     "description": "Dungeons & Dragons: Tower of Doom ported to run natively on PC from the Arcade version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/omegakatana92/Dungeons-and-Dragons-Tower-of-Doom-Recomp",
     "license": "",
     "colors": [],
@@ -1228,6 +1707,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1237,16 +1720,18 @@
       }
     ],
     "roms": [],
-    "mods": [],
+    "sourceTypes": [
+      ".zip"
+    ],
     "launchArgs": [
       "--rom",
       "{source}"
     ],
-    "sourceTypes": [
-      ".zip"
-    ],
-    "verified": true,
-    "parentSet": "ddtod.zip"
+    "sourceFile": "",
+    "parentSet": "ddtod.zip",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "emergency-call-ambulance-recomp",
@@ -1269,6 +1754,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1278,6 +1767,54 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "espgaluda-ii-and-ibara-recomp",
+    "name": "Espgaluda II And Ibara Recomp",
+    "game": "Espgaluda II",
+    "shortName": "Espgaluda II",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "omegakatana92",
+    "kind": "port",
+    "description": "Espgaluda II ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/omegakatana92/Espgaluda-II-and-Ibara-Recomp-",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "EspIbaraRecomp-Windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1294,6 +1831,7 @@
     "description": "ESP Ra.De. ported to run natively on PC from the Arcade version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/omegakatana92/Esprade-recomp",
     "license": "",
     "colors": [],
@@ -1303,6 +1841,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1312,12 +1854,15 @@
       }
     ],
     "roms": [],
-    "mods": [],
-    "sourceFile": "esprade.zip",
     "sourceTypes": [
       ".zip"
     ],
-    "verified": true
+    "launchArgs": [],
+    "sourceFile": "esprade.zip",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "fatal-fury-3-recomp",
@@ -1342,6 +1887,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1351,6 +1900,54 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "gaia-crusaders-recomp",
+    "name": "Gaia Crusaders Recomp",
+    "game": "Gaia Crusaders",
+    "shortName": "Gaia Crusaders",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "omegakatana92",
+    "kind": "port",
+    "description": "Gaia Crusaders ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/omegakatana92/Gaia-Crusaders-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "GaiaCrusaders-Windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1374,6 +1971,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1383,6 +1984,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1397,6 +2004,7 @@
     "description": "Giga Wing ported to run natively on PC from the Arcade version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/omegakatana92/Gigawing-Recomp-",
     "license": "",
     "colors": [],
@@ -1406,6 +2014,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1415,15 +2027,18 @@
       }
     ],
     "roms": [],
-    "mods": [],
+    "sourceTypes": [
+      ".zip"
+    ],
     "launchArgs": [
       "--rom",
       "{source}"
     ],
-    "sourceTypes": [
-      ".zip"
-    ],
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "golden-axe-the-revenge-of-death-adder-recomp",
@@ -1437,6 +2052,7 @@
     "description": "Golden Axe: The Revenge of Death Adder ported to run natively on PC from the Arcade version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/omegakatana92/golden-axe-the-revenge-of-death-adder-Recomp",
     "license": "",
     "colors": [],
@@ -1446,6 +2062,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1455,13 +2075,15 @@
       }
     ],
     "roms": [],
-    "mods": [],
-    "sourceFile": "ga2.zip",
-    "parentSet": "ga2.zip",
     "sourceTypes": [
       ".zip"
     ],
-    "verified": true
+    "launchArgs": [],
+    "sourceFile": "ga2.zip",
+    "parentSet": "ga2.zip",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "golgo13",
@@ -1486,6 +2108,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1495,6 +2121,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1520,6 +2152,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1529,6 +2165,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1554,6 +2196,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1563,6 +2209,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1586,6 +2238,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1595,6 +2251,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1620,6 +2282,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1629,6 +2295,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1654,6 +2326,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1663,6 +2339,56 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "hotd3-recomp",
+    "name": "HOTD3 Recompiled",
+    "game": "The House of the Dead III",
+    "shortName": "The House of the Dead III",
+    "platform": "Arcade",
+    "aliases": [
+      "The House of the Dead III (HOTD3 Recompiled)"
+    ],
+    "developer": "Kerubu",
+    "kind": "port",
+    "description": "The House of the Dead III ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Kerubu/hotd3-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "HouseOfTheDead3-recomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1688,6 +2414,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1697,6 +2427,54 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "house-of-the-dead-2-recomp",
+    "name": "House Of The Dead 2 Recomp",
+    "game": "The House of the Dead 2",
+    "shortName": "The House of the Dead 2",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "PocketLucho",
+    "kind": "port",
+    "description": "The House of the Dead 2 ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/PocketLucho/House-of-the-Dead-2---recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "HouseOfTheDead2-Recomp-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1720,6 +2498,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1729,6 +2511,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1754,6 +2542,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1763,6 +2555,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1779,6 +2577,7 @@
     "description": "Hyper Street Fighter II: The Anniversary Edition ported to run natively on PC from the Arcade version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/omegakatana92/Hyper-Street-Fighter-II-Recomp-",
     "license": "",
     "colors": [],
@@ -1788,6 +2587,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1797,15 +2600,18 @@
       }
     ],
     "roms": [],
-    "mods": [],
+    "sourceTypes": [
+      ".zip"
+    ],
     "launchArgs": [
       "--rom",
       "{source}"
     ],
-    "sourceTypes": [
-      ".zip"
-    ],
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "initial-d-arcade-stage-3-native-sh-4-recompilation-wip",
@@ -1830,6 +2636,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1839,6 +2649,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1864,6 +2680,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1873,6 +2693,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1898,6 +2724,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1907,6 +2737,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1930,6 +2766,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1939,6 +2779,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1962,6 +2808,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1971,6 +2821,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1996,6 +2852,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2005,6 +2865,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2028,6 +2894,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2037,6 +2907,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2065,6 +2941,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2074,6 +2954,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2088,6 +2974,7 @@
     "description": "Power Drift ported to run natively on PC from the Arcade version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/hojoworks/likethewind",
     "license": "",
     "colors": [],
@@ -2097,6 +2984,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2106,12 +2997,15 @@
       }
     ],
     "roms": [],
-    "mods": [],
-    "sourceFile": "roms/pdrift.zip",
     "sourceTypes": [
       ".zip"
     ],
-    "verified": true
+    "launchArgs": [],
+    "sourceFile": "roms/pdrift.zip",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "lily",
@@ -2136,6 +3030,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2145,6 +3043,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2170,6 +3074,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2179,6 +3087,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2202,6 +3116,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2211,6 +3129,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2234,6 +3158,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2243,6 +3171,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2257,6 +3191,7 @@
     "description": "Marvel Super Heroes ported to run natively on PC from the Arcade version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/omegakatana92/Marvel-Super-Heroes-Recomp",
     "license": "",
     "colors": [],
@@ -2266,6 +3201,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2275,16 +3214,18 @@
       }
     ],
     "roms": [],
-    "mods": [],
+    "sourceTypes": [
+      ".zip"
+    ],
     "launchArgs": [
       "--rom",
       "{source}"
     ],
-    "sourceTypes": [
-      ".zip"
-    ],
-    "verified": true,
-    "parentSet": "msh.zip"
+    "sourceFile": "",
+    "parentSet": "msh.zip",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "marvel-super-heroes-vs-street-fighter-recomp",
@@ -2298,6 +3239,7 @@
     "description": "Marvel Super Heroes vs. Street Fighter ported to run natively on PC from the Arcade version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/omegakatana92/Marvel-Super-Heroes-vs-Street-Fighter-Recomp",
     "license": "",
     "colors": [],
@@ -2307,6 +3249,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2316,16 +3262,18 @@
       }
     ],
     "roms": [],
-    "mods": [],
+    "sourceTypes": [
+      ".zip"
+    ],
     "launchArgs": [
       "--rom",
       "{source}"
     ],
-    "sourceTypes": [
-      ".zip"
-    ],
-    "verified": true,
-    "parentSet": "mshvsf.zip"
+    "sourceFile": "",
+    "parentSet": "mshvsf.zip",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "marvel-vs-capcom-clash-of-super-heroes-recomp",
@@ -2339,6 +3287,7 @@
     "description": "Marvel vs. Capcom: Clash of Super Heroes ported to run natively on PC from the Arcade version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/omegakatana92/Marvel-vs-Capcom-Clash-of-Super-Heroes-Recomp",
     "license": "",
     "colors": [],
@@ -2348,6 +3297,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2357,16 +3310,18 @@
       }
     ],
     "roms": [],
-    "mods": [],
+    "sourceTypes": [
+      ".zip"
+    ],
     "launchArgs": [
       "--rom",
       "{source}"
     ],
-    "sourceTypes": [
-      ".zip"
-    ],
-    "verified": true,
-    "parentSet": "mvsc.zip"
+    "sourceFile": "",
+    "parentSet": "mvsc.zip",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "mega-man-the-power-fighters-recomp",
@@ -2382,6 +3337,7 @@
     "description": "Mega Man 2: The Power Fighters ported to run natively on PC from the Arcade version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/omegakatana92/Mega-Man-The-Power-Fighters-Recomp",
     "license": "",
     "colors": [],
@@ -2391,6 +3347,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2400,15 +3360,18 @@
       }
     ],
     "roms": [],
-    "mods": [],
+    "sourceTypes": [
+      ".zip"
+    ],
     "launchArgs": [
       "--rom",
       "{source}"
     ],
-    "sourceTypes": [
-      ".zip"
-    ],
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "metal-slug-3-recomp",
@@ -2422,6 +3385,7 @@
     "description": "Metal Slug 3 ported to run natively on PC from the Arcade version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/AlmazProud/metal-slug-3-recomp",
     "license": "",
     "colors": [],
@@ -2431,6 +3395,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2440,12 +3408,15 @@
       }
     ],
     "roms": [],
-    "mods": [],
-    "sourceFile": "roms/mslug3.zip",
     "sourceTypes": [
       ".zip"
     ],
-    "verified": true
+    "launchArgs": [],
+    "sourceFile": "roms/mslug3.zip",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "metal-slug-4-recomp",
@@ -2468,6 +3439,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2477,6 +3452,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2491,6 +3472,7 @@
     "description": "Metal Slug 5 ported to run natively on PC from the Arcade version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/AlmazProud/metal-slug-5-recomp",
     "license": "",
     "colors": [],
@@ -2500,6 +3482,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2509,13 +3495,59 @@
       }
     ],
     "roms": [],
-    "mods": [],
-    "sourceFile": "roms/mslug5.zip",
-    "parentSet": "mslug5.zip",
     "sourceTypes": [
       ".zip"
     ],
-    "verified": true
+    "launchArgs": [],
+    "sourceFile": "roms/mslug5.zip",
+    "parentSet": "mslug5.zip",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "midv-recomp",
+    "name": "MidV Recomp",
+    "game": "Cruis'n USA",
+    "shortName": "Cruis'n USA",
+    "platform": "Arcade",
+    "aliases": [
+      "Cruis'n USA (MidV Recomp)"
+    ],
+    "developer": "Endprodukt",
+    "kind": "port",
+    "description": "Cruis'n USA ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Endprodukt/midv-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Cruis.n.Windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "moondancer",
@@ -2541,6 +3573,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2550,6 +3586,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2578,6 +3620,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2587,6 +3633,54 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "mushihimesama-recomp",
+    "name": "Mushihimesama Recomp",
+    "game": "Mushihimesama",
+    "shortName": "Mushihimesama",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "omegakatana92",
+    "kind": "port",
+    "description": "Mushihimesama ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/omegakatana92/Mushihimesama-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "MushiRecomp-Windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2612,6 +3706,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2621,6 +3719,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2646,6 +3750,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2655,6 +3763,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2678,6 +3792,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2687,6 +3805,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2712,6 +3836,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2721,6 +3849,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2744,6 +3878,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2753,6 +3891,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2767,6 +3911,7 @@
     "description": "Night Slashers ported to run natively on PC from the Arcade version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/omegakatana92/Night-Slashers-Recomp",
     "license": "",
     "colors": [],
@@ -2776,6 +3921,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2785,13 +3934,15 @@
       }
     ],
     "roms": [],
-    "mods": [],
-    "sourceFile": "nslasher.zip",
-    "parentSet": "nslasher.zip",
     "sourceTypes": [
       ".zip"
     ],
-    "verified": true
+    "launchArgs": [],
+    "sourceFile": "nslasher.zip",
+    "parentSet": "nslasher.zip",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "ninja-masters-recomp",
@@ -2816,6 +3967,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2825,6 +3980,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2848,6 +4009,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2857,6 +4022,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2880,6 +4051,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2889,6 +4064,54 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "omegakatana92-street-fighter-alpha-3-recomp",
+    "name": "Street Fighter Alpha 3 Recomp",
+    "game": "Street Fighter Alpha 3",
+    "shortName": "Street Fighter Alpha 3",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "omegakatana92",
+    "kind": "port",
+    "description": "Street Fighter Alpha 3 ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/omegakatana92/Street-Fighter-Alpha-3-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Street-Fighter-Alpha-3-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2912,6 +4135,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2921,6 +4148,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2947,6 +4180,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2956,6 +4193,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2979,6 +4222,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2988,6 +4235,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3002,6 +4255,7 @@
     "description": "OutRunners running natively on PC, built from the decompiled Arcade game.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/cheviman/outrunners-port",
     "license": "",
     "colors": [],
@@ -3011,6 +4265,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3020,13 +4278,15 @@
       }
     ],
     "roms": [],
-    "mods": [],
-    "sourceFile": "orunners.zip",
-    "parentSet": "orunners.zip",
     "sourceTypes": [
       ".zip"
     ],
-    "verified": true
+    "launchArgs": [],
+    "sourceFile": "orunners.zip",
+    "parentSet": "orunners.zip",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "planet-harriers-recompilation",
@@ -3051,6 +4311,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3060,6 +4324,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3083,6 +4353,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3092,6 +4366,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3115,6 +4395,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3124,6 +4408,56 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "projectreddoor",
+    "name": "ProjectRedDoor",
+    "game": "Elevator Action Returns",
+    "shortName": "Elevator Action Returns",
+    "platform": "Arcade",
+    "aliases": [
+      "Elevator Action Returns (ProjectRedDoor)"
+    ],
+    "developer": "DanimanX",
+    "kind": "port",
+    "description": "Elevator Action Returns ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/DanimanX/ProjectRedDoor",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ProjectRedDoor-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3147,6 +4481,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3156,6 +4494,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3181,6 +4525,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3190,6 +4538,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3213,6 +4567,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3222,6 +4580,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3245,6 +4609,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3254,6 +4622,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3280,6 +4654,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3289,6 +4667,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3312,6 +4696,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3321,6 +4709,57 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "remodel",
+    "name": "reModel",
+    "game": "Brain Hotel: Remodeled",
+    "shortName": "Brain Hotel: Remodeled",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "asdfgasfhsn",
+    "kind": "port",
+    "description": "Brain Hotel: Remodeled ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/asdfgasfhsn/reModel",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "remodel-*-x86_64-pc-windows-msvc.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3344,6 +4783,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3353,6 +4796,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3376,6 +4825,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3385,6 +4838,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3408,6 +4867,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3417,6 +4880,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3440,6 +4909,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3449,6 +4922,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3474,6 +4953,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3483,6 +4966,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3506,6 +4995,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3515,6 +5008,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3529,6 +5028,7 @@
     "description": "SegaSonic the Hedgehog running natively on PC, built from the decompiled Arcade game.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/cheviman/segasonic-port",
     "license": "",
     "colors": [],
@@ -3538,6 +5038,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3547,12 +5051,15 @@
       }
     ],
     "roms": [],
-    "mods": [],
-    "sourceFile": "sonic.zip",
     "sourceTypes": [
       ".zip"
     ],
-    "verified": true
+    "launchArgs": [],
+    "sourceFile": "sonic.zip",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "senjin-recomped",
@@ -3575,6 +5082,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3584,6 +5095,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3610,6 +5127,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3619,6 +5140,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3633,6 +5160,7 @@
     "description": "Street Fighter Alpha 2 ported to run natively on PC from the Arcade version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/tmcleroy/sfa2-recomp",
     "license": "",
     "colors": [],
@@ -3642,6 +5170,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3651,15 +5183,18 @@
       }
     ],
     "roms": [],
-    "mods": [],
+    "sourceTypes": [
+      ".zip"
+    ],
     "launchArgs": [
       "--rom",
       "{source}"
     ],
-    "sourceTypes": [
-      ".zip"
-    ],
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "sfiii-cps3-port",
@@ -3684,6 +5219,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3693,6 +5232,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3718,6 +5263,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3727,6 +5276,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3752,6 +5307,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3761,6 +5320,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3784,6 +5349,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3793,6 +5362,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3818,6 +5393,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3827,6 +5406,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3843,6 +5428,7 @@
     "features": [
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/cheviman/simpsons-port",
     "license": "",
     "colors": [],
@@ -3852,6 +5438,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3861,13 +5451,15 @@
       }
     ],
     "roms": [],
-    "mods": [],
-    "sourceFile": "simpsons.zip",
-    "parentSet": "simpsons.zip",
     "sourceTypes": [
       ".zip"
     ],
-    "verified": true
+    "launchArgs": [],
+    "sourceFile": "simpsons.zip",
+    "parentSet": "simpsons.zip",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "slipstream-recomp",
@@ -3890,6 +5482,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3899,6 +5495,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3925,6 +5527,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3934,6 +5540,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3959,6 +5571,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3968,6 +5584,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3982,6 +5604,7 @@
     "description": "Spider-Man: The Videogame ported to run natively on PC from the Arcade version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/omegakatana92/Spider-man-the-Arcade-Game",
     "license": "",
     "colors": [],
@@ -3991,6 +5614,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4000,13 +5627,15 @@
       }
     ],
     "roms": [],
-    "mods": [],
-    "sourceFile": "spidman.zip",
-    "parentSet": "spidman.zip",
     "sourceTypes": [
       ".zip"
     ],
-    "verified": true
+    "launchArgs": [],
+    "sourceFile": "spidman.zip",
+    "parentSet": "spidman.zip",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "spikeout-recomp",
@@ -4029,6 +5658,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4038,6 +5671,54 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "star-wars-racer-recompilation",
+    "name": "Star Wars Racer Recompilation",
+    "game": "Star Wars Racer Arcade",
+    "shortName": "Star Wars Racer Arcade",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "PocketLucho",
+    "kind": "port",
+    "description": "Star Wars Racer Arcade ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/PocketLucho/Star-Wars-Racer---Recompilation",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "StarWarsRacer-Recomp-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4063,6 +5744,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4072,6 +5757,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4086,6 +5777,7 @@
     "description": "Street Fighter Alpha: Warriors' Dreams ported to run natively on PC from the Arcade version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/omegakatana92/Street-Fighter-Alpha-Recomp-",
     "license": "",
     "colors": [],
@@ -4095,6 +5787,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4104,16 +5800,18 @@
       }
     ],
     "roms": [],
-    "mods": [],
+    "sourceTypes": [
+      ".zip"
+    ],
     "launchArgs": [
       "--rom",
       "{source}"
     ],
-    "sourceTypes": [
-      ".zip"
-    ],
-    "verified": true,
-    "parentSet": "sfa.zip"
+    "sourceFile": "",
+    "parentSet": "sfa.zip",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "super-street-fighter-ii-the-new-challengers-recomp",
@@ -4136,6 +5834,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4145,6 +5847,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4170,6 +5878,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4179,6 +5891,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4202,6 +5920,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4211,6 +5933,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4236,6 +5964,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4245,6 +5977,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4268,6 +6006,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4277,6 +6019,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4300,6 +6048,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4309,6 +6061,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4334,6 +6092,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4343,6 +6105,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4366,6 +6134,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4375,6 +6147,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4398,6 +6176,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4407,6 +6189,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4430,6 +6218,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4439,6 +6231,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4464,6 +6262,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4473,6 +6275,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4496,6 +6304,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4505,6 +6317,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4521,6 +6339,7 @@
     "description": "Teenage Mutant Ninja Turtles ported to run natively on PC from the Arcade version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/cheviman/tmnt-port",
     "license": "",
     "colors": [],
@@ -4530,6 +6349,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4539,13 +6362,15 @@
       }
     ],
     "roms": [],
-    "mods": [],
-    "sourceFile": "tmnt.zip",
-    "parentSet": "tmnt.zip",
     "sourceTypes": [
       ".zip"
     ],
-    "verified": true
+    "launchArgs": [],
+    "sourceFile": "tmnt.zip",
+    "parentSet": "tmnt.zip",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "triunit-recomp",
@@ -4570,6 +6395,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4579,6 +6408,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4607,6 +6442,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4616,6 +6455,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4639,6 +6484,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4648,6 +6497,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4671,6 +6526,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4680,6 +6539,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4705,6 +6570,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4714,6 +6583,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4741,6 +6616,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4750,6 +6629,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4768,6 +6653,7 @@
       "online",
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/mr-finster/vf2-recomp",
     "license": "",
     "colors": [],
@@ -4777,6 +6663,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4786,12 +6676,15 @@
       }
     ],
     "roms": [],
-    "mods": [],
-    "sourceFile": "roms/vf2.zip",
     "sourceTypes": [
       ".zip"
     ],
-    "verified": true
+    "launchArgs": [],
+    "sourceFile": "roms/vf2.zip",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "vf3-recomp",
@@ -4818,6 +6711,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4827,6 +6724,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4852,6 +6755,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4861,6 +6768,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4875,6 +6788,7 @@
     "description": "Violent Storm ported to run natively on PC from the Arcade version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/omegakatana92/Violent-storm-Recomp",
     "license": "",
     "colors": [],
@@ -4884,6 +6798,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4893,12 +6811,15 @@
       }
     ],
     "roms": [],
-    "mods": [],
-    "sourceFile": "viostorm.zip",
     "sourceTypes": [
       ".zip"
     ],
-    "verified": true
+    "launchArgs": [],
+    "sourceFile": "viostorm.zip",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "virtua-fighter-xboxone-windows",
@@ -4921,6 +6842,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4930,6 +6855,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4953,6 +6884,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4962,6 +6897,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4985,6 +6926,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4994,6 +6939,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -5019,6 +6970,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -5028,6 +6983,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -5045,6 +7006,7 @@
       "high-fps",
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/jsp244/vs-smb-recomp",
     "license": "",
     "colors": [],
@@ -5054,6 +7016,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -5063,12 +7029,15 @@
       }
     ],
     "roms": [],
-    "mods": [],
-    "sourceFile": "o.zip",
     "sourceTypes": [
       ".zip"
     ],
-    "verified": true
+    "launchArgs": [],
+    "sourceFile": "o.zip",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "vs2-recomp",
@@ -5093,6 +7062,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -5102,6 +7075,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -5127,6 +7106,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -5136,6 +7119,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -5159,6 +7148,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -5168,6 +7161,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -5191,6 +7190,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -5200,6 +7203,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   }
 ]

@@ -2,6 +2,7 @@
 
 Repositories the harvest found but couldn't use. Written by the harvest job.
 
+- 007hacky007/thats-you-desktop: no Windows .zip or .7z release
 - 0xCydral/bloodborne_pc: duplicate: fork of deadinside28/bloodborne_pc
 - 12feihu/BodyHarvest-PC-Port: no Windows .zip or .7z release
 - 1nsec/Naruto-The-Broken-Bond-Android-Port: no Windows .zip or .7z release
@@ -9,18 +10,17 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - 2whitelol/project-plumb-vr: no Windows .zip or .7z release
 - 360recomper/SVR07-Recomp: duplicate: fork of HollywoodAkeem/SVR07-Recomp
 - 3dge7161/Jiggle-or-Physics: no Windows .zip or .7z release
-- 96dot/DAORecomp: no Windows .zip or .7z release
 - 96dot/Dragon-Age-Origins-Recomp: no Windows .zip or .7z release
 - 999sian/tmc: no Windows .zip or .7z release
 - aabrole/HuntersRecomp: no Windows .zip or .7z release
+- abdiCobos/DivaExtendRecomp: no Windows .zip or .7z release
 - abdullah-tech7/UFC4-Native-Plus: duplicate: fork of schans-arg/UFC4-PC-Port
+- ablindingnight/btdd-port: no Windows .zip or .7z release
 - ablindingnight/nice-crash: no Windows .zip or .7z release
 - Adeelshah001/DWG2Recomp: no Windows .zip or .7z release
 - adi0900/GreenKid-MV: no Windows .zip or .7z release
 - Adoregabriel2005/Cebola-RECOMPILED: repository not found
-- Adoregabriel2005/monica-no-castelo-do-dragao-recomp: repository not found
 - Adoregabriel2005/mushroomrecompiled: repository not found
-- Adoregabriel2005/rose-recompiled: repository not found
 - AdventureT/OpenToshi: no Windows .zip or .7z release
 - afkarxyz/PistonPort: duplicate: fork of FelipePrado0/SpartanPort
 - afonsocarolas/fifa08-recomp: no Windows .zip or .7z release
@@ -33,6 +33,7 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - akratch/golden-balloon: no Windows .zip or .7z release
 - Alboria-Studio/azura-releases: no Windows .zip or .7z release
 - aldiianshr-commits/NarutoUltimate-5-Recompile-: no Windows .zip or .7z release
+- alechurri/2ship2harkinian-ps4: no Windows .zip or .7z release
 - Alejandro-Estrada-1/crash2-native: no Windows .zip or .7z release
 - AlekayDevs/minishcap-recomp: no Windows .zip or .7z release
 - Alex-LeTux/perfect_dark_VR: no Windows .zip or .7z release
@@ -40,6 +41,7 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - alex61194/twin-embers: no Windows .zip or .7z release
 - alexbeavs-ps1-ports/wwf-smackdown-recomp: no Windows .zip or .7z release
 - alexkypraiou/smg2-reverse-engineering: no Windows .zip or .7z release
+- alikmakanmie/usm-xbox-recomp: no Windows .zip or .7z release
 - aliveoutside/infamous-second-son-linux: no Windows .zip or .7z release
 - almost-drowned-rat/Orta-Recompiled-Android: no Windows .zip or .7z release
 - almost-drowned-rat/THPS2X-Recompiled-Android: no Windows .zip or .7z release
@@ -48,7 +50,9 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - alphanu1/daytona-arcade-recomp: no Windows .zip or .7z release
 - alphanu1/msg-twinsnakes-recomp: no Windows .zip or .7z release
 - AlvaroEPena/bo2-360-nx: no Windows .zip or .7z release
+- AmPulaMica/Beautiful-Katamari-PC: no Windows .zip or .7z release
 - amykaname/smbcd: no Windows .zip or .7z release
+- anarqz/mkwmp-ps5: no Windows .zip or .7z release
 - andeecollard/jsrf-recomp: no Windows .zip or .7z release
 - andersfischernielsen/ssx3-decomp: no Windows .zip or .7z release
 - andrebrumdev/gow2-recomp: no Windows .zip or .7z release
@@ -58,19 +62,22 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - andrewnakas/skate3-android: no Windows .zip or .7z release
 - andrewnakas/skate3-switch: no Windows .zip or .7z release
 - AndyALRLabs/ReCasted: repository not found
-- Angle-Brackets/UprisingNX: no Windows .zip or .7z release
 - anishchandra24/Juiced2-Recompiled: no Windows .zip or .7z release
 - anishchandra24/MaddenNFL08-Recompiled: no Windows .zip or .7z release
 - anishchandra24/NHL2K8-Recompiled: no Windows .zip or .7z release
 - ant0-blase/MOHFrontline-GC-RECOMP: no Windows .zip or .7z release
 - ant0-blase/Saw2-X360-ReXGlue: no Windows .zip or .7z release
 - AntAir267/double-steal-2-recompiled: no Windows .zip or .7z release
+- AntAir267/midnight-club-la-remix-recompiled: no Windows .zip or .7z release
 - AntAir267/wreckless-recomp: no Windows .zip or .7z release
 - Antriksh1984/TheWarriors-XBERecomp: no Windows .zip or .7z release
 - aoxzh/digimon-story-sunburst-recomp: no Windows .zip or .7z release
 - Apolinario-coder/MushroomMakerRecomp: repository not found
 - Apolinario-coder/SkyRecomp: repository not found
+- Arboff/GoW2-Recomp: no Windows .zip or .7z release
 - arieco57/bo3-recomp: no Windows .zip or .7z release
+- arielxflores/DBZ-Infinite-World-Vita: no Windows .zip or .7z release
+- arielxflores/DestroyAllHumans2-Vita: no Windows .zip or .7z release
 - Armandpro12/chibi-robo-pc: no Windows .zip or .7z release
 - arnaldolima1/gow-ascension-pc: no Windows .zip or .7z release
 - arnaldolima1/gow-chains-of-olympus-pc: no Windows .zip or .7z release
@@ -79,16 +86,23 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - aschaeffer9/greenscreen-89: no Windows .zip or .7z release
 - Ash01Live/Battlefield-2-Modern-Combat-Recomp: no Windows .zip or .7z release
 - astralexceed/open-it-up-2nd: no Windows .zip or .7z release
+- astromaddie/dk64-vr: no Windows .zip or .7z release
 - Aulcreen/TenchuZ-Xbox-Recomp: no Windows .zip or .7z release
 - AurelioB/BanjoRecomp-Android: no Windows .zip or .7z release
 - AurelioB/totk-android: no Windows .zip or .7z release
 - AureoLightz/CitroWaker: no Windows .zip or .7z release
+- awest813/DMC-Recomp: no Windows .zip or .7z release
 - awkitsune/tmc_macos: no Windows .zip or .7z release
 - ayozetr/bloodborne_linux: no Windows .zip or .7z release
-- azmasm/switch2mac: no Windows .zip or .7z release
-- B1gGiantB8by/Bickle-KickleCubicleNES: repository not found
+- azmasm/hermit: no Windows .zip or .7z release
 - badcompany94-rcmp/project-tandem: repository not found
+- bang-ijall/MostWanted-Android: no Windows .zip or .7z release
+- BanhMi93P/deadpool-nx: no Windows .zip or .7z release
 - banner88/dwm1_disassembly: no Windows .zip or .7z release
+- bbelgg/rs-rearmed: no Windows .zip or .7z release
+- beckerd/psp_jgr_portable: no Windows .zip or .7z release
+- beckerd/psp_mk64_portable: no Windows .zip or .7z release
+- bee-san/acgc-vita-eplus: no Windows .zip or .7z release
 - BeemerCodes/MidnightclubLA-Recomp: no Windows .zip or .7z release
 - BelmanteGu/UltraStreetFighterIVRecomp: repository not found
 - Bentley734/DinoTale-Ultrawide: duplicate: fork of wootbeer/dinotale
@@ -96,16 +110,17 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - bhuaysan/bloodborne-linux: no Windows .zip or .7z release
 - bifftannen1/Dead-Space-2-Recomp: no Windows .zip or .7z release
 - bighead.0/ladxhd_updated: repository not found
-- BigSnek9/ShadowRecomp: repository not found
+- bigmak94/GalaxyQuest: no Windows .zip or .7z release
 - billfoldes/nightfire-online: no Windows .zip or .7z release
 - BittahBandit1/Magatama: no Windows .zip or .7z release
 - BittahBandit1/ReFare: no Windows .zip or .7z release
 - BlackAndBlue95/Strikers-WiiCompiled: no Windows .zip or .7z release
 - BlackLineInteractive/Driveclub-Port: no Windows .zip or .7z release
+- Blackshot32/re4-TSP: no Windows .zip or .7z release
 - blawar/ooot: no Windows .zip or .7z release
 - bloodborne-native/bloodborne-mac: no Windows .zip or .7z release
 - bloodborne-native/bloodborne-recomp: no Windows .zip or .7z release
-- bmbelo87/decomp-it-up-NX2: repository not found
+- BluetufieBugado/BotW-Native-Plus: no Windows .zip or .7z release
 - bmy/bbport-mac: no Windows .zip or .7z release
 - bnunu/halo-ce-universal: no Windows .zip or .7z release
 - Boron853/Souls-of-the-Reaper: no Windows .zip or .7z release
@@ -125,11 +140,16 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - bruce-smith/Blinx2-Recompiled: no Windows .zip or .7z release
 - brunoamador20/fc26-mac-port: no Windows .zip or .7z release
 - BTFighter/Super-Mario-World-Remastered-Plus: no Windows .zip or .7z release
+- budtoker420/winlanders: no Windows .zip or .7z release
 - Buku313/Skate3-Mobile: no Windows .zip or .7z release
 - C-GBL/P3FES-Decompilation: no Windows .zip or .7z release
-- CaiusCodes/MechAssault-Xbox-PC-Recomp: no Windows .zip or .7z release
+- c0mplexdevelop/mhrise-recomp: no Windows .zip or .7z release
+- Cainareiss/Yu-Gi-Oh-ForbiddenMemories-UWP: no Windows .zip or .7z release
 - CalenCyr/SlugfestRecompiled: no Windows .zip or .7z release
 - CameronRedmore/Crash-Team-Racing-Turbocharged: no Windows .zip or .7z release
+- camillerobin/bo1-recomp-android: no Windows .zip or .7z release
+- camillerobin/gct2-recomp-android: no Windows .zip or .7z release
+- camillerobin/wc10-recomp-android: no Windows .zip or .7z release
 - camybiohazard/Project-Veronica: duplicate: fork of aikatore/recvx-enhanced-port
 - canersaka/Yakuza-Dead-Souls-Recompiled: repository not found
 - captainj-sparrow/astral-chain-pc-recomp: duplicate: fork of valentderah/totk-pc-recomp
@@ -140,15 +160,26 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - catsandsoup/2Xtreme-recomp: no Windows .zip or .7z release
 - catskull/ShadowComplex-Recomp: no Windows .zip or .7z release
 - cblock85/GoldenEye64Recomp: no Windows .zip or .7z release
+- CBOC-Vita-Lab/infected-vita: no Windows .zip or .7z release
 - cdleveille/thug-pc-port: no Windows .zip or .7z release
+- celsowm/vf3-decomp: no Windows .zip or .7z release
 - centollOS/SwitchWakerHD: no Windows .zip or .7z release
 - ceoxander/CastawayRecomp-macOS: no Windows .zip or .7z release
 - cerroverb/espgaluda2-recomp: no Windows .zip or .7z release
 - cerroverb/futari-linux: no Windows .zip or .7z release
+- cerroverb/MHGURecomp-iOS: no Windows .zip or .7z release
 - ChanseyIsTheBest/blur-nx: no Windows .zip or .7z release
 - ChanseyIsTheBest/culdcept-nx: no Windows .zip or .7z release
+- ChanseyIsTheBest/futari-nx: no Windows .zip or .7z release
+- ChanseyIsTheBest/hexic2-nx: no Windows .zip or .7z release
+- ChanseyIsTheBest/hexichd-nx: no Windows .zip or .7z release
+- ChanseyIsTheBest/kameo-nx: no Windows .zip or .7z release
+- ChanseyIsTheBest/katamari-nx: no Windows .zip or .7z release
+- ChanseyIsTheBest/pacman-nx: no Windows .zip or .7z release
+- ChanseyIsTheBest/pgr3-nx: no Windows .zip or .7z release
 - ChanseyIsTheBest/pokersmash-nx: no Windows .zip or .7z release
 - ChanseyIsTheBest/renut-nx: no Windows .zip or .7z release
+- ChanseyIsTheBest/rr6-nx: no Windows .zip or .7z release
 - ChanseyIsTheBest/sasrt-nx: no Windows .zip or .7z release
 - ChanseyIsTheBest/ssasr-nx: no Windows .zip or .7z release
 - chaotix359/Super-Hang-On-Ultimate: no Windows .zip or .7z release
@@ -158,18 +189,26 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - chasem-dev/sms-launcher: no Windows .zip or .7z release
 - chasem-dev/sms-pc-port: no Windows .zip or .7z release
 - chrisking1981/sly1-recomp: repository not found
+- chrissotraidis/annepad: no Windows .zip or .7z release
+- chrissotraidis/bearbirdpad: no Windows .zip or .7z release
 - chrissotraidis/bellpad: no Windows .zip or .7z release
 - chrissotraidis/kartpad: no Windows .zip or .7z release
+- chrissotraidis/maskpad: no Windows .zip or .7z release
+- chrissotraidis/meleepad: no Windows .zip or .7z release
 - chrissotraidis/projectreach: no Windows .zip or .7z release
 - chrissotraidis/snappad: no Windows .zip or .7z release
+- chrissotraidis/squirrelpad: no Windows .zip or .7z release
 - chrissotraidis/sunpad: no Windows .zip or .7z release
+- christphe/project-dam: repository not found
 - chronic8000/WaveRace64Recompiled: no Windows .zip or .7z release
 - Chrs2324/FIFA10Recomp: no Windows .zip or .7z release
 - Cioscos/nfs-carbon-ce-recomp: duplicate: fork of mkalkhoven-po/nfs-carbon-ce-recomp
-- Claudio5702/Cristalis: no Windows .zip or .7z release
+- claitonllemes/gran-turismo-mac: no Windows .zip or .7z release
 - ClickingMaster/pokeheartgold-single-screen: no Windows .zip or .7z release
 - ClickingMaster/ssrecomp: no Windows .zip or .7z release
 - CloudStrife29/SM2-Recomp: no Windows .zip or .7z release
+- Clownacy/Sonic-CD-Decompilation: no Windows .zip or .7z release
+- cmyksoda/SMG-3DS: no Windows .zip or .7z release
 - codepdbh/CBFD-Recompiled-Android-Evolved: no Windows .zip or .7z release
 - codepdbh/NFS-CARBON-360-ANDROID-RECOMP: no Windows .zip or .7z release
 - codepdbh/nfsmw-android: no Windows .zip or .7z release
@@ -180,9 +219,11 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - codepdbh/the-simpsons-game-android: no Windows .zip or .7z release
 - Cogential/digimon-world-android: no Windows .zip or .7z release
 - comoria08/defjam_recomp: no Windows .zip or .7z release
+- conongnang/totk-sw2-recomp: no Windows .zip or .7z release
 - contactvirgilio/TetroidDX: no Windows .zip or .7z release
 - contatg/Def-Jam-Android-Native-Port: no Windows .zip or .7z release
 - CorrieDivitt/Birdman64VR: duplicate: fork of NoahVl/Birdman64
+- costlyclick/joustds: no Windows .zip or .7z release
 - couchk1ng/GoldenEye-Recomp-SteamDeck: no Windows .zip or .7z release
 - CowKillers/dark-souls-remastered-android-port: no Windows .zip or .7z release
 - Coz-0/smo-recomp: no Windows .zip or .7z release
@@ -193,16 +234,18 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - crescent/mk8del: no Windows .zip or .7z release
 - cricri-pingouin/SliLumns: no Windows .zip or .7z release
 - CrownParkComputing/Chihiro-XBERecomp: no Windows .zip or .7z release
+- CrownParkComputing/resogun-recomp: no Windows .zip or .7z release
 - cultofblue/MKTrilogyN64Recomp: no Windows .zip or .7z release
 - cultofblue/mmpr-movie-gg2pc: no Windows .zip or .7z release
 - cultofblue/mmpr-movie-snes2pc: no Windows .zip or .7z release
 - cvhodr2026dev-ai/Harmony-of-Despair-Resurrected: no Windows .zip or .7z release
+- cwbffm/gt-recomp: no Windows .zip or .7z release
 - cyberheater/Xbox-360-Quake4-decomp: no Windows .zip or .7z release
 - CyberLifeYT/L4D2-PC-Port: no Windows .zip or .7z release
 - Cybertwip/PepsiMan: no Windows .zip or .7z release
 - CyriacFR/Kalamar: no Windows .zip or .7z release
-- cyscott/dkr-recomp: repository not found
 - damobeanrod/yoshis-story-recomp: no Windows .zip or .7z release
+- dampfhub/aos_recomp: repository not found
 - Danidark12/ValkyrieRecomp: duplicate: fork of Ed1z19/ValkyrieRecomp
 - daniel-madrid-07/weeping-of-the-empire: no Windows .zip or .7z release
 - DanielCoffey1/psu-decomp: no Windows .zip or .7z release
@@ -217,16 +260,22 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - darchap/Skate3-Port: no Windows .zip or .7z release
 - DarkIzuku/bloodborne_pc: duplicate: fork of deadinside28/bloodborne_pc
 - Darkluiside305/Extreme-G-2-Recompilation-: repository not found
+- Darkosxl/mksm-recomp: no Windows .zip or .7z release
 - darkuni/burgertime-arcade-landscape-recomp: no Windows .zip or .7z release
+- darkuni/star-trek-arcade-recomp: no Windows .zip or .7z release
 - darkuni/starwars-arcade-recomp: no Windows .zip or .7z release
 - darkuni/time-pilot-arcade-landscape-recomp: no Windows .zip or .7z release
 - DarthSully/Tony-Hawk-Slop-Skater: no Windows .zip or .7z release
 - datfooldive/DW5-Android: no Windows .zip or .7z release
 - datfooldive/PES5-Android: no Windows .zip or .7z release
+- davidptrssvea/HOTD-4-Special-recomp: no Windows .zip or .7z release
 - davidptrssvea/HOTD-EX-recomp: no Windows .zip or .7z release
+- davidptrssvea/HOTD-Scarlet-Dawn-recomp: no Windows .zip or .7z release
+- davidptrssvea/Time-Crisis-5-recomp: no Windows .zip or .7z release
+- dawoodtogoo2020-code/kirby-return-to-dreamland-android: no Windows .zip or .7z release
 - dc-decomp/ikaruga-decomp: no Windows .zip or .7z release
-- debrey2021-sys/cat-in-the-hat-mac-port: no Windows .zip or .7z release
 - Decryptu/pokerecomp: no Windows .zip or .7z release
+- dedecidao/Wrecked-Metal: no Windows .zip or .7z release
 - Deez-coder/SMO-android-port: no Windows .zip or .7z release
 - deivid22srk/dk64-recomp-android: no Windows .zip or .7z release
 - deivid22srk/naughtybear-restuff-android: no Windows .zip or .7z release
@@ -236,6 +285,14 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - demonlorddio/Asuras_wrath_recomp: no Windows .zip or .7z release
 - Denkishi/ssbu-recomp: no Windows .zip or .7z release
 - Desm0nt/diablo3-port: no Windows .zip or .7z release
+- DevZer0D4Y/MegaMan64Recompiled-Mobile: no Windows .zip or .7z release
+- DevZer0D4Y/MinecraftStoryMode-iOS: no Windows .zip or .7z release
+- DevZer0D4Y/P4G-iOS: no Windows .zip or .7z release
+- DevZer0D4Y/Skate2-iOS: no Windows .zip or .7z release
+- DevZer0D4Y/SonicFreeRiders-iOS: no Windows .zip or .7z release
+- DevZer0D4Y/SonicGenerations-iOS: no Windows .zip or .7z release
+- DevZer0D4Y/UT3-iOS: no Windows .zip or .7z release
+- dfdx047/Bonfire: no Windows .zip or .7z release
 - dfdx047/Dragon-Burst: no Windows .zip or .7z release
 - dfdx047/DragonBlast: no Windows .zip or .7z release
 - dfdx047/Zandatsu: no Windows .zip or .7z release
@@ -245,11 +302,12 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - Dinzai/Megaman_StarForce_Recomp: no Windows .zip or .7z release
 - Dittobyte/Triggered-Chrono-RecompHD2D: repository not found
 - djsaunde/glover-decomp-1: no Windows .zip or .7z release
+- DockingOnly/3on3NHL-Arcade---recomp: duplicate: fork of Wndwsqrrl/3on3NHL-recomp
 - DogeXH/ACE6-Recomp-Linux-Binaries: no Windows .zip or .7z release
 - Dokken1337/NightfireXboxPCVersion: no Windows .zip or .7z release
 - doldecomp/brawl: no Windows .zip or .7z release
+- donelysentretenimiento/Donelys-B2recomp: no Windows .zip or .7z release
 - Dooder64/wave-race-64-vr: duplicate: fork of elliotttate/wave-race-64-recomp
-- Doridian/BlastCorps: no Windows .zip or .7z release
 - Doridian/DozerEncore: no Windows .zip or .7z release
 - Doridian/Fuse64: no Windows .zip or .7z release
 - dougchansan/mk8-recomp: no Windows .zip or .7z release
@@ -259,17 +317,18 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - DragonautMk/FFTA-DE-ReBuild: duplicate: fork of Jorge262007/FFTARecomp
 - drDOOM69GAMING/WWF-No-Mercy-Recompiled-Linux-: no Windows .zip or .7z release
 - dreamsofdecay/shadowman2-recomp: no Windows .zip or .7z release
-- drproteus/soul-blade-recomp: repository not found
 - DrummingBird1/sonic06-recomp: no Windows .zip or .7z release
+- dsi-hub/HookLink: no Windows .zip or .7z release
 - DuckyNerdball/Mercenaries-Recompiled: duplicate: fork of KraftMacAndChee/Mercenaries-Recompiled
 - ducvd89/Bloodborne-Android: duplicate: fork of deadinside28/bloodborne_pc
 - Dvrkie13/SparkPark: duplicate: fork of MildRain479/PokePark-Wiicompiled
+- dxmxlxtxxn/mw3nx: no Windows .zip or .7z release
 - Dyotson/RecompiledHaloReach: no Windows .zip or .7z release
+- dzakyraf/fifastreet2012-recomp: no Windows .zip or .7z release
 - dzakyraf/pes2017-recomp: no Windows .zip or .7z release
 - dzepdzep/wwe13-recomp-android: no Windows .zip or .7z release
 - eboody/Castlevania-ReVamped-Open-Source-Edition: no Windows .zip or .7z release
 - Ecstatic-Magician/PersonaDancingRecomp: duplicate: fork of TheLostPantheon/nativ
-- EddieVanHelgen/PerfectDarkZeroRestored: no Windows .zip or .7z release
 - EddyGameDev/bioshock1-native-recomp: no Windows .zip or .7z release
 - EddyKine/yoshi-island-macos: no Windows .zip or .7z release
 - edeegg/Legends-Recomp: no Windows .zip or .7z release
@@ -279,11 +338,15 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - edremix/Dr-Mario-Miracle-Cure-3DS-HD-PC-Port-by-edremix: no Windows .zip or .7z release
 - edremix/Frogger-Hyper-Arcade-HD-PC-Port-by-edremix: no Windows .zip or .7z release
 - edremix/Metropolis-Street-Racer-HD-PC-Port-by-edremix: no Windows .zip or .7z release
+- edremix/NHL98-SNES-PC-Port: no Windows .zip or .7z release
+- edremix/Super-Mario-Land-2-DX-HD-PC-Port: no Windows .zip or .7z release
+- edremix/Super-Mario-Land-DX-HD-PC-Port: no Windows .zip or .7z release
+- edremix/SWOS-HD-Edition: no Windows .zip or .7z release
 - Edwin2929/sma3-recomp-android..git: repository not found
 - EkoSaputro14/genma-recomp-android: no Windows .zip or .7z release
+- Eladerino/JetSetRadioFuture-Unleashed-NX: no Windows .zip or .7z release
 - eldandelion/arkos-sms: no Windows .zip or .7z release
 - ElKiro1311/smrpg-recompiled-android: no Windows .zip or .7z release
-- ElKiro1311/smrpg-recompiled: no Windows .zip or .7z release
 - elliotttate/DKC2Recomp: duplicate: fork of mstan/DKC2Recomp
 - elliotttate/wave-race-64-recomp: duplicate: fork of danielgomesvieira2000/wave-race-64-recomp
 - elprogramadorloco-arch/agvg2-recomp: no Windows .zip or .7z release
@@ -297,19 +360,23 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - enryutddxd/Tenkaichi3Decomp-TrimUI-R36S: no Windows .zip or .7z release
 - ErasedSin/WARRIORS-OF-ROCK-Erased-Reboot-Version: duplicate: fork of ronniecloud/re-wor
 - erikgaspar/pulseman-recomp: no Windows .zip or .7z release
+- erikomis/heavenly-sword-recomp: no Windows .zip or .7z release
 - erikomis/pes2013-recomp: no Windows .zip or .7z release
 - erikomis/resistance-recomp: no Windows .zip or .7z release
 - erikomis/resistance2-recomp: no Windows .zip or .7z release
 - erikomis/resistance3-recomp: no Windows .zip or .7z release
 - erpiopio/DragonBallZLegacyOfGokuI-Thor: no Windows .zip or .7z release
 - EstebanPdN/legend-of-doom-3ds: no Windows .zip or .7z release
+- EstebanPdN/starwing-3ds: no Windows .zip or .7z release
 - EstebanPdN/worms-3d-decomp: no Windows .zip or .7z release
 - EstebanPdN/zelda-alttp-3ds: no Windows .zip or .7z release
 - EstebanPdN/zelda-tmc-3ds: no Windows .zip or .7z release
 - ethan4love/psx-recomp-port: repository not found
 - ethanseagull/MarioKartWiiDS: no Windows .zip or .7z release
 - etonedemid/reNut_linuxfixes: no Windows .zip or .7z release
+- ExxistanceDC/FM4ever: no Windows .zip or .7z release
 - exyled/Xenogears-PC: no Windows .zip or .7z release
+- F1NATIK/gt6-native: no Windows .zip or .7z release
 - fabioap-cpu/Burnout-Revenge-Recomp: no Windows .zip or .7z release
 - fabioap-cpu/Forza-Horizon-2-Recomp: no Windows .zip or .7z release
 - fabioap-cpu/SoulBlade_Recomp: repository not found
@@ -317,9 +384,12 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - fabioap-cpu/WWF-SmackDown-2-Recomp: no Windows .zip or .7z release
 - Faderz48/40-Winks-PC-Port: no Windows .zip or .7z release
 - Fahze/Mercenaries-Recompiled: duplicate: fork of KraftMacAndChee/Mercenaries-Recompiled
+- FalconeeXX/nightfire-recomp: repository not found
 - faligame/Parasite-Eve-2-HD-Remaster: no Windows .zip or .7z release
 - faligame/Parasite-Eve-HD-Remaster: no Windows .zip or .7z release
 - Fantasy003/SHSMPSP-recomp: no Windows .zip or .7z release
+- fate6/goldeneye-ps4: no Windows .zip or .7z release
+- fatuhsa/ct3-recomp: no Windows .zip or .7z release
 - feanor-noldorin/ico-recomp: no Windows .zip or .7z release
 - Felipe-Gomes-Amorim/kirby-amazing-mirror-recomp: no Windows .zip or .7z release
 - FelipePrado0/SpartanPort: duplicate: fork of Supermedo/bloodborne_pc
@@ -327,6 +397,7 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - ficed/Braver: no Windows .zip or .7z release
 - fist-in/POW-Recompiled: repository not found
 - fladnaG86/Driveclub-Port-AppleSilicon: no Windows .zip or .7z release
+- FlaipyTheHost2/ShadowOfTheColossus-PC: no Windows .zip or .7z release
 - florinp93/xmd-recompiled: no Windows .zip or .7z release
 - FluffyQuack/rexglue-MetalSlugXX: no Windows .zip or .7z release
 - foreverWIP/s1-port: no Windows .zip or .7z release
@@ -339,22 +410,26 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - fulldivegames/sm64coopdx-VR-Standalone-Physics-based: no Windows .zip or .7z release
 - FuzzynessUK/Quest64-Recomp: duplicate: fork of Rainchus/Quest64-Recomp
 - gabbycat4/BOSRecomp: no Windows .zip or .7z release
+- gabbycat4/VayRecomp-EasyOnTheEyes: no Windows .zip or .7z release
 - gabbycat4/WarriorsOfTheEternalSunRecomp: no Windows .zip or .7z release
 - gabegm/nfshp2-recomp: no Windows .zip or .7z release
+- GabeSud0/pokeplatinum-3ds: no Windows .zip or .7z release
 - Gabrick75/fh2-recompiled: no Windows .zip or .7z release
 - gabrielbskk/mcla-recomp-rv: no Windows .zip or .7z release
 - gabrielofavero/pixel-recompilation: no Windows .zip or .7z release
+- Gadega/ship-of-gadeguion: no Windows .zip or .7z release
 - Gadge64/WWFNoMercyRecomp: duplicate: fork of jessetbh/WWFNoMercyRecomp
 - GamebreakerDev/Gamebreaker: no Windows .zip or .7z release
 - GASQBDUV/thps2x-handheld-ports: no Windows .zip or .7z release
 - gb92/ProjectRecomp: no Windows .zip or .7z release
 - gcsmith/Pilotwings64Recomp: repository not found
 - gcsmith/Superman64Recomp: repository not found
+- Gemfinja/3PErecomp: no Windows .zip or .7z release
 - GenissonEmilio/Futurama-Android: no Windows .zip or .7z release
 - geno55/deja-vu: no Windows .zip or .7z release
-- GenryTheFox0/OrbisGlue: repository not found
 - gerisson1996/MADAGASCAR-NX-PORT: no Windows .zip or .7z release
 - gerisson1996/RESIDENT-CODE-VERONICA-NX-PORT: no Windows .zip or .7z release
+- gerisson1996/SHH-NX-PORT: no Windows .zip or .7z release
 - GhostDucky13/Speed-Force-Justice-League-Heroes-Windows-Recompilation: no Windows .zip or .7z release
 - giangra/stuntdouble-reignition: no Windows .zip or .7z release
 - gibranfelix/oot-vr: no Windows .zip or .7z release
@@ -365,9 +440,11 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - Goldoire/fefw-recomp: repository not found
 - Goldoire/pokeemerald-dualscreen: no Windows .zip or .7z release
 - gooner-team/kar-recomp: repository not found
+- gorigamia/vib-ribbon-recomp: no Windows .zip or .7z release
 - goshavindtburg/NX1recomp: no Windows .zip or .7z release
-- Gothan15/astral-chain-pc-recomp-lumenite: repository not found
+- grant-might/Colosseum_Recomp: no Windows .zip or .7z release
 - GrayRats/ArmoredcoreV-Port: no Windows .zip or .7z release
+- GreenieSparkles/COD6-NX: no Windows .zip or .7z release
 - GreenNaugahyde/ZeldaWWHDRecompAndroid: no Windows .zip or .7z release
 - Grunttanamo/KarPur: no Windows .zip or .7z release
 - GTTeancum/OpenGTPS1: repository not found
@@ -376,42 +453,52 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - guilhermehanti/BLACK-XBERecomp-HD-Textures: duplicate: fork of TGP482/BLACK-XBERecomp
 - gumilastik/DKC1Recomp-Coop: duplicate: fork of elliotttate/DKC1Recomp
 - Guuzzeji/otogi-xunchain: no Windows .zip or .7z release
+- gwencrow/xenosaga-recomp: no Windows .zip or .7z release
 - ha7rock/blade2-mobile: no Windows .zip or .7z release
-- HAB3X/Biohazard-Outbreak-Mac: no Windows .zip or .7z release
+- haaisexyz/dead-aim-pc-port-public: no Windows .zip or .7z release
 - HAB3X/Crash-Twinsanity-Mac: no Windows .zip or .7z release
 - hapqe/ssbu-recomp: no Windows .zip or .7z release
+- hardkiller2565123123/NarutoStormGeneration: repository not found
 - hardsilinder/FableDroid: no Windows .zip or .7z release
 - Harold0777/eagle_five_recomp: no Windows .zip or .7z release
 - HassanB48/nsmb2-linux-recompiled: no Windows .zip or .7z release
+- HayatoG/tmc: no Windows .zip or .7z release
 - Hdmaniak/DishSoap: repository not found
 - HekamiAeon/GBO-Code-Fairy-PS4RT: no Windows .zip or .7z release
 - HekamiAeon/Sakura-Wars-PS4RT: no Windows .zip or .7z release
 - HekamiAeon/Star-Ocean-Integrity-and-Faithlessness-PS4RT: no Windows .zip or .7z release
 - HekamiAeon/valkyria-revolution-ps4rt: no Windows .zip or .7z release
+- Hellsing/Forbidden-Memories-Recompiled-Switch-Enhanced: no Windows .zip or .7z release
 - HenryKun55/celosia: no Windows .zip or .7z release
+- HerobrineTV/atlas-recomp: no Windows .zip or .7z release
 - Heromachine/AlienResurrection-Recompilation: no Windows .zip or .7z release
 - Heromachine/NightmareCreatures-Recompilation: no Windows .zip or .7z release
 - Heromachine/Tenchu-SA-Recomp: no Windows .zip or .7z release
+- herrtenma/tomodachi-life-ios: no Windows .zip or .7z release
 - Hexveil404/PokeZ-ARecomp: duplicate: fork of peiikai/LASRecomp
 - highcmd/chinatown-wars-psp-recomp: no Windows .zip or .7z release
 - highcmd/half-minute-hero-psp-recomp: no Windows .zip or .7z release
 - highcmd/ssx-on-tour-psp-recomp: no Windows .zip or .7z release
 - HikariCalyx/trill: no Windows .zip or .7z release
 - hk21x/007eon-recomp: no Windows .zip or .7z release
-- hk21x/50cent-recomp: no Windows .zip or .7z release
 - hk21x/fightnight2-recomp: no Windows .zip or .7z release
+- hk21x/juiced-recomp: no Windows .zip or .7z release
 - hk21x/nightfire-recomp: no Windows .zip or .7z release
 - hk21x/pgr1-recomp: no Windows .zip or .7z release
 - hk21x/pgr2-recomp: no Windows .zip or .7z release
 - hklbertrand-lab/ReKaguraX: no Windows .zip or .7z release
 - HLLArtyParty/WaveRace64RecompForAndroid: no Windows .zip or .7z release
 - holdmysocks/rusty-mcla: no Windows .zip or .7z release
+- Holymagi/Super3DXPlus-NX: no Windows .zip or .7z release
 - HookedBehemoth/OunceRecomp: no Windows .zip or .7z release
+- HopeAero/MLBPR2008-NX: no Windows .zip or .7z release
 - HopedWall/Hajinmon: no Windows .zip or .7z release
 - Hottuck71/Party9Recomp: no Windows .zip or .7z release
 - Hottuck71/PartyRecomp: no Windows .zip or .7z release
 - Hottuck71/ResortRecomp: no Windows .zip or .7z release
-- HUEVOMAN77/RedU: repository not found
+- Hottuck71/SportsRecomp: no Windows .zip or .7z release
+- HuevoMaker/SMB3-Recomp-UWP: no Windows .zip or .7z release
+- iAMstasiak/Wild-World-Recomped: no Windows .zip or .7z release
 - IamWilmar/castlevania-recomp: no Windows .zip or .7z release
 - IamWilmar/mhs2-recomp: no Windows .zip or .7z release
 - IamWilmar/p5r-recomp: no Windows .zip or .7z release
@@ -421,13 +508,17 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - igawa6/HarvestMoon64Recomp: no Windows .zip or .7z release
 - igawa6/Tomba2RecompDS: no Windows .zip or .7z release
 - ignzio/CB2-Online: no Windows .zip or .7z release
+- IGVartolu/halo3-ios-port-beta: no Windows .zip or .7z release
 - iHaiDeeZ/Conker-PS4: no Windows .zip or .7z release
 - iHaiDeeZ/Skylanders-PS4: no Windows .zip or .7z release
 - ihatecompvir/band3_recomp: no Windows .zip or .7z release
 - IkehKimci/lego-marvel-ps3-android-obb: no Windows .zip or .7z release
+- Indie-Modding-Games/dw-engine: no Windows .zip or .7z release
+- infriker/mini-ninjas-nx: no Windows .zip or .7z release
 - Invictus-potens/smt4-recomp: no Windows .zip or .7z release
 - iptory/pes6-native: no Windows .zip or .7z release
 - iron-jay/banjo_tooie_xbla_recomp: no Windows .zip or .7z release
+- ismaelbarbosadossantos100-hub/pes2013-android: no Windows .zip or .7z release
 - itar3/Fable2RecompMac: no Windows .zip or .7z release
 - itgmania/itgmania: no Windows .zip or .7z release
 - itouchdennis/scct-nx: no Windows .zip or .7z release
@@ -436,19 +527,29 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - itsbybanshee/wwe12-pc: duplicate: fork of iMrBurn/wwe12-pc
 - ItsNotRexed/Blueshell: no Windows .zip or .7z release
 - IvoFehn/EoWRecomp-Windows: no Windows .zip or .7z release
+- izzy2lost/Ghostship: no Windows .zip or .7z release
+- izzy2lost/Lighthouse: no Windows .zip or .7z release
+- izzy2lost/perfect_dark: no Windows .zip or .7z release
 - izzy2lost/SpaghettiKart: no Windows .zip or .7z release
+- izzy2lost/Starship: no Windows .zip or .7z release
 - J1mbo/cannonball-se: no Windows .zip or .7z release
 - JackPriceBurns/foxhollow: no Windows .zip or .7z release
 - jakehasemeyer/joy-ride-turbo-recompiled: no Windows .zip or .7z release
 - jaluraDEV/haniwa-bridge: repository not found
+- Jameriquiah/2ship2harkinian: no Windows .zip or .7z release
+- jamesisapro/SM64-PC-Port-WebGL-Offline-Edition-Deluxe: no Windows .zip or .7z release
 - Jauidev/Gears3Recomp: no Windows .zip or .7z release
 - Jauidev/GearsRecomp: no Windows .zip or .7z release
 - Jauidev/halo3recomp: no Windows .zip or .7z release
+- javierbule/aoe2-dc-recomp: no Windows .zip or .7z release
+- JaviRomero115/TimeSplitters-4-Recomp: no Windows .zip or .7z release
+- Jay-Collins/infinite-undiscovery-recomp: duplicate: fork of doc-haz/infinite-undiscovery-recomp
 - JayElDragon/blue-dragon-android: no Windows .zip or .7z release
 - JayElDragon/luigis-mansion-android: no Windows .zip or .7z release
 - JayElDragon/Paper-Boat-Android-Port: no Windows .zip or .7z release
 - jaylikesbunda/CrashoftheTitans-Wiicomp: no Windows .zip or .7z release
 - Jazzneo/gb3-recompiler: no Windows .zip or .7z release
+- Jazzneo/Iron-man-Recompiler: no Windows .zip or .7z release
 - Jazzneo/Marvel-Ultimate-Alliance-3-recomp: no Windows .zip or .7z release
 - jbcgames/sms-android: no Windows .zip or .7z release
 - jbond2003/COD2-BRO-XBERecomp: no Windows .zip or .7z release
@@ -477,6 +578,7 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - joojofc13-wq/HappyWarsRecompiled: no Windows .zip or .7z release
 - josealmon/hamtaro-native: no Windows .zip or .7z release
 - joseestebanmarinrincones-dot/oni2comp: no Windows .zip or .7z release
+- Joshspeakman/goldeneye-uplink: no Windows .zip or .7z release
 - josiahg2502-glitch/OogiesRevengeRecompiled: repository not found
 - josuloku-new/Fenix-Reborn: no Windows .zip or .7z release
 - Juanmote/master-of-darkness-recomp: no Windows .zip or .7z release
@@ -485,10 +587,14 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - JulioCacko/The-Order-1886_pc: duplicate: fork of FelipePrado0/SpartanPort
 - JulioHeroZ/Tenkaichi3Rust: no Windows .zip or .7z release
 - jv36/fifastreet2-recomp: no Windows .zip or .7z release
+- jvankooo/masseffect-cinnamon: no Windows .zip or .7z release
+- jzpgames/mmx-3ds: no Windows .zip or .7z release
 - kadraa-png/transformers-ps2-linux: no Windows .zip or .7z release
 - kaimeng114514/PSV-P5D-Asia-Recomp-port-PC: no Windows .zip or .7z release
 - KaKaShUruKioRa/A-Link-to-the-Past-Project: no Windows .zip or .7z release
 - kalasyan/fire-emblem-ss-recomp: no Windows .zip or .7z release
+- kalasyan/metroid-fs-recomp: no Windows .zip or .7z release
+- kalasyan/metroid-zm-recomp: no Windows .zip or .7z release
 - kalasyan/Wl4-recomp: no Windows .zip or .7z release
 - kandowontu/starfox-enhanced: repository not found
 - kandowontu2/UrbanRecomp: duplicate: fork of blackerking/UrbanRecomp
@@ -496,6 +602,7 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - Katon17/nfsmw-linux: no Windows .zip or .7z release
 - KawaiiBunga/MKVDCU-Recomp: no Windows .zip or .7z release
 - kazuyette/rr-decomp: no Windows .zip or .7z release
+- Ke619/WWE-SvR11-IOS: no Windows .zip or .7z release
 - keepvaibin/nebula: no Windows .zip or .7z release
 - Ken5998/fh1-reimagined-arm64: no Windows .zip or .7z release
 - Ken5998/fh2-recompiled-arm64: no Windows .zip or .7z release
@@ -506,7 +613,6 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - Ken5998/saints-reborn-arm64: no Windows .zip or .7z release
 - kensaiken/ExtremeFighters: no Windows .zip or .7z release
 - KG2G/vcop3-recomp: no Windows .zip or .7z release
-- KhakiHorizonBr/green-lantern-recomp: no Windows .zip or .7z release
 - khasinski/parasite-eve-decomp: no Windows .zip or .7z release
 - kholdfuzion/GoldenRecomp: no Windows .zip or .7z release
 - kiesxoxo/burnout-crash-recomp: no Windows .zip or .7z release
@@ -521,16 +627,19 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - kirby-letsgo/nightmare-creatures-decomp: no Windows .zip or .7z release
 - kirby-letsgo/tintin-prisoners-decomp: no Windows .zip or .7z release
 - Kirby64Ret/Kirby64Recomp: no Windows .zip or .7z release
+- Kiridor123/Project-Moga: duplicate: fork of krisztsa/OceanTriRecomp
 - kirklandsig/halo2-decompiled: no Windows .zip or .7z release
 - Kisenshin/final-fantasy-resonance-native-macos: no Windows .zip or .7z release
 - kitocato/bloodborne-linux-arm64: no Windows .zip or .7z release
+- klark231/mhrise-recomp: no Windows .zip or .7z release
 - koaque/Metropolismania-PC: no Windows .zip or .7z release
 - koels/UnleashedRecomp-macOS: no Windows .zip or .7z release
+- KoreanSeats1/MCLA-4iOS: no Windows .zip or .7z release
+- KostinKD/ds2scholar-nx: no Windows .zip or .7z release
 - krystalgamer/memories-decomp: no Windows .zip or .7z release
 - krystalgamer/spidey-decomp: no Windows .zip or .7z release
 - kuosuko/tomodachi-native: no Windows .zip or .7z release
 - kvse/dsr-native: no Windows .zip or .7z release
-- kxrxh/lollipop-chainsaw-recomp: no Windows .zip or .7z release
 - kyokoxdev/mw2nx: no Windows .zip or .7z release
 - lakshya16157/midtown-madness-3-PC-Native: no Windows .zip or .7z release
 - LanceSweatpants/Strikers-Quest-MR: no Windows .zip or .7z release
@@ -542,6 +651,7 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - lawlietl4/LostOdysseyRecomp: no Windows .zip or .7z release
 - Lazaer-YZY/ds2-sotfs-recomp: no Windows .zip or .7z release
 - lcsmcm/re-adventures-billy-mandy: no Windows .zip or .7z release
+- leandromedeirosfelix/HarpiaBr: no Windows .zip or .7z release
 - LeandroSSB/moh-vanguard-recomp: no Windows .zip or .7z release
 - leeashine/ot2-mobile: no Windows .zip or .7z release
 - LegendarySavageGamer/Geist-Recomp: no Windows .zip or .7z release
@@ -551,29 +661,33 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - LeoDeadware/NFSU2Deadware: no Windows .zip or .7z release
 - LeoDeadware/ROTKDeadware: no Windows .zip or .7z release
 - leomoon/tank-battles-recomp: no Windows .zip or .7z release
-- leonzordhue/PokemonStadium2-3DS: no Windows .zip or .7z release
+- leonzordhue/N64-3DS-Ports: no Windows .zip or .7z release
 - leoxcho/nicktoons-racing-recomp: no Windows .zip or .7z release
 - Leproide/MediEvilRecomp-ITA: duplicate: fork of BlackLabelHQ/MediEvilRecomp
+- liartes/torchlight-nx: no Windows .zip or .7z release
 - Lightmaxifrvr/UnleashedRecomp-NX2: no Windows .zip or .7z release
 - lilscarecrow/mean-bean-recomp: no Windows .zip or .7z release
 - LinksTech/CTR-Reload-Edition: no Windows .zip or .7z release
-- linkzenic/2ship2harkinian-Android: no Windows .zip or .7z release
 - linkzenic/2ship2harkinian-Ports: no Windows .zip or .7z release
-- linkzenic/Shipwright-Android: no Windows .zip or .7z release
 - linkzenic/Shipwright-Ports: no Windows .zip or .7z release
 - linkzenic/Zelda64Recomp-Android: no Windows .zip or .7z release
 - linuxopt/pla-recomp: no Windows .zip or .7z release
 - linuxopt/plza-recomp: no Windows .zip or .7z release
+- linuxopt/uc2-linux: no Windows .zip or .7z release
+- liolu/lego-star-wars-ii-the-original-trilogy-decomp: no Windows .zip or .7z release
 - literalynn/BurnoutDominatorReversed: no Windows .zip or .7z release
 - loteran/Triforce: no Windows .zip or .7z release
 - Louka2b/BlueOrb: no Windows .zip or .7z release
+- LoveRecompWithAI/bf3-pocket: no Windows .zip or .7z release
 - LoZazaMastro/RaceOneHub: repository not found
 - lswtcs-nx/lswtcs-nx: no Windows .zip or .7z release
 - LtCheeseburger/MVP-College-Baseball: no Windows .zip or .7z release
+- LucaBarden/rhf-recomp: no Windows .zip or .7z release
 - lucabravi/MonZaMac: no Windows .zip or .7z release
 - lucas-martinic/mario64mr: no Windows .zip or .7z release
 - Lucas-Tito/bt3xbx: no Windows .zip or .7z release
 - Lucas4411/ACNL-Recomp: no Windows .zip or .7z release
+- lucasfreitas611/Duke-Nuken-Time-To-Kill-Recomp-PT-BR: no Windows .zip or .7z release
 - lucasliet/BattleShip-remix: duplicate: fork of JRickey/BattleShip
 - luisxl15/METAL-GEAR-SOLID-2-Sons-of-Liberty-for-Android: no Windows .zip or .7z release
 - luisxl15/Strikers-Android-Port: no Windows .zip or .7z release
@@ -586,33 +700,41 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - Mabec-games/Table-Tennis-Rockstar-Linux: no Windows .zip or .7z release
 - Mabec-games/Tekken-3-for-Linux: no Windows .zip or .7z release
 - mabencs/Dragon-Age-Origins-Recomp-Android-Duo: no Windows .zip or .7z release
+- macgametest/nathan-drake-collection-macos: no Windows .zip or .7z release
 - macprotips/peggle2-mac: no Windows .zip or .7z release
 - maddog847/Tiger-Woods-PGA-Tour-2004-XBERecomp: no Windows .zip or .7z release
 - madpai/open-halo-project: no Windows .zip or .7z release
 - magicseb/blinx-recomp: no Windows .zip or .7z release
+- mahmoudizzat18-IS/IZZATscripts-NARUTO-STORM-Connections-NATIVE-Recompile-macOS: no Windows .zip or .7z release
 - malinkicat/ReAmped3: no Windows .zip or .7z release
 - mamcjr/BOTWRecompAndroid: no Windows .zip or .7z release
 - mamcjr/LASRecompAndroid: no Windows .zip or .7z release
 - mamcjr/TOTKDroid: no Windows .zip or .7z release
 - mamcjr/TOTKRecompAndroid: no Windows .zip or .7z release
+- ManIsCat2/sm64coopdx: no Windows .zip or .7z release
 - manjarqo/ps4-native-mac: no Windows .zip or .7z release
 - marcelkimo778-afk/LodeStar-Recomp: no Windows .zip or .7z release
 - MarcPique/mario-kart-wii-pc-builder: no Windows .zip or .7z release
 - MarcPique/Ratchet-and-Clank-Recomp: no Windows .zip or .7z release
 - mariopartyrd/marioparty4: no Windows .zip or .7z release
 - MarkPremier/EvolutionRecomp: no Windows .zip or .7z release
-- MaryNCRT/MORTAL-KOMBAT-GOLD-DECOMPILED: no Windows .zip or .7z release
+- marmota94/manhunt1_nx: no Windows .zip or .7z release
 - MaskeZenY/WindowWaker: no Windows .zip or .7z release
 - Masterllgod/midnight-club-3-dub-edition-remix-port-nativo: no Windows .zip or .7z release
 - Masterllgod/naruto-storm-revolution-port-nativo: no Windows .zip or .7z release
 - mateusfavarin/c1: no Windows .zip or .7z release
 - matfsouza/sh3vita: no Windows .zip or .7z release
 - MatiasRiveraC/SSX-Tricky-PC: no Windows .zip or .7z release
-- Matt122Shenk/silent-hill-pc-enhanced: duplicate: fork of SlickAmogus/silent-hill-decomp
+- Matt122Shenk/silent-hill-pc-enhanced: duplicate: fork of SlickAmogus/sh1pc
+- MattPonton/doa3-recomp: duplicate: fork of parkerallan/doa3-recomp
 - MattSG/midtown-madness-3-recomp: no Windows .zip or .7z release
-- MattSG/mm3-recomp: no Windows .zip or .7z release
 - matty45/Crackdown2-Recomp: no Windows .zip or .7z release
+- MattyKen619/Conker-PS3-Port: no Windows .zip or .7z release
+- MattyKen619/Pikmin-PS3-Port: no Windows .zip or .7z release
+- maurizi/ff9-3ds: no Windows .zip or .7z release
 - maximqaxd/halflife_dc: no Windows .zip or .7z release
+- Mayo0x0/BM64Recomp: duplicate: fork of RevoSucks/BM64Recomp
+- Mayo1970/melee-ps3: no Windows .zip or .7z release
 - mburkley/pacman-c: no Windows .zip or .7z release
 - MegaCadeDev/NaughtyBearRecomp: no Windows .zip or .7z release
 - Megami-Decomps/dds-decomp: no Windows .zip or .7z release
@@ -625,6 +747,8 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - Migcar69/mohpsxvr: no Windows .zip or .7z release
 - mikedesigns101-cell/OpenRAC-Commando: no Windows .zip or .7z release
 - MikeDX/div-columns: no Windows .zip or .7z release
+- mikeflare007/wwe2k14-recomp: no Windows .zip or .7z release
+- mikermak/hotd2-vr: no Windows .zip or .7z release
 - MikeTheSavage/chili-con-carnage-pc: no Windows .zip or .7z release
 - millennium-h4x0r/motorstorm-apocalypse-pc: no Windows .zip or .7z release
 - millennium-h4x0r/motorstorm-pacific-rift-pc: no Windows .zip or .7z release
@@ -639,12 +763,14 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - moesuito/gt4-staticrecomp: no Windows .zip or .7z release
 - mogeldev/SCDA-XBERecomp-android: no Windows .zip or .7z release
 - mohdrahk/Cold-Nuclear-Winter: no Windows .zip or .7z release
+- mokaillustra/mhgu-recomp-ios: no Windows .zip or .7z release
 - moralesrenzo31-dot/WarOfTheMonsters-Android: no Windows .zip or .7z release
 - MorsGames/sm64plus: no Windows .zip or .7z release
 - Mr-Renegade/DekooNut: no Windows .zip or .7z release
 - Mr4xd3mn/perfect-dark-android: no Windows .zip or .7z release
 - mrchrisster/futurama-quest: no Windows .zip or .7z release
 - mrchrisster/WarioWareTwistedRecomp: no Windows .zip or .7z release
+- mrnecromancer247/ghostbusters-reconnected: no Windows .zip or .7z release
 - mrOt4/DKC1Recomp-NX: duplicate: fork of elliotttate/DKC1Recomp
 - Mrsuss60/bloodborne_pc_windows_port: duplicate: fork of deadinside28/bloodborne_pc
 - mstan/Final-Fantasy-VII: duplicate: fork of TechnicallyComputers/Final-Fantasy-VII
@@ -652,33 +778,35 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - mstan/PaRappaTheRapperRecomp: duplicate: fork of kirby1237/PaRappaTheRapperRecomp
 - mstan/PocketMonstersStadiumRecomp: repository not found
 - Muhammad1259-sigma/totk-recomp: no Windows .zip or .7z release
+- murderbymodem/OpenCE-Onn-GoogleTV: no Windows .zip or .7z release
 - mxmstr/Burnout3Recomp: no Windows .zip or .7z release
 - mzzvxm/LARecomp: no Windows .zip or .7z release
 - NaGaa95/jetpackjoyride_nx: no Windows .zip or .7z release
 - NaGaa95/UnleashedRecomp-NX: no Windows .zip or .7z release
+- NahuelGenchi/sonic-advance-dreamport: no Windows .zip or .7z release
 - Nakamizake/Def-Jam-Fight-for-NY-Recomp: no Windows .zip or .7z release
 - Nanikoss/MZM-Reprimed: no Windows .zip or .7z release
 - NathanKneT/DuskOnVita: no Windows .zip or .7z release
 - nathsou/smb: no Windows .zip or .7z release
 - nautxx/drmario64_recomp_plus: no Windows .zip or .7z release
 - NebulaCoop/nebula-coop: no Windows .zip or .7z release
-- negroISO/doax3-fortune-pc: no Windows .zip or .7z release
-- negroISO/doax3-scarlet-pc: no Windows .zip or .7z release
 - neiove/Sonic-4-Recompiled-ps4: no Windows .zip or .7z release
 - neiove/Sonic-Unleashed-Recompiled-Ps4: no Windows .zip or .7z release
 - nepotira/smo-recomp-android: no Windows .zip or .7z release
 - NerunSmarts/ForzaRecomp: no Windows .zip or .7z release
 - NeverCookFirst/DimensionsRecomp: no Windows .zip or .7z release
+- NichlasEk/PS2_2_PS4: no Windows .zip or .7z release
 - Niecks90/medabots-nx: no Windows .zip or .7z release
 - Niecks90/sonicadvance-nx: no Windows .zip or .7z release
 - nikeymikey/bomberman-generation-moderngekko: no Windows .zip or .7z release
 - Nikman800/wiiplay-pc: no Windows .zip or .7z release
-- Nit3H8wk/smrpg-recompiled-linux: no Windows .zip or .7z release
+- Nit3H8wk/smrpg-recompiled-linux: repository not found
 - NJH-1001/RCRness: no Windows .zip or .7z release
 - nmqx/smo-recomp: no Windows .zip or .7z release
 - Noext/gta-sa-port: no Windows .zip or .7z release
 - NoRain211/doaxbv-re: no Windows .zip or .7z release
 - NotAn127/SM64-PC-Port-WebGL: no Windows .zip or .7z release
+- NotARanger97/WindWakerHDNX: no Windows .zip or .7z release
 - NotRexed/SkyboundTotk: repository not found
 - notsagxyz/Castaways-Recompiled: no Windows .zip or .7z release
 - nour9264/Cosmic-Recomp-work: no Windows .zip or .7z release
@@ -691,15 +819,20 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - nvd123-YT/MarioKartWiiCompiled-Enhanced: no Windows .zip or .7z release
 - nvd123-YT/PokemonPinballRecompiled: no Windows .zip or .7z release
 - nvd123-YT/WariosWoodsNESRecomp: no Windows .zip or .7z release
+- nx-mod/haloce-nx: no Windows .zip or .7z release
+- nxoblivion/NXOblivion: no Windows .zip or .7z release
 - Nycolazs/EoWRecomp: no Windows .zip or .7z release
 - Nycolazs/LASRecomp-Android-Plus: no Windows .zip or .7z release
 - Nycolazs/WindWakerHD-Android-Plus: no Windows .zip or .7z release
-- octagram-labs-group/Project-Underground: repository not found
-- octagram-labs-group/TCSCC-Recomp: repository not found
+- nydal91/graveyardkeeper2recomp: no Windows .zip or .7z release
+- nynjardin/motorstorm-apocalypse-recomp: no Windows .zip or .7z release
+- octagram-labs-group/Project-Gauntlet: repository not found
 - OddTrie/S2Recomp: no Windows .zip or .7z release
+- odinong/windfall: no Windows .zip or .7z release
 - Odrannnn/MetroidPrime2Port: repository not found
 - Odrannnn/MetroidPrimePort: repository not found
 - ogdanimal/Goemon64Recomp-Android: no Windows .zip or .7z release
+- OGmidway/The-Warriors-Xbox-Recomp: no Windows .zip or .7z release
 - oktanon/SMAS-Xbox-360: no Windows .zip or .7z release
 - Okxmir/chibi-robo-zip-lash-recompiled: no Windows .zip or .7z release
 - Okxmir/kirby-triple-deluxe-recompiled: no Windows .zip or .7z release
@@ -709,23 +842,47 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - Okxmir/yo-kai-watch-2-recompiled: no Windows .zip or .7z release
 - oldrusty-gg/rust-yugi-dotr: no Windows .zip or .7z release
 - olink9/driver1-decomp: no Windows .zip or .7z release
+- omegakatana92/-Pinball-Revenge-of-the-Gator-Recomp: no Windows .zip or .7z release
 - omegakatana92/Armored-Core-Recomp: no Windows .zip or .7z release
 - omegakatana92/Bloody-Roar: no Windows .zip or .7z release
 - omegakatana92/CrashBandicootRecomp: no Windows .zip or .7z release
+- omegakatana92/Dragon-Warrior-I-II-Recomp: no Windows .zip or .7z release
+- omegakatana92/Dragon-Warrior-III-Recomp: no Windows .zip or .7z release
+- omegakatana92/F-Zero-Recomp: no Windows .zip or .7z release
+- omegakatana92/Final-Fantasy-Adventure-Recomp: no Windows .zip or .7z release
 - omegakatana92/Gundam-Seed-Battle-Assault-Recomp: no Windows .zip or .7z release
+- omegakatana92/Lufia-The-Legend-Returns-Recomp: no Windows .zip or .7z release
 - omegakatana92/Macross-Do-You-Remember-Love-Recomp: no Windows .zip or .7z release
 - omegakatana92/Macross-VFX-2-Recomp: no Windows .zip or .7z release
+- omegakatana92/Pokemon-Pinball-Recomp: no Windows .zip or .7z release
+- omegakatana92/Raycrisis-Series-Termination-Recomp: no Windows .zip or .7z release
+- omegakatana92/Rayforce-Recomp: no Windows .zip or .7z release
+- omegakatana92/Real-Bout-Fatal-Fury-Dominated-Mind-Recomp: no Windows .zip or .7z release
+- omegakatana92/Rising-Zan-The-Samurai-Gundam-Recomp: no Windows .zip or .7z release
 - omegakatana92/Robotech-Battlecry-Recomp: no Windows .zip or .7z release
 - omegakatana92/Samuai-Shodown-Warriors-Rage-Recomp: no Windows .zip or .7z release
 - omegakatana92/Samurai-Western-Recomp: no Windows .zip or .7z release
 - omegakatana92/Super-Dimension-Fortress-Macross-Scrambled-Valkyrie-Recomp: no Windows .zip or .7z release
+- omegakatana92/Super-Mario-Land-2-The-Golden-Coins: no Windows .zip or .7z release
+- omegakatana92/Super-Mario-Land-Recomp: no Windows .zip or .7z release
+- omegakatana92/Super-Robot-Pinball-Recomp: no Windows .zip or .7z release
+- omegakatana92/Super-Robot-Wars-Recomp: no Windows .zip or .7z release
+- omegakatana92/The-Legend-of-Zelda-Oracles-of-ages-Recomp: no Windows .zip or .7z release
+- omegakatana92/The-Legend-of-Zelda-Oracles-of-Seasons-Recomp: no Windows .zip or .7z release
+- omegakatana92/Wario-Land-II-Recomp: no Windows .zip or .7z release
+- omegakatana92/Yu-Gi-Oh-Dark-Duel-Stories-Recomp: no Windows .zip or .7z release
 - omegakatana92/ZOE-Recompiled: no Windows .zip or .7z release
 - omenhachi/geometry-wars-2-pc-plus: duplicate: fork of saulob/geometry-wars-retro-evolved-2-recompiled
 - One-Piece-Unlimited-Cruise-Episode-1/opuc1-recomp: no Windows .zip or .7z release
+- One-Piece-Unlimited-Cruise-Episode-1/opuc2-recomp: no Windows .zip or .7z release
+- onedeck-launcher/crash-nitro-komp: no Windows .zip or .7z release
+- onedeck-launcher/komp-fu-chaos: no Windows .zip or .7z release
+- onedeck-launcher/star-wars-obi-comp: no Windows .zip or .7z release
 - oneup03/BanjoRecomp3D: duplicate: fork of BanjoRecomp/BanjoRecomp
 - oneup03/dino-recomp-3D: duplicate: fork of DinosaurPlanetRecomp/dino-recomp
 - oneup03/Donkey-Kong-64-3D: duplicate: fork of Rainchus/Donkey-Kong-64-Recompiled
 - oneup03/Goemon64Recomp3D: duplicate: fork of klorfmorf/Goemon64Recomp
+- oneup03/perfect_dark_3D: duplicate: fork of perfect-dark-pc-port/perfect_dark
 - oneup03/Tooie3D: no Windows .zip or .7z release
 - OPaiva-1721/monster-high-recomp: no Windows .zip or .7z release
 - OPaiva-1721/naruto-storm-recomp: no Windows .zip or .7z release
@@ -734,7 +891,8 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - OriginalSwayze/crusader-of-centy-recomp: no Windows .zip or .7z release
 - OriginalSwayze/greendog-recomp: no Windows .zip or .7z release
 - OriginalSwayze/Streets-of-Rage-Collection-Recomp: no Windows .zip or .7z release
-- OriginalSwayze/Streets-Of-Rage-Recomp: no Windows .zip or .7z release
+- osamalvzx/tom-jerry-war-of-the-whiskers-pc: no Windows .zip or .7z release
+- ospring1/BlackDefinitiveHDPC: no Windows .zip or .7z release
 - otavix010/fifa-street-2-pc: no Windows .zip or .7z release
 - OTPR26/ReMasked: duplicate: fork of tgacquin/mm3d-dekui
 - Oussama268/ShadowOfTheColossus-PC: duplicate: fork of AjncSystem/ShadowOfTheColossus-PC
@@ -745,29 +903,38 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - PabloVSouza/typex2-recomp: no Windows .zip or .7z release
 - pahorema/kartnative: no Windows .zip or .7z release
 - panedivitasei/CrashCourse2Recomp: no Windows .zip or .7z release
+- PanosK92/sega_gt_online_recompilation: no Windows .zip or .7z release
+- papand7/007-NightFire-Remastered: no Windows .zip or .7z release
 - papand7/Battlefield-1943-BC-Recompilation: no Windows .zip or .7z release
 - papand7/Battlefield-Recompilation-Project: no Windows .zip or .7z release
-- papand7/motorstorm-pacific-rift-native: no Windows .zip or .7z release
 - papand7/nightfire-recomp: no Windows .zip or .7z release
 - patchzyy/Wiicompiled: no Windows .zip or .7z release
 - patheticaesthetic94/water-storm: no Windows .zip or .7z release
 - paulogaab21/ufc3recomp: repository not found
 - paviv14/TraumaTeam-Resuscitated: no Windows .zip or .7z release
 - penettrator/prototype2-nx: no Windows .zip or .7z release
+- Pepin208/uncharted_pc_linux: no Windows .zip or .7z release
+- PepperBelly01/AARoaS-XBERecomp: no Windows .zip or .7z release
+- Peterrppl/Ghostship: duplicate: fork of HarbourMasters/Ghostship
 - Petexy/Golden-Fist-Launcher: no Windows .zip or .7z release
 - Petexy/Tekken-Tag-2-Ultimate-Edition: no Windows .zip or .7z release
 - pettersdark/SymphonyRecomp-DUAL: no Windows .zip or .7z release
 - pettersdark/SymphonyRecomp-Ultimate: no Windows .zip or .7z release
 - PhantasmProject/gt2-android: no Windows .zip or .7z release
 - Pheenoh/khcom: no Windows .zip or .7z release
+- Phenos69/Triforce-Recomp: no Windows .zip or .7z release
 - phoboslab/wipeout-rewrite: no Windows .zip or .7z release
 - Phroster/DisruptorRecomp: no Windows .zip or .7z release
 - piconet-live/piconet-launcher: no Windows .zip or .7z release
+- piecarlos/circle-of-moon-recomp: no Windows .zip or .7z release
+- pipebrain/DKC1RecompWeb: no Windows .zip or .7z release
 - piuzera/JUSDecomp: no Windows .zip or .7z release
 - PixDel/SSARecomp-Android: no Windows .zip or .7z release
 - PlasteredCrab/gw2-rs: no Windows .zip or .7z release
+- platonovns/sh-3ds: no Windows .zip or .7z release
 - PotatoRecomp/B2HWii-Android: no Windows .zip or .7z release
 - PotatoRecomp/CGT-XBERecomp: no Windows .zip or .7z release
+- PotatoRecomp/Fatal-Frame-Collection-Android: no Windows .zip or .7z release
 - PotatoRecomp/RE4Wii-Android: no Windows .zip or .7z release
 - PotatoRecomp/Underground-2-Android: no Windows .zip or .7z release
 - PowerBeef/d2r-metal: no Windows .zip or .7z release
@@ -778,12 +945,15 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - pret/pokepinballrs: no Windows .zip or .7z release
 - pret/pokeplatinum: no Windows .zip or .7z release
 - psxrestore/VeronicaRecomp: no Windows .zip or .7z release
+- pushbackgames/cat-in-the-hat-mac-port: no Windows .zip or .7z release
+- q8fft/Nekketsu-Soccer-Recomp: no Windows .zip or .7z release
+- QuietClubGames/ReBusters2nd: no Windows .zip or .7z release
 - QuietClubGames/ReSho64: no Windows .zip or .7z release
 - r2bir2/scda-recomp: no Windows .zip or .7z release
 - RAC-Native/rac1-native-game: no Windows .zip or .7z release
 - RaccoonRecomp/ResidentEvilOutbreakRecompiled: no Windows .zip or .7z release
-- RaddSpencer/BioNick2: no Windows .zip or .7z release
 - RaddSpencer/DevasJoy: no Windows .zip or .7z release
+- rafaeldcromao-lab/smb3-native-recomp: no Windows .zip or .7z release
 - rafidwayne/speedbreaker-windows-unofficial: no Windows .zip or .7z release
 - Raftacon/sierra-romeo-ao2-pc-port: no Windows .zip or .7z release
 - rages4calm/babel-recomp-companion: duplicate: fork of mrOt4/babel-recomp
@@ -793,9 +963,11 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - RanggaCasper/Black-Android: no Windows .zip or .7z release
 - RanggaCasper/MostWanted-Android: no Windows .zip or .7z release
 - RanggaCasper/ShaolinMonks-Android: no Windows .zip or .7z release
+- ranting-soberly/half-life-decay-linux-installer: no Windows .zip or .7z release
 - Raphix91/BananaNative: no Windows .zip or .7z release
 - rapidsamphire/AC6Recomp: no Windows .zip or .7z release
 - RayCarrot/Rayman3Readvanced: no Windows .zip or .7z release
+- RaykaFpp/BMX-XXX-Recomp-Android: no Windows .zip or .7z release
 - Razoc/Akibot: duplicate: fork of imnotsharingmyname/pcportastrobot
 - re-rac/rerac-launcher: no Windows .zip or .7z release
 - reburndev/reburn3: no Windows .zip or .7z release
@@ -805,12 +977,15 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - redC0rvus/doa4-recomp-suite: no Windows .zip or .7z release
 - redtreerat/Crash-Team-Racing-Nitro-Fueled-MacOS: no Windows .zip or .7z release
 - RemakerGamee/RetroRemakes-PS3-Ports: no Windows .zip or .7z release
+- RemakerGamee/rush2049-original-pc: no Windows .zip or .7z release
 - RenanQueiroz/mcla-recomp: duplicate: fork of holdmysocks/mcla-recomp
 - rensoftworks/Armored-core-ReAnswered: no Windows .zip or .7z release
 - retrogameworld/Forgotten-Sands-Android-Recomp: no Windows .zip or .7z release
+- retronative/fm4-recomp: no Windows .zip or .7z release
 - retronative/recarbon: no Windows .zip or .7z release
 - revvv991/uncharted-android: no Windows .zip or .7z release
 - RexxColder/BT2-Recomp: no Windows .zip or .7z release
+- ribeirogustav/downhill-revived-ios: no Windows .zip or .7z release
 - RichardFontoura/gowa-pc: no Windows .zip or .7z release
 - Rinnegatamante/Crash-Team-Racing-High-Octane: duplicate: fork of CTR-tools/ctr-native
 - Rinnegatamante/Lighthouse: no Windows .zip or .7z release
@@ -819,10 +994,12 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - riseio/Jet-Force-Capricorn: no Windows .zip or .7z release
 - riseio/project-bumble: no Windows .zip or .7z release
 - riseio/TWIPE_00Sheven: no Windows .zip or .7z release
+- rishwajeet/ben10-protector-of-earth-ios: no Windows .zip or .7z release
 - robertoqimin/battride-war-sousei-port: no Windows .zip or .7z release
 - RobGreenUK/Ridge-Racer-PS1-Recomp: no Windows .zip or .7z release
 - RobGreenUK/Ridge-Racer-Revolution-PS1-Recomp: no Windows .zip or .7z release
 - robin994/battleship-vita: no Windows .zip or .7z release
+- Rodrigo-K-Fuchs/Kakuna-s-Recomp: repository not found
 - Rotmill/Dino-Crisis-Modern-Edition: no Windows .zip or .7z release
 - Royal2-4/Lake-Trio: duplicate: fork of xgcModding/platinum
 - RuiNelson/StreetsOfRageProject: no Windows .zip or .7z release
@@ -833,11 +1010,13 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - S95Sedan/lifeline: no Windows .zip or .7z release
 - saifkabirasif/decomps: no Windows .zip or .7z release
 - saintiron82/macross30-releases: no Windows .zip or .7z release
+- sal063/AC3-decomp: no Windows .zip or .7z release
 - sal063/Ace-Combat-3-static-recompilation: no Windows .zip or .7z release
 - sal063/Ace-Combat-5-Static-recompilation: no Windows .zip or .7z release
-- sal063/Ace-Combat-X-Recompilation: no Windows .zip or .7z release
+- sal063/Ace-Combat-X-Recompilation: repository not found
 - Sampreeth004/nfs-carbon-recomp: no Windows .zip or .7z release
 - samuelit0davila/fifa-street-pc-port: no Windows .zip or .7z release
+- samuelMadureira23/lbp-port: no Windows .zip or .7z release
 - samyost1/tmc-android: no Windows .zip or .7z release
 - samyost1/zelda3-android: no Windows .zip or .7z release
 - Sanjg2626/OpenNectar-Quest-GitHub: no Windows .zip or .7z release
@@ -856,17 +1035,22 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - sargeeva/rumble-recomp: no Windows .zip or .7z release
 - SAT-R/sa2: no Windows .zip or .7z release
 - satperm/iss_mac_port: no Windows .zip or .7z release
-- scandro1d/JetpackJoyride-PC-recomp: no Windows .zip or .7z release
+- sBananz/nbastreet3: no Windows .zip or .7z release
+- scandro1d/ContraForce-PC-recomp: no Windows .zip or .7z release
+- scandro1d/DoubleDragon-NES-Collection-PC-recomp: no Windows .zip or .7z release
 - scandro1d/ShootManyRobots-PC-recomp: no Windows .zip or .7z release
+- schuler-ph/nsmbw-switch: no Windows .zip or .7z release
 - ScikuVRC/DefJamFFNY-Remastered-Online: no Windows .zip or .7z release
 - Scotho/socom-unzipped: no Windows .zip or .7z release
 - Scrambled-Beans/drmbm-md-disasm: no Windows .zip or .7z release
 - sdiraimondo/KetsuiRecomp: no Windows .zip or .7z release
 - sebaz07/crashwoc-vita: no Windows .zip or .7z release
+- second-save/tengai-makyou-ziria-recomp: no Windows .zip or .7z release
 - secretpray/Black: no Windows .zip or .7z release
 - secretpray/burnout-revenge: no Windows .zip or .7z release
 - sennecaelen/melee-ace-unlocked: no Windows .zip or .7z release
 - sergiomanzur/cvlod_recomp: duplicate: fork of fliperama86/cvlod_recomp
+- sergiomanzur/Project-Midas: duplicate: fork of murkantor/Project-Midas
 - sergiomanzur/SymphonyRecomp: no Windows .zip or .7z release
 - sethlikepie/Gow2HD-Windows: no Windows .zip or .7z release
 - SeveerJ/Ghoulies_PC_Recomp: no Windows .zip or .7z release
@@ -877,6 +1061,7 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - shana2203/Mobius01: no Windows .zip or .7z release
 - ShayVD/spyro-vita: no Windows .zip or .7z release
 - shehab4546/RatchetPort: duplicate: fork of FelipePrado0/SpartanPort
+- shihabal3amri/tom-jerry-war-of-the-whiskers-pc: no Windows .zip or .7z release
 - ShinyWindow/Shipwright-VR: duplicate: fork of HarbourMasters/Shipwright
 - shipa-2/Xerenge: no Windows .zip or .7z release
 - Shy/BoktaiRecomp: no Windows .zip or .7z release
@@ -884,10 +1069,15 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - SilversRayGA/Cha-Cha-Plus: duplicate: fork of BoyClinton/Cha-Cha
 - simipoB/Galar-Native-Android: no Windows .zip or .7z release
 - Simon358/ctr-native-android: no Windows .zip or .7z release
+- simonizer2409/EverybodysTennis-Recomp: no Windows .zip or .7z release
 - singlemate/RunnerRecompiled: no Windows .zip or .7z release
 - SirSymo/SM2-Recomp: no Windows .zip or .7z release
 - Skate-2-Team/sk82-recomp: no Windows .zip or .7z release
 - SkiddyToast/Crackdown: no Windows .zip or .7z release
+- slex2jf/Project-Tandem--ANDROID: no Windows .zip or .7z release
+- slex2jf/Project-Tandem-Linux: no Windows .zip or .7z release
+- SlickAmogus/silent-hill-decomp: no Windows .zip or .7z release
+- SlickAmogus/silenthill-online: no Windows .zip or .7z release
 - sloppinheimer/genma-onimusha-port: no Windows .zip or .7z release
 - sm64-port/sm64-port: no Windows .zip or .7z release
 - sm64pc/sm64ex: no Windows .zip or .7z release
@@ -898,6 +1088,7 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - snicolast/SegaRally2Native: no Windows .zip or .7z release
 - snicolast/StarWarsTrilogyNative: no Windows .zip or .7z release
 - SNO2207/WindowSmash: no Windows .zip or .7z release
+- snzhkhd/King-s-Field-PC: no Windows .zip or .7z release
 - solbakk47-a11y/Banjo-Tooie-Recompiled: no Windows .zip or .7z release
 - Solid7s/nfshp2-macos: no Windows .zip or .7z release
 - Sonic1908/NewAdventuresOfSonic-Recompiled: no Windows .zip or .7z release
@@ -939,11 +1130,11 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - Starkka15/spyro-aht-pc: no Windows .zip or .7z release
 - Starkka15/spyro-anb-pc: no Windows .zip or .7z release
 - Starkka15/spyro-dotd-pc: no Windows .zip or .7z release
+- stefredcore/Nightfire-Recomp: no Windows .zip or .7z release
 - StevensND/Gears-NX: no Windows .zip or .7z release
 - stingziz0u/mk64-ps3: no Windows .zip or .7z release
 - stingziz0u/smashps3: no Windows .zip or .7z release
 - StopSine/GGA64Recomp: duplicate: fork of klorfmorf/Goemon64Recomp
-- Stormy1701/dd2enhanced: no Windows .zip or .7z release
 - STS78721/MKW-THWOMP: no Windows .zip or .7z release
 - STS78721/ORBIT: no Windows .zip or .7z release
 - STS78721/SUNHOUND: no Windows .zip or .7z release
@@ -953,6 +1144,7 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - superheher/south-park-tower-defence-recomp: no Windows .zip or .7z release
 - Supermedo/bloodborne_pc: duplicate: fork of deadinside28/bloodborne_pc
 - SuperSenad/Ultra-Instinct-Tears: no Windows .zip or .7z release
+- surblazer/legobatman-recomp: no Windows .zip or .7z release
 - Suspence00/digdug-decomp: no Windows .zip or .7z release
 - svera/model1-recomps: duplicate: fork of mr-finster/vf1-recomp
 - swaymun/AC-Recomp: no Windows .zip or .7z release
@@ -963,17 +1155,18 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - sweatyeggs69/MinCap: no Windows .zip or .7z release
 - sweatyeggs69/SuperSaga: no Windows .zip or .7z release
 - sweeax-exe/ffny-online: no Windows .zip or .7z release
+- swifteves/JoustDecomp-AltStore: no Windows .zip or .7z release
 - T5eng/nxnative_totk: no Windows .zip or .7z release
 - tangerineturtle1/NX2navi: no Windows .zip or .7z release
 - tangosdev/sm64ds-decomp: no Windows .zip or .7z release
 - tanihad/Sly-2-Native-Pc-port: no Windows .zip or .7z release
 - TanookiStudios/VPW64DeluxeRecomp: no Windows .zip or .7z release
 - tarball/doa4-recomp: no Windows .zip or .7z release
-- tarball/doax2-recomp-releases: no Windows .zip or .7z release
 - tarball/doax2-recomp: no Windows .zip or .7z release
 - tbittech/kof2002um-nx: no Windows .zip or .7z release
 - Team-Beef-Studios/BeefRaiderXR: no Windows .zip or .7z release
 - TechHookDev/Ocarune: no Windows .zip or .7z release
+- techman771/nier-recomp: no Windows .zip or .7z release
 - TechnicallyComputers/BattleShip: duplicate: fork of JRickey/BattleShip
 - TekRantGaming/sms-pc-port: repository not found
 - Tenome/Excitebike--Bun-Bun-Mario-Battle: no Windows .zip or .7z release
@@ -986,65 +1179,89 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - The128ReBits/obiwan-pc-port: no Windows .zip or .7z release
 - thebardockgames/Precursor: no Windows .zip or .7z release
 - TheBiemGamer/GiantsRecomp: no Windows .zip or .7z release
+- thebigredder/lm3-recomp: no Windows .zip or .7z release
+- TheBozos/Amplitude_Recomp: no Windows .zip or .7z release
 - TheBozos/VP2S_Recomp: no Windows .zip or .7z release
 - theclub654/ProjectCane: no Windows .zip or .7z release
 - TheCodeGuardian/AliceMacnessReturns: no Windows .zip or .7z release
 - thefixinhixon/TheMawRecomp: no Windows .zip or .7z release
-- thegh0sts/007-QOS-X360-PORT: no Windows .zip or .7z release
-- thegh0sts/EAT-LEAD-X360-PORT: no Windows .zip or .7z release
 - thegh0sts/NHL-19-PS4-PORT-WINDOWS: duplicate: fork of GNSB/UFC-3-PS4-PORT-LINUX-WINDOWS
 - thegh0sts/SS2R: duplicate: fork of GetLostIn/CTR-NitroFueled-PC
 - TheGh0stShip/Nagano-Winter-Olympics-98-N64: no Windows .zip or .7z release
+- thekovic/vlak64: no Windows .zip or .7z release
+- TheM3dium/mareshine: no Windows .zip or .7z release
 - TheMagnumChad/PokeZ-ARecomp-Online: repository not found
 - TheMoonPeople/Chronicle: no Windows .zip or .7z release
 - TheMoonPeople/ChronicleTwo: no Windows .zip or .7z release
 - TheOmega-hash/X-Men-2-Remastered: duplicate: fork of crabsmack/xmen2-pc
+- ThePlayer14/project-eleven-recomp: no Windows .zip or .7z release
 - ThePlayer14/project-gate-recomp: no Windows .zip or .7z release
 - TheREALChosen8ball/Spongebob-s-Truth-or-Square-Recomp: no Windows .zip or .7z release
 - TheSaltTrader/Ninja-s-Dawn---A-Ninja-Gaiden-2-Recompilation-Project: repository not found
-- Thiago86/ct2_recomp_Crazy_Taxi_2_Dreamcast_static_recompilation_e_sh4: no Windows .zip or .7z release
+- TheShmupDev/terra-diver-enhanced-edition: no Windows .zip or .7z release
+- thiccboi2/IQRecomp: no Windows .zip or .7z release
 - ThisIsAkill/Table-Tennis-Linux: no Windows .zip or .7z release
 - Thorhax/ChaotixRecompiled: no Windows .zip or .7z release
+- Thorhax/scudrace-nx: no Windows .zip or .7z release
+- timboat/dark-souls-ps3-recomp: no Windows .zip or .7z release
+- Timdeuces/MetroidPrime2Port: no Windows .zip or .7z release
 - timftw21/scoobymm-recompilation: no Windows .zip or .7z release
 - timftw21/smbd-recompilation: no Windows .zip or .7z release
 - Tiptup300/TheNewT64risRecomp: no Windows .zip or .7z release
+- Tobic-99/gunforce2-vita: no Windows .zip or .7z release
+- Tobic-99/mystwarr-vita: no Windows .zip or .7z release
+- Tobic-99/nbbatman-vita: no Windows .zip or .7z release
 - tools81/link-faces-of-evil-static-recomp: no Windows .zip or .7z release
 - tools81/nfl-head-coach-09-static-recomp: no Windows .zip or .7z release
 - toowasmir/WebOfShadowsRecomp: repository not found
+- Trinalord777/DK64Recomp-NX: no Windows .zip or .7z release
+- trishatiqui1224-ai/dmc4-ios: no Windows .zip or .7z release
+- trishatiqui1224-ai/fnc-ios: no Windows .zip or .7z release
+- trishatiqui1224-ai/L4D2_IOS: no Windows .zip or .7z release
+- trishatiqui1224-ai/NFSC_IOS: no Windows .zip or .7z release
+- trishatiqui1224-ai/tekken6-ios: no Windows .zip or .7z release
 - trrrrrrrrrree/gaki-kurobikari-recomp: no Windows .zip or .7z release
-- truwa/nathan-drake-collection-macos: no Windows .zip or .7z release
 - tsapZ/GiantsRecomp: no Windows .zip or .7z release
 - tsapZ/ImaginatorsRecomp: no Windows .zip or .7z release
 - tsapZ/SSARecomp: no Windows .zip or .7z release
 - tsapZ/SuperChargersRecomp: no Windows .zip or .7z release
 - tsapZ/SwapForceRecomp: no Windows .zip or .7z release
 - tsapZ/TrapTeamRecomp: no Windows .zip or .7z release
+- twelvehourstime/wet-recomp: no Windows .zip or .7z release
 - twist84/halo3_cache_release_recomp: no Windows .zip or .7z release
 - udarmolota/XDroid360: no Windows .zip or .7z release
 - ughman/c2c: no Windows .zip or .7z release
 - umagamer83182/Shinobido-Way-of-the-Ninja-Native-PC-Port: no Windows .zip or .7z release
+- UnbrokenHT/tagforcerecomp-preview: no Windows .zip or .7z release
 - unisasquatch/dimensions-rebricked: no Windows .zip or .7z release
 - UniversalQuacks/TwilightEclipse: repository not found
 - Unkn0wnAli4n/TOoT-R: no Windows .zip or .7z release
 - UnknuwProjects/Black-Continue: no Windows .zip or .7z release
 - username-promised-to-me-3000-years-ago/inFAMOUSreborn-AppleSilicon: no Windows .zip or .7z release
 - uzir1127/Ace-Combat-X-Recompilation: no Windows .zip or .7z release
+- vaduur/LibertyRecompAndroid: no Windows .zip or .7z release
 - VaGNaroK/dantes-inferno-linux: no Windows .zip or .7z release
 - VandalsEmpire/lain-psx-decompiled-android: no Windows .zip or .7z release
 - vasist15-source/BOTWRecomp: no Windows .zip or .7z release
 - venom13/pokefirered-dualscreen: no Windows .zip or .7z release
+- vgrichina/battlecity: no Windows .zip or .7z release
 - vgs499p/gt4-recomp-mac: no Windows .zip or .7z release
+- vibepollionkun/Natsuiro_recomp: no Windows .zip or .7z release
+- vini1264/DOA2U-XBERecomp: no Windows .zip or .7z release
+- VistaLargaGames/WWF-No-Mercy-Quest-3-Standalone-: no Windows .zip or .7z release
 - vitaslop/DinosaurPlanetRecomp-Vita: no Windows .zip or .7z release
 - VitoMiguelF/crashott-pc: no Windows .zip or .7z release
 - vitoralvesdev/recomp-ps2-pc-disneys-extreme-skate-adventure: no Windows .zip or .7z release
 - vjravenlight/shadow-moses-web: no Windows .zip or .7z release
-- Vnnc1/MK8-online: no Windows .zip or .7z release
+- VoidPassenger/HarvestMoonNativeEdition: duplicate: fork of RodoLy/HarvestMoonSnesDecomp
 - Volverine-Dude/black-pc-coop: no Windows .zip or .7z release
 - vr4all-standalone/survivor2-code-veronica-vr: no Windows .zip or .7z release
 - vyanhursky/DefJamFFNY-recomp: no Windows .zip or .7z release
 - vzepec/ac3-decomp: no Windows .zip or .7z release
+- Wahadinho/SCDA-XBERecomp-iOSPort: no Windows .zip or .7z release
 - Wannamingo/DOA3: no Windows .zip or .7z release
 - wanszai/Virtua-Racing---Xbox360: no Windows .zip or .7z release
+- warshack4874/fmx64: no Windows .zip or .7z release
 - wasdconnor/MajorasMask360: no Windows .zip or .7z release
 - wastelandgunner/pokemon-colosseum-recompiled: no Windows .zip or .7z release
 - Waterdish/2ship2harkinian-Android: no Windows .zip or .7z release
@@ -1058,10 +1275,12 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - whompay/inFAMOUS2reborn: no Windows .zip or .7z release
 - whompay/inFAMOUSreborn: no Windows .zip or .7z release
 - whompay/SaintsReborn: no Windows .zip or .7z release
+- WINDROID-EMU/MK4-RECOMP: no Windows .zip or .7z release
 - wipeout-phantom-edition/wipeout-phantom-edition: no Windows .zip or .7z release
+- Wiredlainn-afk/Bakugan-NX: no Windows .zip or .7z release
 - WistfulHopes/DBZ1: no Windows .zip or .7z release
 - WistfulHopes/RB2: no Windows .zip or .7z release
-- wizydeka-lang/naruto-storm3-recomp: no Windows .zip or .7z release
+- wize-logic/melee-wii: no Windows .zip or .7z release
 - wizydeka-lang/NarutoRevXbox: no Windows .zip or .7z release
 - WK2D/White-Knight-Chronicles-2-Recomp: no Windows .zip or .7z release
 - WNBDEV/alter-echo-recomp: no Windows .zip or .7z release
@@ -1071,26 +1290,38 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - wootbeer/gsrandroid: no Windows .zip or .7z release
 - WR3CKINGBALL/tssm-recomp: no Windows .zip or .7z release
 - Wuteva/RogueTripRecomp: no Windows .zip or .7z release
+- xador19/Tales-of-the-Abyss-ios-port-thing: no Windows .zip or .7z release
 - xander-haj/Z3R-Launcher: no Windows .zip or .7z release
 - xandoxan65/segarally95-recomp: no Windows .zip or .7z release
 - XAndromedaXR/PORTHEON: duplicate: fork of GNSB/UFC-3-PS4-PORT-LINUX-WINDOWS
 - xdivorex-gif/spiderman-2002-pc: no Windows .zip or .7z release
+- xdtoad/killer-instinct-recomp: no Windows .zip or .7z release
 - xenophobentx/takedawn: no Windows .zip or .7z release
 - xenosagaport/xenosaga-trilogy-port: no Windows .zip or .7z release
 - xenosworks/dusklight-xenon: no Windows .zip or .7z release
 - xFractals/pokopia-native: repository not found
+- XHYN-PH/XHYN-IV-recomp: no Windows .zip or .7z release
 - xPXavierx/bleach-soul-resurreccion-recomp: no Windows .zip or .7z release
 - xPXavierx/gow3-macos-arm64: no Windows .zip or .7z release
+- xsaja/brextreme-nx: no Windows .zip or .7z release
 - xsaja/mvpbaseball05-nx: no Windows .zip or .7z release
 - xsaja/tekken6-nx: no Windows .zip or .7z release
 - xtamqispeak/KirbyRecomp: no Windows .zip or .7z release
 - xXDankeyKongXx/psnap-3ds: no Windows .zip or .7z release
+- yacineolivier-maker/JSRF-PAL-Recomp: no Windows .zip or .7z release
+- YaibaKamikaze/ninjas-dawn-ps5: no Windows .zip or .7z release
 - Yash-Singh1/wipeout-xl-rewrite: no Windows .zip or .7z release
 - yassinsolim/aw-nx: no Windows .zip or .7z release
+- yassinsolim/ghosts-recomp: no Windows .zip or .7z release
 - yassinsolim/mw2-recomp: no Windows .zip or .7z release
+- yassinsolim/waw-recomp: no Windows .zip or .7z release
+- Yirr777/PartyBoard-NX: no Windows .zip or .7z release
 - YodaMMM/NightfirePort: no Windows .zip or .7z release
+- YoshiCrystal9/2ship2harkinian-Switch: no Windows .zip or .7z release
 - YoshiCrystal9/re-gh2: no Windows .zip or .7z release
+- youdedend/GR2TOXBOX: no Windows .zip or .7z release
 - ysrdevs/goldeneye-metal: no Windows .zip or .7z release
+- YTReviveMe/Starfox64Recomp-uwp: no Windows .zip or .7z release
 - Yuukii-i/ApeEscape3_Recomp: no Windows .zip or .7z release
 - YYOzcan/Tobiichi-Port: no Windows .zip or .7z release
 - YYOzcan/tokisaki-port: no Windows .zip or .7z release
@@ -1100,9 +1331,15 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - zchady/reflora: no Windows .zip or .7z release
 - ze-castro/spartan-total-warrior-recomp: no Windows .zip or .7z release
 - zeldaret/tmc: no Windows .zip or .7z release
+- zer0ducksgiven/Gran-Turismo-4-ReGPU: no Windows .zip or .7z release
+- zeropaulsy/hit-and-run-linux: no Windows .zip or .7z release
 - zestydevy/smash64r: no Windows .zip or .7z release
+- ZeusLovesTrains/stunt-race-fx-wiiu: no Windows .zip or .7z release
+- zlinoliver/BotW-SheikahVision: no Windows .zip or .7z release
 - ZloiKILLER/nfs3recompiled-android: no Windows .zip or .7z release
 - ZloiKILLER/nfshp2-port-win: no Windows .zip or .7z release
+- zm2283145/goldenballoon-vita-port: no Windows .zip or .7z release
+- zm2283145/melee-Vita: no Windows .zip or .7z release
 - zofiansalonga-bit/one-piece-grand-battle-2-recomp: no Windows .zip or .7z release
 - zonehammer/conan-recomp: no Windows .zip or .7z release
 - zonehammer/darksector-recomp: no Windows .zip or .7z release
@@ -1111,5 +1348,6 @@ Repositories the harvest found but couldn't use. Written by the harvest job.
 - zorde23/Uncharted_Collection_PC: duplicate: fork of FelipePrado0/SpartanPort
 - zschwendi/117-vision: no Windows .zip or .7z release
 - ztpeditor/project-amp: repository not found
+- ZuanCrisp/MarioKartWorld-Port: no Windows .zip or .7z release
 - zwaetschge/ACGC-Android-Port: no Windows .zip or .7z release
 - zWalt01/Country-Box: no Windows .zip or .7z release

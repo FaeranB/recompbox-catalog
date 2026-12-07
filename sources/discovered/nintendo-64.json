@@ -16,6 +16,7 @@
       "mods",
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/thebradshaw/1080-Snowboarding-decomp",
     "license": "",
     "colors": [],
@@ -25,6 +26,18 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "mods.json",
     "releases": [],
     "assets": [
       {
@@ -40,19 +53,13 @@
         "sizeBytes": 16777216
       }
     ],
-    "mods": [],
-    "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data"
-    ],
-    "verified": true
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "40winksrecomp",
@@ -78,6 +85,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -87,6 +98,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -112,6 +129,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -121,6 +142,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -144,6 +171,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -153,6 +184,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -180,6 +217,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -189,6 +230,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -217,6 +264,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -226,6 +277,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -249,6 +306,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -258,6 +319,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -276,6 +343,7 @@
       "mods",
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/alondero/automobililamborghini-recomp",
     "license": "",
     "colors": [],
@@ -285,6 +353,19 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data",
+      "saves"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -300,23 +381,16 @@
         "sizeBytes": 4194304
       }
     ],
-    "mods": [],
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data",
-      "saves"
-    ],
+    "sourceTypes": [],
     "launchArgs": [
       "--rom",
       "{rom}"
     ],
-    "portableFile": "portable.txt",
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "banjo-retooie",
@@ -341,6 +415,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -350,6 +428,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -378,6 +462,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -387,6 +475,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -412,6 +506,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -421,6 +519,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -440,6 +544,7 @@
       "online",
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/JRickey/BattleShip",
     "license": "",
     "colors": [],
@@ -449,6 +554,28 @@
     "executable": "BattleShip.exe",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [
+      "BattleShip.cfg.json",
+      "imgui.ini",
+      "ssb64_save.bin"
+    ],
+    "defaultFiles": [
+      {
+        "path": "BattleShip.cfg.json",
+        "content": "{\n  \"Window\": {\n    \"Fullscreen\": { \"Enabled\": true }\n  }\n}\n"
+      }
+    ],
+    "modOrderFile": "",
+    "setup": {
+      "run": "torch.exe",
+      "args": [
+        "o2r",
+        "{rom}"
+      ],
+      "creates": "BattleShip.o2r",
+      "requests": []
+    },
     "releases": [],
     "assets": [
       {
@@ -468,27 +595,13 @@
         "sha1": "4b71f0e01878696733eefa9c80d11c147ecb4984"
       }
     ],
-    "mods": [],
-    "keep": [
-      "BattleShip.cfg.json",
-      "imgui.ini",
-      "ssb64_save.bin"
-    ],
-    "defaultFiles": [
-      {
-        "path": "BattleShip.cfg.json",
-        "content": "{\n  \"Window\": {\n    \"Fullscreen\": { \"Enabled\": true }\n  }\n}\n"
-      }
-    ],
-    "setup": {
-      "run": "torch.exe",
-      "args": [
-        "o2r",
-        "{rom}"
-      ],
-      "creates": "BattleShip.o2r"
-    },
-    "verified": true
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "battletanx-global-assault-pc-port",
@@ -513,6 +626,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -522,6 +639,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -539,6 +662,7 @@
       "high-fps",
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/danielgomesvieira2000/beetle-adventure-racing-recomp",
     "license": "",
     "colors": [],
@@ -548,6 +672,18 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "mods.json",
     "releases": [],
     "assets": [
       {
@@ -563,19 +699,13 @@
         "sizeBytes": 16777216
       }
     ],
-    "mods": [],
-    "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data"
-    ],
-    "verified": true
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "beetlerecomp",
@@ -591,6 +721,7 @@
     "features": [
       "high-fps"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/bryankruman/BeetleRecomp",
     "license": "",
     "colors": [],
@@ -600,24 +731,7 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
-    "releases": [],
-    "assets": [
-      {
-        "pattern": "BeetleRecomp-*-Windows-x64.zip",
-        "os": "windows",
-        "arch": "x64"
-      }
-    ],
-    "roms": [
-      {
-        "label": "US",
-        "sha1": "e5ab4d226c08d22f68a2edcc48870203e67454b8",
-        "sizeBytes": 16777216
-      }
-    ],
-    "mods": [],
     "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
     "keep": [
       "general.json",
       "graphics.json",
@@ -633,7 +747,29 @@
         "content": "{\n  \"wm_option\": \"Fullscreen\",\n  \"res_option\": \"Auto\",\n  \"ar_option\": \"Expand\",\n  \"rr_option\": \"Display\",\n  \"msaa_option\": \"MSAA4X\",\n  \"hpfb_option\": \"Auto\",\n  \"api_option\": \"Auto\"\n}\n"
       }
     ],
-    "verified": true
+    "modOrderFile": "mods.json",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "BeetleRecomp-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [
+      {
+        "label": "US",
+        "sha1": "e5ab4d226c08d22f68a2edcc48870203e67454b8",
+        "sizeBytes": 16777216
+      }
+    ],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "birdman64",
@@ -656,6 +792,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -665,6 +805,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -679,6 +825,7 @@
     "description": "Blast Corps recompiled from the 64 version into a native PC game.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/SlaveOfIDO/blastcorps-recomp",
     "license": "",
     "colors": [],
@@ -688,6 +835,18 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "mods.json",
     "releases": [],
     "assets": [
       {
@@ -703,19 +862,13 @@
         "sizeBytes": 8388608
       }
     ],
-    "mods": [],
-    "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data"
-    ],
-    "verified": true
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "blocksphere",
@@ -740,6 +893,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -749,6 +906,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -768,6 +931,7 @@
       "mods",
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/RevoSucks/BM64Recomp",
     "license": "",
     "colors": [],
@@ -777,24 +941,7 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
-    "releases": [],
-    "assets": [
-      {
-        "pattern": "BM64Recompiled-Windows-RelWithDebInfo.zip",
-        "os": "windows",
-        "arch": "x64"
-      }
-    ],
-    "roms": [
-      {
-        "label": "US",
-        "sha1": "8a7648d8105ac4fc1ad942291b2ef89aeca921c9",
-        "sizeBytes": 8388608
-      }
-    ],
-    "mods": [],
     "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
     "keep": [
       "general.json",
       "graphics.json",
@@ -810,7 +957,29 @@
         "content": "{\n  \"wm_option\": \"Fullscreen\",\n  \"res_option\": \"Auto\",\n  \"ar_option\": \"Expand\",\n  \"rr_option\": \"Display\",\n  \"msaa_option\": \"MSAA4X\",\n  \"hpfb_option\": \"Auto\",\n  \"api_option\": \"Auto\"\n}\n"
       }
     ],
-    "verified": true
+    "modOrderFile": "mods.json",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "BM64Recompiled-Windows-RelWithDebInfo.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [
+      {
+        "label": "US",
+        "sha1": "8a7648d8105ac4fc1ad942291b2ef89aeca921c9",
+        "sizeBytes": 8388608
+      }
+    ],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "bmherorecomp",
@@ -829,6 +998,7 @@
       "mods",
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/RevoSucks/BMHeroRecomp",
     "license": "",
     "colors": [],
@@ -838,6 +1008,18 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "mods.json",
     "releases": [],
     "assets": [
       {
@@ -853,19 +1035,13 @@
         "sizeBytes": 12582912
       }
     ],
-    "mods": [],
-    "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data"
-    ],
-    "verified": true
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "body-harvest-recomp",
@@ -879,6 +1055,7 @@
     "description": "Body Harvest recompiled from the 64 version into a native PC game.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/danielgomesvieira2000/body-harvest-recomp",
     "license": "",
     "colors": [],
@@ -888,6 +1065,19 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data",
+      "saves"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -903,22 +1093,15 @@
         "sizeBytes": 12582912
       }
     ],
-    "mods": [],
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data",
-      "saves"
-    ],
+    "sourceTypes": [],
     "launchArgs": [
       "{rom}"
     ],
-    "portableFile": "portable.txt",
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "bodyharvestrecomp",
@@ -932,6 +1115,7 @@
     "description": "Body Harvest recompiled from the 64 version into a native PC game.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/mcsoderh/BodyHarvestRecomp",
     "license": "",
     "colors": [],
@@ -941,6 +1125,18 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "mods.json",
     "releases": [],
     "assets": [
       {
@@ -956,19 +1152,13 @@
         "sizeBytes": 12582912
       }
     ],
-    "mods": [],
-    "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data"
-    ],
-    "verified": true
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "brally",
@@ -993,6 +1183,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1002,6 +1196,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1016,6 +1216,7 @@
     "description": "BattleTanx: Global Assault recompiled from the 64 version into a native PC game.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/wootbeer/btgarecomp",
     "license": "",
     "colors": [],
@@ -1025,24 +1226,7 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
-    "releases": [],
-    "assets": [
-      {
-        "pattern": "BattleTanxGARecompiled-*-windows.zip",
-        "os": "windows",
-        "arch": "x64"
-      }
-    ],
-    "roms": [
-      {
-        "label": "US",
-        "sha1": "805248fb0a0ee694cad8d7dc927b631d860dd8cf",
-        "sizeBytes": 8388608
-      }
-    ],
-    "mods": [],
     "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
     "keep": [
       "general.json",
       "graphics.json",
@@ -1058,7 +1242,29 @@
         "content": "{\n  \"wm_option\": \"Fullscreen\",\n  \"res_option\": \"Auto\",\n  \"ar_option\": \"Expand\",\n  \"rr_option\": \"Display\",\n  \"msaa_option\": \"MSAA4X\",\n  \"hpfb_option\": \"Auto\",\n  \"api_option\": \"Auto\"\n}\n"
       }
     ],
-    "verified": true
+    "modOrderFile": "mods.json",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "BattleTanxGARecompiled-*-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [
+      {
+        "label": "US",
+        "sha1": "805248fb0a0ee694cad8d7dc927b631d860dd8cf",
+        "sizeBytes": 8388608
+      }
+    ],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "btrecomp",
@@ -1075,6 +1281,7 @@
       "high-fps",
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/wootbeer/btrecomp",
     "license": "",
     "colors": [],
@@ -1084,24 +1291,7 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
-    "releases": [],
-    "assets": [
-      {
-        "pattern": "BattleTanxRecompiled-*-windows.zip",
-        "os": "windows",
-        "arch": "x64"
-      }
-    ],
-    "roms": [
-      {
-        "label": "US",
-        "sha1": "535860d941738ac1210c20a9b80114fea0e0ff17",
-        "sizeBytes": 8388608
-      }
-    ],
-    "mods": [],
     "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
     "keep": [
       "general.json",
       "graphics.json",
@@ -1117,7 +1307,29 @@
         "content": "{\n  \"wm_option\": \"Fullscreen\",\n  \"res_option\": \"Auto\",\n  \"ar_option\": \"Expand\",\n  \"rr_option\": \"Display\",\n  \"msaa_option\": \"MSAA4X\",\n  \"hpfb_option\": \"Auto\",\n  \"api_option\": \"Auto\"\n}\n"
       }
     ],
-    "verified": true
+    "modOrderFile": "mods.json",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "BattleTanxRecompiled-*-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [
+      {
+        "label": "US",
+        "sha1": "535860d941738ac1210c20a9b80114fea0e0ff17",
+        "sizeBytes": 8388608
+      }
+    ],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "bzrecomp",
@@ -1134,6 +1346,7 @@
       "high-fps",
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/wootbeer/bzrecomp",
     "license": "",
     "colors": [],
@@ -1143,24 +1356,7 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
-    "releases": [],
-    "assets": [
-      {
-        "pattern": "BattlezoneRecompiled-*-windows.zip",
-        "os": "windows",
-        "arch": "x64"
-      }
-    ],
-    "roms": [
-      {
-        "label": "US",
-        "sha1": "85b4febbe6fbd1ecfc883905e43e68e7188c44f9",
-        "sizeBytes": 16777216
-      }
-    ],
-    "mods": [],
     "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
     "keep": [
       "general.json",
       "graphics.json",
@@ -1176,7 +1372,29 @@
         "content": "{\n  \"wm_option\": \"Fullscreen\",\n  \"res_option\": \"Auto\",\n  \"ar_option\": \"Expand\",\n  \"rr_option\": \"Display\",\n  \"msaa_option\": \"MSAA4X\",\n  \"hpfb_option\": \"Auto\",\n  \"api_option\": \"Auto\"\n}\n"
       }
     ],
-    "verified": true
+    "modOrderFile": "mods.json",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "BattlezoneRecompiled-*-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [
+      {
+        "label": "US",
+        "sha1": "85b4febbe6fbd1ecfc883905e43e68e7188c44f9",
+        "sizeBytes": 16777216
+      }
+    ],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "cbfd-recompiled",
@@ -1190,6 +1408,7 @@
     "description": "Conker's Bad Fur Day recompiled from the 64 version into a native PC game.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/sciaschi/CBFD-Recompiled",
     "license": "",
     "colors": [],
@@ -1199,6 +1418,19 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data",
+      "saves"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1214,19 +1446,13 @@
         "sizeBytes": 67108864
       }
     ],
-    "mods": [],
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data",
-      "saves"
-    ],
-    "portableFile": "portable.txt",
-    "verified": true
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "chameleontwist1-jp-recomp",
@@ -1252,6 +1478,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1261,6 +1491,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1289,6 +1525,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1298,6 +1538,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1321,6 +1567,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1330,6 +1580,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1353,6 +1609,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1362,6 +1622,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1378,6 +1644,7 @@
     "description": "Conker's Bad Fur Day ported to run natively on PC from the 64 version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/agrofubris/conker-3d-stereo",
     "license": "",
     "colors": [],
@@ -1387,6 +1654,19 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data",
+      "saves"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1402,19 +1682,57 @@
         "sizeBytes": 67108864
       }
     ],
-    "mods": [],
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data",
-      "saves"
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "conker-recomp-netplay",
+    "name": "netplay fork",
+    "game": "Conker's Bad Fur Day",
+    "shortName": "Conker's Bad Fur Day",
+    "platform": "Nintendo 64",
+    "aliases": [
+      "Conker's Bad Fur Day (netplay fork)"
     ],
-    "portableFile": "portable.txt",
-    "verified": true
+    "developer": "mscproductions23",
+    "kind": "port",
+    "description": "Conker's Bad Fur Day ported to run natively on PC from the 64 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/mscproductions23/conker-recomp-netplay",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ConkerRecompiled-*-Windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "conker64-recompiled",
@@ -1437,6 +1755,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1446,6 +1768,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1466,6 +1794,7 @@
       "mods",
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/DahSidiAbdallah/ConkerBFDReloaded",
     "license": "",
     "colors": [],
@@ -1475,6 +1804,19 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data",
+      "saves"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1490,19 +1832,13 @@
         "sizeBytes": 67108864
       }
     ],
-    "mods": [],
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data",
-      "saves"
-    ],
-    "portableFile": "portable.txt",
-    "verified": true
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "conkers-bfd-recomp",
@@ -1530,6 +1866,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1539,6 +1879,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1562,6 +1908,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1571,6 +1921,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1587,6 +1943,7 @@
     "features": [
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/fliperama86/cvlod_recomp",
     "license": "",
     "colors": [],
@@ -1596,24 +1953,7 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
-    "releases": [],
-    "assets": [
-      {
-        "pattern": "LodRecomp-*-windows-x64.zip",
-        "os": "windows",
-        "arch": "x64"
-      }
-    ],
-    "roms": [
-      {
-        "label": "US",
-        "sha1": "879ead98f197fd05edda867655da5b1ce25aa5b8",
-        "sizeBytes": 16777216
-      }
-    ],
-    "mods": [],
     "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
     "keep": [
       "general.json",
       "graphics.json",
@@ -1629,7 +1969,29 @@
         "content": "{\n  \"wm_option\": \"Fullscreen\",\n  \"res_option\": \"Auto\",\n  \"ar_option\": \"Expand\",\n  \"rr_option\": \"Display\",\n  \"msaa_option\": \"MSAA4X\",\n  \"hpfb_option\": \"Auto\",\n  \"api_option\": \"Auto\"\n}\n"
       }
     ],
-    "verified": true
+    "modOrderFile": "mods.json",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "LodRecomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [
+      {
+        "label": "US",
+        "sha1": "879ead98f197fd05edda867655da5b1ce25aa5b8",
+        "sizeBytes": 16777216
+      }
+    ],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "destruction-decomp-64",
@@ -1652,6 +2014,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1661,6 +2027,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1687,6 +2059,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1696,6 +2072,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1722,6 +2104,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1731,6 +2117,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1747,6 +2139,7 @@
     "features": [
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/wootbeer/dinotale",
     "license": "",
     "colors": [],
@@ -1756,24 +2149,7 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
-    "releases": [],
-    "assets": [
-      {
-        "pattern": "DinoTale-*-windows.zip",
-        "os": "windows",
-        "arch": "x64"
-      }
-    ],
-    "roms": [
-      {
-        "label": "US",
-        "sha1": "b13072fef6c6df48c07d8822c01e5bc59036f6da",
-        "sizeBytes": 16777216
-      }
-    ],
-    "mods": [],
     "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
     "keep": [
       "general.json",
       "graphics.json",
@@ -1789,7 +2165,29 @@
         "content": "{\n  \"wm_option\": \"Fullscreen\",\n  \"res_option\": \"Auto\",\n  \"ar_option\": \"Expand\",\n  \"rr_option\": \"Display\",\n  \"msaa_option\": \"MSAA4X\",\n  \"hpfb_option\": \"Auto\",\n  \"api_option\": \"Auto\"\n}\n"
       }
     ],
-    "verified": true
+    "modOrderFile": "mods.json",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "DinoTale-*-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [
+      {
+        "label": "US",
+        "sha1": "b13072fef6c6df48c07d8822c01e5bc59036f6da",
+        "sizeBytes": 16777216
+      }
+    ],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "dkr-r",
@@ -1817,6 +2215,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1826,6 +2228,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1840,6 +2248,7 @@
     "description": "Duke Nukem: Zero Hour recompiled from the 64 version into a native PC game.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/sonicdcer/DNZHRecomp",
     "license": "",
     "colors": [],
@@ -1849,24 +2258,7 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
-    "releases": [],
-    "assets": [
-      {
-        "pattern": "DNZHRecompiled-*-Windows-RelWithDebInfo.zip",
-        "os": "windows",
-        "arch": "x64"
-      }
-    ],
-    "roms": [
-      {
-        "label": "US",
-        "sha1": "de4db292cc6cf5dd1dd1d3c9700cf8e5c3078410",
-        "sizeBytes": 33554432
-      }
-    ],
-    "mods": [],
     "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
     "keep": [
       "general.json",
       "graphics.json",
@@ -1882,7 +2274,29 @@
         "content": "{\n  \"wm_option\": \"Fullscreen\",\n  \"res_option\": \"Auto\",\n  \"ar_option\": \"Expand\",\n  \"rr_option\": \"Display\",\n  \"msaa_option\": \"MSAA4X\",\n  \"hpfb_option\": \"Auto\",\n  \"api_option\": \"Auto\"\n}\n"
       }
     ],
-    "verified": true
+    "modOrderFile": "mods.json",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "DNZHRecompiled-*-Windows-RelWithDebInfo.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [
+      {
+        "label": "US",
+        "sha1": "de4db292cc6cf5dd1dd1d3c9700cf8e5c3078410",
+        "sizeBytes": 33554432
+      }
+    ],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "donald-duck-goin-quackers-recomp",
@@ -1905,6 +2319,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1914,6 +2332,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1939,6 +2363,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1948,6 +2376,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -1973,6 +2407,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -1982,6 +2420,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2007,6 +2451,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2016,6 +2464,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2041,6 +2495,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2050,6 +2508,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2076,6 +2540,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2085,6 +2553,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2101,6 +2575,7 @@
     "features": [
       "high-fps"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/theboy181/drmario64_recomp_plus",
     "license": "",
     "colors": [],
@@ -2110,24 +2585,7 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
-    "releases": [],
-    "assets": [
-      {
-        "pattern": "Dr.Mario.64.Recompiled-v*-Windows.zip",
-        "os": "windows",
-        "arch": "x64"
-      }
-    ],
-    "roms": [
-      {
-        "label": "US",
-        "sha1": "a130d3622ce40e0158db2da4247101f6e92206fc",
-        "sizeBytes": 4194304
-      }
-    ],
-    "mods": [],
     "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
     "keep": [
       "general.json",
       "graphics.json",
@@ -2143,7 +2601,29 @@
         "content": "{\n  \"wm_option\": \"Fullscreen\",\n  \"res_option\": \"Auto\",\n  \"ar_option\": \"Expand\",\n  \"rr_option\": \"Display\",\n  \"msaa_option\": \"MSAA4X\",\n  \"hpfb_option\": \"Auto\",\n  \"api_option\": \"Auto\"\n}\n"
       }
     ],
-    "verified": true
+    "modOrderFile": "mods.json",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Dr.Mario.64.Recompiled-v*-Windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [
+      {
+        "label": "US",
+        "sha1": "a130d3622ce40e0158db2da4247101f6e92206fc",
+        "sizeBytes": 4194304
+      }
+    ],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "excitebike-64-recomp",
@@ -2157,6 +2637,7 @@
     "description": "Excitebike 64 ported to run natively on PC from the 64 version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/n64hub/excitebike-64-recomp",
     "license": "",
     "colors": [],
@@ -2166,6 +2647,18 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "mods.json",
     "releases": [],
     "assets": [
       {
@@ -2181,19 +2674,13 @@
         "sizeBytes": 16777216
       }
     ],
-    "mods": [],
-    "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data"
-    ],
-    "verified": true
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "f-zero-x-recomp",
@@ -2207,6 +2694,7 @@
     "description": "F-Zero X ported to run natively on PC from the 64 version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/n64hub/f-zero-x-recomp",
     "license": "",
     "colors": [],
@@ -2216,6 +2704,18 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "mods.json",
     "releases": [],
     "assets": [
       {
@@ -2231,19 +2731,13 @@
         "sizeBytes": 16777216
       }
     ],
-    "mods": [],
-    "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data"
-    ],
-    "verified": true
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "g-diffuser",
@@ -2271,6 +2765,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2280,6 +2778,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2305,6 +2809,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2314,6 +2822,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2328,6 +2842,7 @@
     "description": "Goemon's Great Adventure ported to run natively on PC from the 64 version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/DreaXer/GGARecomp",
     "license": "",
     "colors": [],
@@ -2337,24 +2852,7 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
-    "releases": [],
-    "assets": [
-      {
-        "pattern": "GGARecompiled-*-windows.zip",
-        "os": "windows",
-        "arch": "x64"
-      }
-    ],
-    "roms": [
-      {
-        "label": "US",
-        "sha1": "9f9e860816f9e2a68bb5f4f56086e0c7450c64d7",
-        "sizeBytes": 16777216
-      }
-    ],
-    "mods": [],
     "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
     "keep": [
       "general.json",
       "graphics.json",
@@ -2370,7 +2868,29 @@
         "content": "{\n  \"wm_option\": \"Fullscreen\",\n  \"res_option\": \"Auto\",\n  \"ar_option\": \"Expand\",\n  \"rr_option\": \"Display\",\n  \"msaa_option\": \"MSAA4X\",\n  \"hpfb_option\": \"Auto\",\n  \"api_option\": \"Auto\"\n}\n"
       }
     ],
-    "verified": true
+    "modOrderFile": "mods.json",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "GGARecompiled-*-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [
+      {
+        "label": "US",
+        "sha1": "9f9e860816f9e2a68bb5f4f56086e0c7450c64d7",
+        "sizeBytes": 16777216
+      }
+    ],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "ghostship",
@@ -2386,6 +2906,7 @@
     "features": [
       "mods"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/HarbourMasters/Ghostship",
     "license": "",
     "colors": [],
@@ -2395,6 +2916,30 @@
     "executable": "Ghostship.exe",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "",
+    "keep": [
+      "ghostship.cfg.json",
+      "imgui.ini",
+      "mods",
+      "saves"
+    ],
+    "defaultFiles": [
+      {
+        "path": "ghostship.cfg.json",
+        "content": "{\n  \"Window\": {\n    \"Fullscreen\": { \"Enabled\": true }\n  }\n}\n"
+      }
+    ],
+    "modOrderFile": "",
+    "setup": {
+      "run": "Ghostship.exe",
+      "args": [
+        "{rom}"
+      ],
+      "creates": "sm64.o2r",
+      "stopWhenCreated": true,
+      "answerPrompts": true,
+      "requests": []
+    },
     "releases": [],
     "assets": [
       {
@@ -2415,29 +2960,13 @@
         "sizeBytes": 8388608
       }
     ],
-    "mods": [],
-    "keep": [
-      "ghostship.cfg.json",
-      "imgui.ini",
-      "mods",
-      "saves"
-    ],
-    "defaultFiles": [
-      {
-        "path": "ghostship.cfg.json",
-        "content": "{\n  \"Window\": {\n    \"Fullscreen\": { \"Enabled\": true }\n  }\n}\n"
-      }
-    ],
-    "setup": {
-      "run": "Ghostship.exe",
-      "args": [
-        "{rom}"
-      ],
-      "creates": "sm64.o2r",
-      "stopWhenCreated": true,
-      "answerPrompts": true
-    },
-    "verified": true
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "glover-r",
@@ -2454,6 +2983,7 @@
       "mods",
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/ThatGuyMcd/Glover-R",
     "license": "",
     "colors": [],
@@ -2463,6 +2993,19 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data",
+      "saves"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2478,23 +3021,16 @@
         "sizeBytes": 8388608
       }
     ],
-    "mods": [],
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data",
-      "saves"
-    ],
+    "sourceTypes": [],
     "launchArgs": [
       "--rom",
       "{rom}"
     ],
-    "portableFile": "portable.txt",
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "goemon64recomp",
@@ -2515,6 +3051,7 @@
       "mods",
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/klorfmorf/Goemon64Recomp",
     "license": "",
     "colors": [],
@@ -2524,24 +3061,7 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
-    "releases": [],
-    "assets": [
-      {
-        "pattern": "Goemon64Recompiled-Windows-RelWithDebInfo.zip",
-        "os": "windows",
-        "arch": "x64"
-      }
-    ],
-    "roms": [
-      {
-        "label": "US",
-        "sha1": "df8083a54296b8c151917c5333e1c85f014a2a66",
-        "sizeBytes": 16777216
-      }
-    ],
-    "mods": [],
     "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
     "keep": [
       "general.json",
       "graphics.json",
@@ -2557,7 +3077,71 @@
         "content": "{\n  \"wm_option\": \"Fullscreen\",\n  \"res_option\": \"Auto\",\n  \"ar_option\": \"Expand\",\n  \"rr_option\": \"Display\",\n  \"msaa_option\": \"MSAA4X\",\n  \"hpfb_option\": \"Auto\",\n  \"api_option\": \"Auto\"\n}\n"
       }
     ],
-    "verified": true
+    "modOrderFile": "mods.json",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Goemon64Recompiled-Windows-RelWithDebInfo.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [
+      {
+        "label": "US",
+        "sha1": "df8083a54296b8c151917c5333e1c85f014a2a66",
+        "sizeBytes": 16777216
+      }
+    ],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "goemon64remastered",
+    "name": "Goemon 64 Remastered",
+    "game": "Mystical Ninja Starring Goemon",
+    "shortName": "Mystical Ninja Starring Goemon",
+    "platform": "Nintendo 64",
+    "aliases": [],
+    "developer": "spacefarergames",
+    "kind": "port",
+    "description": "Mystical Ninja Starring Goemon ported to run natively on PC from the 64 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/spacefarergames/Goemon64Remastered",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "MNSG_Remastered_0.6_Testing_Win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "goldenballoon",
@@ -2580,6 +3164,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2589,6 +3177,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2615,6 +3209,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2624,6 +3222,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2649,6 +3253,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2658,6 +3266,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2672,6 +3286,7 @@
     "description": "GoldenEye 007 ported to run natively on PC from the 64 version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/podulator/GoldenEye64Recomp",
     "license": "",
     "colors": [],
@@ -2681,6 +3296,18 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "mods.json",
     "releases": [],
     "assets": [
       {
@@ -2696,19 +3323,13 @@
         "sizeBytes": 12582912
       }
     ],
-    "mods": [],
-    "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data"
-    ],
-    "verified": true
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "gt64-recomp",
@@ -2725,6 +3346,7 @@
       "high-fps",
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/tijayfly/gt64_recomp",
     "license": "",
     "colors": [],
@@ -2734,6 +3356,18 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "mods.json",
     "releases": [],
     "assets": [
       {
@@ -2749,19 +3383,13 @@
         "sizeBytes": 12582912
       }
     ],
-    "mods": [],
-    "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data"
-    ],
-    "verified": true
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "hangtimerecomp",
@@ -2787,6 +3415,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2796,6 +3428,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2815,6 +3453,7 @@
       "mods",
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/HarvestMoon64Recomp/HarvestMoon64Recomp",
     "license": "",
     "colors": [],
@@ -2824,6 +3463,18 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "mods.json",
     "releases": [],
     "assets": [
       {
@@ -2839,19 +3490,13 @@
         "sizeBytes": 16777216
       }
     ],
-    "mods": [],
-    "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data"
-    ],
-    "verified": true
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "hbht",
@@ -2876,6 +3521,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2885,6 +3534,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2899,6 +3554,7 @@
     "description": "Snowboard Kids recompiled from the 64 version into a native PC game.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/HikariLucy/SnowboardKids-Recomp",
     "license": "",
     "colors": [],
@@ -2908,6 +3564,19 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data",
+      "saves"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2923,23 +3592,16 @@
         "sizeBytes": 8388608
       }
     ],
-    "mods": [],
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data",
-      "saves"
-    ],
+    "sourceTypes": [],
     "launchArgs": [
       "--rom",
       "{rom}"
     ],
-    "portableFile": "portable.txt",
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "hm64-decomp",
@@ -2962,6 +3624,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -2971,6 +3637,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -2994,6 +3666,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3003,6 +3679,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3017,6 +3699,7 @@
     "description": "Hybrid Heaven recompiled from the 64 version into a native PC game.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/danielgomesvieira2000/hybrid-heaven-recomp",
     "license": "",
     "colors": [],
@@ -3026,6 +3709,19 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data",
+      "saves"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3041,22 +3737,15 @@
         "sizeBytes": 16777216
       }
     ],
-    "mods": [],
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data",
-      "saves"
-    ],
+    "sourceTypes": [],
     "launchArgs": [
       "{rom}"
     ],
-    "portableFile": "portable.txt",
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "hybridheaven-recomp",
@@ -3073,6 +3762,7 @@
       "mods",
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/ogdanimal/HybridHeaven-Recomp",
     "license": "",
     "colors": [],
@@ -3082,24 +3772,7 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
-    "releases": [],
-    "assets": [
-      {
-        "pattern": "HybridHeaven-*-windows-x64.zip",
-        "os": "windows",
-        "arch": "x64"
-      }
-    ],
-    "roms": [
-      {
-        "label": "US",
-        "sha1": "16dbc21620b52deab5c5abf8a309ac60adfbee85",
-        "sizeBytes": 16777216
-      }
-    ],
-    "mods": [],
     "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
     "keep": [
       "general.json",
       "graphics.json",
@@ -3115,7 +3788,29 @@
         "content": "{\n  \"wm_option\": \"Fullscreen\",\n  \"res_option\": \"Auto\",\n  \"ar_option\": \"Expand\",\n  \"rr_option\": \"Display\",\n  \"msaa_option\": \"MSAA4X\",\n  \"hpfb_option\": \"Auto\",\n  \"api_option\": \"Auto\"\n}\n"
       }
     ],
-    "verified": true
+    "modOrderFile": "mods.json",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "HybridHeaven-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [
+      {
+        "label": "US",
+        "sha1": "16dbc21620b52deab5c5abf8a309ac60adfbee85",
+        "sizeBytes": 16777216
+      }
+    ],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "infinite-mario-64-ever",
@@ -3140,6 +3835,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3149,6 +3848,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3172,6 +3877,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3181,6 +3890,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3198,6 +3913,7 @@
       "online",
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/Mabec-games/ISS2000-RECOMP",
     "license": "",
     "colors": [],
@@ -3207,6 +3923,19 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data",
+      "saves"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3222,19 +3951,13 @@
         "sizeBytes": 16777216
       }
     ],
-    "mods": [],
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data",
-      "saves"
-    ],
-    "portableFile": "portable.txt",
-    "verified": true
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "jet-force-gemini-xr",
@@ -3259,6 +3982,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3268,6 +3995,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3293,6 +4026,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3302,6 +4039,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3316,6 +4059,7 @@
     "description": "Jet Force Gemini recompiled from the 64 version into a native PC game.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/VibinToast/JetForceGemini-Recompiled",
     "license": "",
     "colors": [],
@@ -3325,6 +4069,19 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data",
+      "saves"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3340,23 +4097,16 @@
         "sizeBytes": 33554432
       }
     ],
-    "mods": [],
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data",
-      "saves"
-    ],
+    "sourceTypes": [],
     "launchArgs": [
       "--rom",
       "{rom}"
     ],
-    "portableFile": "portable.txt",
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "kigold-recomp",
@@ -3381,6 +4131,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3390,6 +4144,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3406,6 +4166,7 @@
     "description": "Knife Edge: Nose Gunner recompiled from the 64 version into a native PC game.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/haydenmc/knife-edge-recomp",
     "license": "",
     "colors": [],
@@ -3415,24 +4176,7 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
-    "releases": [],
-    "assets": [
-      {
-        "pattern": "KnifeEdgeRecompiled-windows-x86_64-*.zip",
-        "os": "windows",
-        "arch": "x64"
-      }
-    ],
-    "roms": [
-      {
-        "label": "US",
-        "sha1": "b247167e37e7f62924be6b0d2362a091fd2352ac",
-        "sizeBytes": 8388608
-      }
-    ],
-    "mods": [],
     "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
     "keep": [
       "general.json",
       "graphics.json",
@@ -3448,7 +4192,29 @@
         "content": "{\n  \"wm_option\": \"Fullscreen\",\n  \"res_option\": \"Auto\",\n  \"ar_option\": \"Expand\",\n  \"rr_option\": \"Display\",\n  \"msaa_option\": \"MSAA4X\",\n  \"hpfb_option\": \"Auto\",\n  \"api_option\": \"Auto\"\n}\n"
       }
     ],
-    "verified": true
+    "modOrderFile": "mods.json",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "KnifeEdgeRecompiled-windows-x86_64-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [
+      {
+        "label": "US",
+        "sha1": "b247167e37e7f62924be6b0d2362a091fd2352ac",
+        "sizeBytes": 8388608
+      }
+    ],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "kyujo",
@@ -3473,6 +4239,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3482,6 +4252,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3507,6 +4283,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3516,6 +4296,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3532,6 +4318,7 @@
     "description": "Banjo Kazooie running natively on PC, built from the decompiled 64 game.",
     "requirement": "US, PAL or JP version",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/HarbourMasters/Lighthouse",
     "license": "",
     "colors": [],
@@ -3541,6 +4328,29 @@
     "executable": "Lighthouse.exe",
     "saves": "",
     "modsFolder": "mods",
+    "portableFile": "",
+    "keep": [
+      "lighthouse.cfg.json",
+      "imgui.ini",
+      "mods"
+    ],
+    "defaultFiles": [
+      {
+        "path": "lighthouse.cfg.json",
+        "content": "{\n  \"Window\": {\n    \"Fullscreen\": { \"Enabled\": true }\n  }\n}\n"
+      }
+    ],
+    "modOrderFile": "",
+    "setup": {
+      "run": "Lighthouse.exe",
+      "args": [
+        "{rom}"
+      ],
+      "creates": "bk.o2r",
+      "stopWhenCreated": true,
+      "answerPrompts": true,
+      "requests": []
+    },
     "releases": [],
     "assets": [
       {
@@ -3571,28 +4381,13 @@
         "sizeBytes": 16777216
       }
     ],
-    "mods": [],
-    "keep": [
-      "lighthouse.cfg.json",
-      "imgui.ini",
-      "mods"
-    ],
-    "defaultFiles": [
-      {
-        "path": "lighthouse.cfg.json",
-        "content": "{\n  \"Window\": {\n    \"Fullscreen\": { \"Enabled\": true }\n  }\n}\n"
-      }
-    ],
-    "setup": {
-      "run": "Lighthouse.exe",
-      "args": [
-        "{rom}"
-      ],
-      "creates": "bk.o2r",
-      "stopWhenCreated": true,
-      "answerPrompts": true
-    },
-    "verified": true
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "magicalblocks",
@@ -3615,6 +4410,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3624,6 +4423,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3638,6 +4443,7 @@
     "description": "Mario Golf ported to run natively on PC from the 64 version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/n64hub/mario-golf-recomp",
     "license": "",
     "colors": [],
@@ -3647,6 +4453,18 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "mods.json",
     "releases": [],
     "assets": [
       {
@@ -3662,19 +4480,13 @@
         "sizeBytes": 33554432
       }
     ],
-    "mods": [],
-    "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data"
-    ],
-    "verified": true
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "mario-kart-64-3ds",
@@ -3697,6 +4509,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3706,6 +4522,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3723,6 +4545,7 @@
       "high-fps",
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/n64hub/mario-party-2-recomp",
     "license": "",
     "colors": [],
@@ -3732,6 +4555,18 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "mods.json",
     "releases": [],
     "assets": [
       {
@@ -3747,19 +4582,13 @@
         "sizeBytes": 33554432
       }
     ],
-    "mods": [],
-    "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data"
-    ],
-    "verified": true
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "mario-party-3-recomp",
@@ -3776,6 +4605,7 @@
       "high-fps",
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/n64hub/mario-party-3-recomp",
     "license": "",
     "colors": [],
@@ -3785,6 +4615,18 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "mods.json",
     "releases": [],
     "assets": [
       {
@@ -3800,19 +4642,13 @@
         "sizeBytes": 33554432
       }
     ],
-    "mods": [],
-    "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data"
-    ],
-    "verified": true
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "mario-party-recomp",
@@ -3829,6 +4665,7 @@
       "high-fps",
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/n64hub/mario-party-recomp",
     "license": "",
     "colors": [],
@@ -3838,6 +4675,18 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "mods.json",
     "releases": [],
     "assets": [
       {
@@ -3853,19 +4702,13 @@
         "sizeBytes": 33554432
       }
     ],
-    "mods": [],
-    "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data"
-    ],
-    "verified": true
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "mariokart64recomp",
@@ -3879,6 +4722,7 @@
     "description": "Mario Kart 64 recompiled from the 64 version into a native PC game.",
     "requirement": "US version",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/sonicdcer/MarioKart64Recomp",
     "license": "",
     "colors": [],
@@ -3888,24 +4732,7 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
-    "releases": [],
-    "assets": [
-      {
-        "pattern": "MarioKart64Recompiled-*-Windows-RelWithDebInfo.zip",
-        "os": "windows",
-        "arch": "x64"
-      }
-    ],
-    "roms": [
-      {
-        "label": "US",
-        "sha1": "579c48e211ae952530ffc8738709f078d5dd215e",
-        "sizeBytes": 12582912
-      }
-    ],
-    "mods": [],
     "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
     "keep": [
       "general.json",
       "graphics.json",
@@ -3921,7 +4748,29 @@
         "content": "{\n  \"wm_option\": \"Fullscreen\",\n  \"res_option\": \"Auto\",\n  \"ar_option\": \"Expand\",\n  \"rr_option\": \"Display\",\n  \"msaa_option\": \"MSAA4X\",\n  \"hpfb_option\": \"Auto\",\n  \"api_option\": \"Auto\"\n}\n"
       }
     ],
-    "verified": true
+    "modOrderFile": "mods.json",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "MarioKart64Recompiled-*-Windows-RelWithDebInfo.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [
+      {
+        "label": "US",
+        "sha1": "579c48e211ae952530ffc8738709f078d5dd215e",
+        "sizeBytes": 12582912
+      }
+    ],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "marioparty123recomp",
@@ -3946,6 +4795,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -3955,6 +4808,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -3969,6 +4828,7 @@
     "description": "Mario Tennis ported to run natively on PC from the 64 version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/Ieatzcrayonz/MarioTennisRecomp",
     "license": "",
     "colors": [],
@@ -3978,6 +4838,23 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data"
+    ],
+    "defaultFiles": [
+      {
+        "path": "graphics.json",
+        "content": "{\n  \"wm_option\": \"Fullscreen\",\n  \"res_option\": \"Auto\",\n  \"ar_option\": \"Expand\",\n  \"rr_option\": \"Display\",\n  \"msaa_option\": \"MSAA4X\",\n  \"hpfb_option\": \"Auto\",\n  \"api_option\": \"Auto\"\n}\n"
+      }
+    ],
+    "modOrderFile": "mods.json",
     "releases": [],
     "assets": [
       {
@@ -3993,9 +4870,37 @@
         "sizeBytes": 16777216
       }
     ],
-    "mods": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "megaman64recompiled",
+    "name": "Mega Man 64 Recompiled",
+    "game": "Mega Man 64",
+    "shortName": "Mega Man 64",
+    "platform": "Nintendo 64",
+    "aliases": [],
+    "developer": "MegaMan64Recomp",
+    "kind": "recomp",
+    "description": "Mega Man 64 recompiled from the 64 version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "verified": true,
+    "repositoryUrl": "https://github.com/MegaMan64Recomp/MegaMan64Recompiled",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "megaman.n64.us.1.0.z64",
+    "executable": "",
+    "saves": "saves",
+    "modsFolder": "mods",
     "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
     "keep": [
       "general.json",
       "graphics.json",
@@ -4011,29 +4916,7 @@
         "content": "{\n  \"wm_option\": \"Fullscreen\",\n  \"res_option\": \"Auto\",\n  \"ar_option\": \"Expand\",\n  \"rr_option\": \"Display\",\n  \"msaa_option\": \"MSAA4X\",\n  \"hpfb_option\": \"Auto\",\n  \"api_option\": \"Auto\"\n}\n"
       }
     ],
-    "verified": true
-  },
-  {
-    "id": "megaman64recompiled",
-    "name": "Mega Man 64 Recompiled",
-    "game": "Mega Man 64",
-    "shortName": "Mega Man 64",
-    "platform": "Nintendo 64",
-    "aliases": [],
-    "developer": "MegaMan64Recomp",
-    "kind": "recomp",
-    "description": "Mega Man 64 recompiled from the 64 version into a native PC game.",
-    "requirement": "",
-    "features": [],
-    "repositoryUrl": "https://github.com/MegaMan64Recomp/MegaMan64Recompiled",
-    "license": "",
-    "colors": [],
-    "install": "download",
-    "recipe": "",
-    "romFile": "megaman.n64.us.1.0.z64",
-    "executable": "",
-    "saves": "saves",
-    "modsFolder": "mods",
+    "modOrderFile": "mods.json",
     "releases": [],
     "assets": [
       {
@@ -4049,25 +4932,55 @@
         "sizeBytes": 33554432
       }
     ],
-    "mods": [],
-    "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data"
-    ],
-    "defaultFiles": [
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "megaman64recompiledvr",
+    "name": "MegaMan64RecompiledVR",
+    "game": "Mega Man 64",
+    "shortName": "Mega Man 64",
+    "platform": "Nintendo 64",
+    "aliases": [],
+    "developer": "randygil",
+    "kind": "port",
+    "description": "Mega Man 64 ported to run natively on PC from the 64 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/randygil/MegaMan64RecompiledVR",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
       {
-        "path": "graphics.json",
-        "content": "{\n  \"wm_option\": \"Fullscreen\",\n  \"res_option\": \"Auto\",\n  \"ar_option\": \"Expand\",\n  \"rr_option\": \"Display\",\n  \"msaa_option\": \"MSAA4X\",\n  \"hpfb_option\": \"Auto\",\n  \"api_option\": \"Auto\"\n}\n"
+        "pattern": "MegaMan64RecompiledVR-Windows.zip",
+        "os": "windows",
+        "arch": "x64"
       }
     ],
-    "verified": true
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "mergeship",
@@ -4092,6 +5005,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4101,6 +5018,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4126,6 +5049,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4135,6 +5062,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4158,6 +5091,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4167,6 +5104,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4183,6 +5126,7 @@
     "description": "Mario Party 2 ported to run natively on PC from the 64 version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/ajcohn716/mp2Recomp",
     "license": "",
     "colors": [],
@@ -4192,6 +5136,19 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data",
+      "saves"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4207,23 +5164,16 @@
         "sizeBytes": 33554432
       }
     ],
-    "mods": [],
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data",
-      "saves"
-    ],
+    "sourceTypes": [],
     "launchArgs": [
       "--rom",
       "{rom}"
     ],
-    "portableFile": "portable.txt",
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "mtc-recomp",
@@ -4246,6 +5196,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4255,6 +5209,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4282,6 +5242,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4291,6 +5255,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4314,6 +5284,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4323,6 +5297,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4348,6 +5328,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4357,6 +5341,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4380,6 +5370,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4389,6 +5383,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4403,6 +5403,7 @@
     "description": "Paper Mario ported to run natively on PC from the 64 version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/n64hub/paper-mario-recomp",
     "license": "",
     "colors": [],
@@ -4412,6 +5413,18 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "mods.json",
     "releases": [],
     "assets": [
       {
@@ -4427,19 +5440,13 @@
         "sizeBytes": 41943040
       }
     ],
-    "mods": [],
-    "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data"
-    ],
-    "verified": true
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "paperboat",
@@ -4455,6 +5462,7 @@
     "features": [
       "mods"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/HarbourMasters/PaperBoat",
     "license": "",
     "colors": [],
@@ -4464,6 +5472,29 @@
     "executable": "Paperboat.exe",
     "saves": "",
     "modsFolder": "mods",
+    "portableFile": "",
+    "keep": [
+      "paperboat.cfg.json",
+      "imgui.ini",
+      "mods"
+    ],
+    "defaultFiles": [
+      {
+        "path": "paperboat.cfg.json",
+        "content": "{\n  \"Window\": {\n    \"Fullscreen\": { \"Enabled\": true }\n  }\n}\n"
+      }
+    ],
+    "modOrderFile": "",
+    "setup": {
+      "run": "Paperboat.exe",
+      "args": [
+        "{rom}"
+      ],
+      "creates": "pm64.o2r",
+      "stopWhenCreated": true,
+      "answerPrompts": true,
+      "requests": []
+    },
     "releases": [],
     "assets": [
       {
@@ -4479,28 +5510,13 @@
         "sizeBytes": 41943040
       }
     ],
-    "mods": [],
-    "keep": [
-      "paperboat.cfg.json",
-      "imgui.ini",
-      "mods"
-    ],
-    "defaultFiles": [
-      {
-        "path": "paperboat.cfg.json",
-        "content": "{\n  \"Window\": {\n    \"Fullscreen\": { \"Enabled\": true }\n  }\n}\n"
-      }
-    ],
-    "setup": {
-      "run": "Paperboat.exe",
-      "args": [
-        "{rom}"
-      ],
-      "creates": "pm64.o2r",
-      "stopWhenCreated": true,
-      "answerPrompts": true
-    },
-    "verified": true
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "paxdino",
@@ -4517,6 +5533,7 @@
       "high-fps",
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/wootbeer/PaxDino",
     "license": "",
     "colors": [],
@@ -4526,24 +5543,7 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
-    "releases": [],
-    "assets": [
-      {
-        "pattern": "PaxDino-*-beta-windows.zip",
-        "os": "windows",
-        "arch": "x64"
-      }
-    ],
-    "roms": [
-      {
-        "label": "US",
-        "sha1": "037fb397cee2669048ed6b762a64698de4a4d88a",
-        "sizeBytes": 8388608
-      }
-    ],
-    "mods": [],
     "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
     "keep": [
       "general.json",
       "graphics.json",
@@ -4559,7 +5559,29 @@
         "content": "{\n  \"wm_option\": \"Fullscreen\",\n  \"res_option\": \"Auto\",\n  \"ar_option\": \"Expand\",\n  \"rr_option\": \"Display\",\n  \"msaa_option\": \"MSAA4X\",\n  \"hpfb_option\": \"Auto\",\n  \"api_option\": \"Auto\"\n}\n"
       }
     ],
-    "verified": true
+    "modOrderFile": "mods.json",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "PaxDino-*-beta-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [
+      {
+        "label": "US",
+        "sha1": "037fb397cee2669048ed6b762a64698de4a4d88a",
+        "sizeBytes": 8388608
+      }
+    ],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "pd-friends-of-joanna",
@@ -4584,6 +5606,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4593,6 +5619,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4618,6 +5650,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4627,6 +5663,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4653,6 +5695,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4662,6 +5708,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4676,6 +5728,7 @@
     "description": "Perfect Dark recompiled from the 64 version into a native PC game.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/n64hub/perfect-dark-recomp",
     "license": "",
     "colors": [],
@@ -4685,6 +5738,19 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data",
+      "saves"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4700,19 +5766,13 @@
         "sizeBytes": 33554432
       }
     ],
-    "mods": [],
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data",
-      "saves"
-    ],
-    "portableFile": "portable.txt",
-    "verified": true
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "pilotwings-64-recomp",
@@ -4730,6 +5790,7 @@
       "mods",
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/danielgomesvieira2000/pilotwings-64-recomp",
     "license": "",
     "colors": [],
@@ -4739,6 +5800,19 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data",
+      "saves"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4754,22 +5828,15 @@
         "sizeBytes": 8388608
       }
     ],
-    "mods": [],
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data",
-      "saves"
-    ],
+    "sourceTypes": [],
     "launchArgs": [
       "{rom}"
     ],
-    "portableFile": "portable.txt",
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "plethron",
@@ -4794,6 +5861,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4803,6 +5874,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4826,6 +5903,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4835,6 +5916,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4849,6 +5936,7 @@
     "description": "Bomberman 64: The Second Attack! ported to run natively on PC from the 64 version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/bdragoncore/pommy-recomp",
     "license": "",
     "colors": [],
@@ -4858,6 +5946,18 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "mods.json",
     "releases": [],
     "assets": [
       {
@@ -4873,19 +5973,13 @@
         "sizeBytes": 16777216
       }
     ],
-    "mods": [],
-    "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data"
-    ],
-    "verified": true
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "power-dozer",
@@ -4902,6 +5996,7 @@
       "high-fps",
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/djultra64/Power-Dozer",
     "license": "",
     "colors": [],
@@ -4911,6 +6006,19 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data",
+      "saves"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4926,23 +6034,16 @@
         "sizeBytes": 8388608
       }
     ],
-    "mods": [],
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data",
-      "saves"
-    ],
+    "sourceTypes": [],
     "launchArgs": [
       "--rom",
       "{rom}"
     ],
-    "portableFile": "portable.txt",
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "project-midas",
@@ -4965,6 +6066,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -4974,6 +6079,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -4999,6 +6110,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -5008,6 +6123,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -5027,6 +6148,7 @@
       "mods",
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/Rainchus/Quest64-Recomp",
     "license": "",
     "colors": [],
@@ -5036,6 +6158,23 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data"
+    ],
+    "defaultFiles": [
+      {
+        "path": "graphics.json",
+        "content": "{\n  \"wm_option\": \"Fullscreen\",\n  \"res_option\": \"Auto\",\n  \"ar_option\": \"Expand\",\n  \"rr_option\": \"Display\",\n  \"msaa_option\": \"MSAA4X\",\n  \"hpfb_option\": \"Auto\",\n  \"api_option\": \"Auto\"\n}\n"
+      }
+    ],
+    "modOrderFile": "mods.json",
     "releases": [],
     "assets": [
       {
@@ -5051,9 +6190,37 @@
         "sizeBytes": 16777216
       }
     ],
-    "mods": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "quest64tale-recompiled",
+    "name": "Quest 64 Tale Recompiled",
+    "game": "Quest 64",
+    "shortName": "Quest 64",
+    "platform": "Nintendo 64",
+    "aliases": [],
+    "developer": "boricuapab",
+    "kind": "recomp",
+    "description": "Quest 64 recompiled from the 64 version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "verified": true,
+    "repositoryUrl": "https://github.com/boricuapab/quest64tale-recompiled",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "quest64_us.z64",
+    "executable": "",
+    "saves": "saves",
+    "modsFolder": "mods",
     "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
     "keep": [
       "general.json",
       "graphics.json",
@@ -5069,29 +6236,7 @@
         "content": "{\n  \"wm_option\": \"Fullscreen\",\n  \"res_option\": \"Auto\",\n  \"ar_option\": \"Expand\",\n  \"rr_option\": \"Display\",\n  \"msaa_option\": \"MSAA4X\",\n  \"hpfb_option\": \"Auto\",\n  \"api_option\": \"Auto\"\n}\n"
       }
     ],
-    "verified": true
-  },
-  {
-    "id": "quest64tale-recompiled",
-    "name": "Quest 64 Tale Recompiled",
-    "game": "Quest 64",
-    "shortName": "Quest 64",
-    "platform": "Nintendo 64",
-    "aliases": [],
-    "developer": "boricuapab",
-    "kind": "recomp",
-    "description": "Quest 64 recompiled from the 64 version into a native PC game.",
-    "requirement": "",
-    "features": [],
-    "repositoryUrl": "https://github.com/boricuapab/quest64tale-recompiled",
-    "license": "",
-    "colors": [],
-    "install": "download",
-    "recipe": "",
-    "romFile": "quest64_us.z64",
-    "executable": "",
-    "saves": "saves",
-    "modsFolder": "mods",
+    "modOrderFile": "mods.json",
     "releases": [],
     "assets": [
       {
@@ -5107,25 +6252,13 @@
         "sizeBytes": 16777216
       }
     ],
-    "mods": [],
-    "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data"
-    ],
-    "defaultFiles": [
-      {
-        "path": "graphics.json",
-        "content": "{\n  \"wm_option\": \"Fullscreen\",\n  \"res_option\": \"Auto\",\n  \"ar_option\": \"Expand\",\n  \"rr_option\": \"Display\",\n  \"msaa_option\": \"MSAA4X\",\n  \"hpfb_option\": \"Auto\",\n  \"api_option\": \"Auto\"\n}\n"
-      }
-    ],
-    "verified": true
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "racewave46",
@@ -5148,6 +6281,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -5157,6 +6294,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -5171,6 +6314,7 @@
     "description": "Turok: Rage Wars ported to run natively on PC from the 64 version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/ArtfulRascal8/rage-wars-recompiled",
     "license": "",
     "colors": [],
@@ -5180,6 +6324,19 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data",
+      "saves"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -5195,23 +6352,16 @@
         "sizeBytes": 8388608
       }
     ],
-    "mods": [],
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data",
-      "saves"
-    ],
+    "sourceTypes": [],
     "launchArgs": [
       "--rom",
       "{rom}"
     ],
-    "portableFile": "portable.txt",
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "rayman-2-recomp",
@@ -5225,6 +6375,7 @@
     "description": "Rayman 2: The Great Escape ported to run natively on PC from the 64 version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/n64hub/rayman-2-recomp",
     "license": "",
     "colors": [],
@@ -5234,6 +6385,18 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "mods.json",
     "releases": [],
     "assets": [
       {
@@ -5249,19 +6412,57 @@
         "sizeBytes": 33554432
       }
     ],
-    "mods": [],
-    "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data"
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "redshipblueship",
+    "name": "redshipblueship",
+    "game": "The Legend of Zelda: Ocarina of Time + Majora's Mask",
+    "shortName": "The Legend of Zelda: Ocarina of Time + Majora's Mask",
+    "platform": "Nintendo 64",
+    "aliases": [
+      "The Legend of Zelda: Ocarina of Time + Majora's Mask (RedShipBlueShip)"
     ],
-    "verified": true
+    "developer": "penelopeduncan",
+    "kind": "port",
+    "description": "The Legend of Zelda: Ocarina of Time + Majora's Mask ported to run natively on PC from the 64 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/penelopeduncan/redshipblueship",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "redshipblueship-*-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "rgo-recomp",
@@ -5286,6 +6487,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -5295,6 +6500,54 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "ridge-racer-64-pc-port",
+    "name": "Ridge Racer 64 Pc Port",
+    "game": "Ridge Racer 64",
+    "shortName": "Ridge Racer 64",
+    "platform": "Nintendo 64",
+    "aliases": [],
+    "developer": "RAZIELGOD777",
+    "kind": "port",
+    "description": "Ridge Racer 64 ported to run natively on PC from the 64 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/RAZIELGOD777/ridge-racer-64-pc-port",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "native_pc.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -5321,6 +6574,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -5330,6 +6587,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -5357,6 +6620,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -5366,6 +6633,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -5383,6 +6656,7 @@
       "mods",
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/ThatGuyMcd/Rocket-R",
     "license": "",
     "colors": [],
@@ -5392,6 +6666,19 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data",
+      "saves"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -5407,23 +6694,16 @@
         "sizeBytes": 12582912
       }
     ],
-    "mods": [],
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data",
-      "saves"
-    ],
+    "sourceTypes": [],
     "launchArgs": [
       "--rom",
       "{rom}"
     ],
-    "portableFile": "portable.txt",
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "roguesquadron64recomp",
@@ -5450,6 +6730,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -5459,6 +6743,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -5475,6 +6765,7 @@
     "description": "Star Wars: Rogue Squadron ported to run natively on PC from the 64 version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/Imadynamo/RogueSquadronRecomp",
     "license": "",
     "colors": [],
@@ -5484,24 +6775,7 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
-    "releases": [],
-    "assets": [
-      {
-        "pattern": "RogueSquadronRecompiled-*-windows.zip",
-        "os": "windows",
-        "arch": "x64"
-      }
-    ],
-    "roms": [
-      {
-        "label": "US",
-        "sha1": "c12e1c6fb47a67da463c50b705ec682ec24ae80d",
-        "sizeBytes": 16777216
-      }
-    ],
-    "mods": [],
     "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
     "keep": [
       "general.json",
       "graphics.json",
@@ -5517,7 +6791,29 @@
         "content": "{\n  \"wm_option\": \"Fullscreen\",\n  \"res_option\": \"Auto\",\n  \"ar_option\": \"Expand\",\n  \"rr_option\": \"Display\",\n  \"msaa_option\": \"MSAA4X\",\n  \"hpfb_option\": \"Auto\",\n  \"api_option\": \"Auto\"\n}\n"
       }
     ],
-    "verified": true
+    "modOrderFile": "mods.json",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "RogueSquadronRecompiled-*-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [
+      {
+        "label": "US",
+        "sha1": "c12e1c6fb47a67da463c50b705ec682ec24ae80d",
+        "sizeBytes": 16777216
+      }
+    ],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "rush-2049-recomp",
@@ -5542,6 +6838,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -5551,6 +6851,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -5579,6 +6885,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -5588,6 +6898,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -5602,6 +6918,7 @@
     "description": "Space Station Silicon Valley ported to run natively on PC from the 64 version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/ThreeToucansInATrenchcoat/SpaceStationSiliconValley-PCPort",
     "license": "",
     "colors": [],
@@ -5611,24 +6928,7 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
-    "releases": [],
-    "assets": [
-      {
-        "pattern": "SSSVRecompiled-Windows-x64.zip",
-        "os": "windows",
-        "arch": "x64"
-      }
-    ],
-    "roms": [
-      {
-        "label": "US",
-        "sha1": "c968bba6a90db9ecbd957e910684a80726b0497d",
-        "sizeBytes": 8388608
-      }
-    ],
-    "mods": [],
     "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
     "keep": [
       "general.json",
       "graphics.json",
@@ -5644,7 +6944,29 @@
         "content": "{\n  \"wm_option\": \"Fullscreen\",\n  \"res_option\": \"Auto\",\n  \"ar_option\": \"Expand\",\n  \"rr_option\": \"Display\",\n  \"msaa_option\": \"MSAA4X\",\n  \"hpfb_option\": \"Auto\",\n  \"api_option\": \"Auto\"\n}\n"
       }
     ],
-    "verified": true
+    "modOrderFile": "mods.json",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SSSVRecompiled-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [
+      {
+        "label": "US",
+        "sha1": "c968bba6a90db9ecbd957e910684a80726b0497d",
+        "sizeBytes": 8388608
+      }
+    ],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "sightline",
@@ -5669,6 +6991,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -5678,6 +7004,58 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "sixty-foursamurai",
+    "name": "Sixty-Four Samurai",
+    "game": "Samurai Shodown 64",
+    "shortName": "Samurai Shodown 64",
+    "platform": "Nintendo 64",
+    "aliases": [],
+    "developer": "RaddSpencer",
+    "kind": "port",
+    "description": "Samurai Shodown 64 ported to run natively on PC from the 64 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/RaddSpencer/Sixty-FourSamurai",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SixtyFourSamurai-*-Setup.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -5706,6 +7084,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -5715,6 +7097,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -5733,6 +7121,7 @@
       "mods",
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/cdlewis/snowboardkids-recomp",
     "license": "",
     "colors": [],
@@ -5742,6 +7131,18 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "mods.json",
     "releases": [],
     "assets": [
       {
@@ -5757,19 +7158,13 @@
         "sizeBytes": 8388608
       }
     ],
-    "mods": [],
-    "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data"
-    ],
-    "verified": true
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "snowboardkids-recompiled",
@@ -5794,6 +7189,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -5803,6 +7202,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -5822,6 +7227,7 @@
       "mods",
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/cdlewis/snowboardkids2-recomp",
     "license": "",
     "colors": [],
@@ -5831,6 +7237,18 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "mods.json",
     "releases": [],
     "assets": [
       {
@@ -5846,19 +7264,13 @@
         "sizeBytes": 16777216
       }
     ],
-    "mods": [],
-    "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data"
-    ],
-    "verified": true
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "snprecomp",
@@ -5887,6 +7299,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -5896,6 +7312,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -5922,6 +7344,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -5931,6 +7357,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -5956,6 +7388,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -5965,6 +7401,56 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "south-park-recomp",
+    "name": "South Park Recomp",
+    "game": "South Park",
+    "shortName": "South Park",
+    "platform": "Nintendo 64",
+    "aliases": [],
+    "developer": "ADHD-TISM",
+    "kind": "port",
+    "description": "South Park ported to run natively on PC from the 64 version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/ADHD-TISM/South-Park-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SouthParkRecompiled-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -5988,6 +7474,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -5997,6 +7487,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -6022,6 +7518,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -6031,6 +7531,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -6057,6 +7563,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -6066,6 +7576,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -6093,6 +7609,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -6102,6 +7622,54 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "stadion",
+    "name": "stadion",
+    "game": "Pokémon Stadium",
+    "shortName": "Pokémon Stadium",
+    "platform": "Nintendo 64",
+    "aliases": [],
+    "developer": "team-hippodrome",
+    "kind": "port",
+    "description": "Pokémon Stadium ported to run natively on PC from the 64 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/team-hippodrome/stadion",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "stadion-windows-x64-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -6116,6 +7684,7 @@
     "description": "StarCraft 64 recompiled from the 64 version into a native PC game.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/n0madic/StarCraft64-recomp",
     "license": "",
     "colors": [],
@@ -6125,6 +7694,19 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data",
+      "saves"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -6140,23 +7722,16 @@
         "sizeBytes": 33554432
       }
     ],
-    "mods": [],
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data",
-      "saves"
-    ],
+    "sourceTypes": [],
     "launchArgs": [
       "--rom",
       "{rom}"
     ],
-    "portableFile": "portable.txt",
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "super-mario-64-recomp",
@@ -6170,6 +7745,7 @@
     "description": "Super Mario 64 recompiled from the 64 version into a native PC game.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/n64hub/super-mario-64-recomp",
     "license": "",
     "colors": [],
@@ -6179,6 +7755,18 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "mods.json",
     "releases": [],
     "assets": [
       {
@@ -6194,19 +7782,13 @@
         "sizeBytes": 8388608
       }
     ],
-    "mods": [],
-    "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data"
-    ],
-    "verified": true
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "super-smash-bros-recomp",
@@ -6220,6 +7802,7 @@
     "description": "Super Smash Bros. ported to run natively on PC from the 64 version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/n64hub/super-smash-bros-recomp",
     "license": "",
     "colors": [],
@@ -6229,6 +7812,18 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "mods.json",
     "releases": [],
     "assets": [
       {
@@ -6244,19 +7839,13 @@
         "sizeBytes": 16777216
       }
     ],
-    "mods": [],
-    "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data"
-    ],
-    "verified": true
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "thps1-64recomp",
@@ -6273,6 +7862,7 @@
       "high-fps",
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/THPS64Recomp/THPS1-64Recomp",
     "license": "",
     "colors": [],
@@ -6282,6 +7872,19 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data",
+      "saves"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -6297,19 +7900,13 @@
         "sizeBytes": 12582912
       }
     ],
-    "mods": [],
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data",
-      "saves"
-    ],
-    "portableFile": "portable.txt",
-    "verified": true
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "thps2-64recomp",
@@ -6326,6 +7923,7 @@
       "high-fps",
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/THPS64Recomp/THPS2-64Recomp",
     "license": "",
     "colors": [],
@@ -6335,6 +7933,19 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data",
+      "saves"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -6350,19 +7961,13 @@
         "sizeBytes": 16777216
       }
     ],
-    "mods": [],
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data",
-      "saves"
-    ],
-    "portableFile": "portable.txt",
-    "verified": true
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "thps3-64recomp",
@@ -6379,6 +7984,7 @@
       "high-fps",
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/THPS64Recomp/THPS3-64Recomp",
     "license": "",
     "colors": [],
@@ -6388,6 +7994,19 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data",
+      "saves"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -6403,19 +8022,13 @@
         "sizeBytes": 16777216
       }
     ],
-    "mods": [],
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data",
-      "saves"
-    ],
-    "portableFile": "portable.txt",
-    "verified": true
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "tooierecomp",
@@ -6431,6 +8044,7 @@
     "description": "Banjo Tooie ported to run natively on PC from the 64 version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/wesleytakatsu/TooieRecomp",
     "license": "",
     "colors": [],
@@ -6440,24 +8054,7 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
-    "releases": [],
-    "assets": [
-      {
-        "pattern": "BanjoTooieRecompiled-*-Windows-x64.zip",
-        "os": "windows",
-        "arch": "x64"
-      }
-    ],
-    "roms": [
-      {
-        "label": "US",
-        "sha1": "af1a89e12b638b8d82cc4c085c8e01d4cba03fb3",
-        "sizeBytes": 33554432
-      }
-    ],
-    "mods": [],
     "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
     "keep": [
       "general.json",
       "graphics.json",
@@ -6473,7 +8070,29 @@
         "content": "{\n  \"wm_option\": \"Fullscreen\",\n  \"res_option\": \"Auto\",\n  \"ar_option\": \"Expand\",\n  \"rr_option\": \"Display\",\n  \"msaa_option\": \"MSAA4X\",\n  \"hpfb_option\": \"Auto\",\n  \"api_option\": \"Auto\"\n}\n"
       }
     ],
-    "verified": true
+    "modOrderFile": "mods.json",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "BanjoTooieRecompiled-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [
+      {
+        "label": "US",
+        "sha1": "af1a89e12b638b8d82cc4c085c8e01d4cba03fb3",
+        "sizeBytes": 33554432
+      }
+    ],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "top-gear-overdrive-n64-native-pc-port",
@@ -6487,6 +8106,7 @@
     "description": "Top Gear Overdrive ported to run natively on PC from the 64 version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/germanalexis999/top-gear-overdrive-n64-native-pc-port",
     "license": "",
     "colors": [],
@@ -6496,6 +8116,19 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data",
+      "saves"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -6511,23 +8144,16 @@
         "sizeBytes": 12582912
       }
     ],
-    "mods": [],
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data",
-      "saves"
-    ],
+    "sourceTypes": [],
     "launchArgs": [
       "--rom",
       "{rom}"
     ],
-    "portableFile": "portable.txt",
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "trouble-makers-pc-recomp",
@@ -6544,6 +8170,7 @@
       "high-fps",
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/ThiagoLira/trouble-makers-pc-recomp",
     "license": "",
     "colors": [],
@@ -6553,6 +8180,19 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data",
+      "saves"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -6568,19 +8208,57 @@
         "sizeBytes": 8388608
       }
     ],
-    "mods": [],
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data",
-      "saves"
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "turnbuckle-dive",
+    "name": "Turnbuckle Dive",
+    "game": "WCW/nWo Revenge",
+    "shortName": "WCW/nWo Revenge",
+    "platform": "Nintendo 64",
+    "aliases": [
+      "WCW/nWo Revenge (Turnbuckle Dive)"
     ],
-    "portableFile": "portable.txt",
-    "verified": true
+    "developer": "soulsdweeb212",
+    "kind": "port",
+    "description": "WCW/nWo Revenge ported to run natively on PC from the 64 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/soulsdweeb212/turnbuckle-dive",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "TurnbuckleDive-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "turok-2-recomp",
@@ -6606,6 +8284,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -6615,6 +8297,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -6632,6 +8320,7 @@
       "high-fps",
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/n64hub/turok-3-recomp",
     "license": "",
     "colors": [],
@@ -6641,6 +8330,18 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "mods.json",
     "releases": [],
     "assets": [
       {
@@ -6656,19 +8357,13 @@
         "sizeBytes": 33554432
       }
     ],
-    "mods": [],
-    "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data"
-    ],
-    "verified": true
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "turok-recomp",
@@ -6694,6 +8389,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -6703,6 +8402,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -6719,6 +8424,7 @@
     "description": "Turok 2: Seeds of Evil recompiled from the 64 version into a native PC game.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/SirBraga/turok2-recomp",
     "license": "",
     "colors": [],
@@ -6728,6 +8434,19 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data",
+      "saves"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -6743,19 +8462,13 @@
         "sizeBytes": 33554432
       }
     ],
-    "mods": [],
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data",
-      "saves"
-    ],
-    "portableFile": "portable.txt",
-    "verified": true
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "vpw2recomp",
@@ -6784,6 +8497,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -6793,6 +8510,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -6820,6 +8543,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -6829,6 +8556,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -6852,6 +8585,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -6861,6 +8598,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -6884,6 +8627,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -6893,6 +8640,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -6911,6 +8664,7 @@
       "mods",
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/jessetbh/WCWnWoRevengeRecomp",
     "license": "",
     "colors": [],
@@ -6920,6 +8674,18 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "mods.json",
     "releases": [],
     "assets": [
       {
@@ -6935,19 +8701,13 @@
         "sizeBytes": 16777216
       }
     ],
-    "mods": [],
-    "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data"
-    ],
-    "verified": true
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "wcwvsnwoworldtourrecomp",
@@ -6976,6 +8736,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -6985,6 +8749,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -7010,6 +8780,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -7019,6 +8793,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -7045,6 +8825,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -7054,6 +8838,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -7079,6 +8869,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -7088,6 +8882,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -7114,6 +8914,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -7123,6 +8927,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -7146,6 +8956,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -7155,6 +8969,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -7181,6 +9001,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -7190,6 +9014,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -7208,6 +9038,7 @@
       "mods",
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/jessetbh/WWFNoMercyRecomp",
     "license": "",
     "colors": [],
@@ -7217,6 +9048,18 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "mods.json",
     "releases": [],
     "assets": [
       {
@@ -7232,19 +9075,13 @@
         "sizeBytes": 33554432
       }
     ],
-    "mods": [],
-    "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data"
-    ],
-    "verified": true
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "wwfwrestlemania2000recomp",
@@ -7262,6 +9099,7 @@
       "mods",
       "widescreen"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/jessetbh/WWFWrestleMania2000Recomp",
     "license": "",
     "colors": [],
@@ -7271,6 +9109,18 @@
     "executable": "",
     "saves": "saves",
     "modsFolder": "mods",
+    "portableFile": "portable.txt",
+    "keep": [
+      "general.json",
+      "graphics.json",
+      "controls.json",
+      "sound.json",
+      "mods.json",
+      "mod_config",
+      "mod_data"
+    ],
+    "defaultFiles": [],
+    "modOrderFile": "mods.json",
     "releases": [],
     "assets": [
       {
@@ -7286,18 +9136,12 @@
         "sizeBytes": 33554432
       }
     ],
-    "mods": [],
-    "portableFile": "portable.txt",
-    "modOrderFile": "mods.json",
-    "keep": [
-      "general.json",
-      "graphics.json",
-      "controls.json",
-      "sound.json",
-      "mods.json",
-      "mod_config",
-      "mod_data"
-    ],
-    "verified": true
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   }
 ]
