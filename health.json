@@ -7,6 +7,10 @@
     "firstFailed": "2026-11-26T04:24:11.9939482+00:00",
     "lastError": "GitHub repository evaa-01/adam not found"
   },
+  "biohazard-outbreak-pc": {
+    "firstFailed": "2026-12-09T04:28:11.2377463+00:00",
+    "lastError": "no release has an asset matching Biohazard-Outbreak-*-Windows-x64.zip"
+  },
   "dkcr-recomp": {
     "firstFailed": "2026-11-30T03:47:45.8415659+00:00",
     "lastError": "GitHub repository williamlavant7-dev/DKCR-Recomp not found"
