@@ -2635,7 +2635,7 @@
       "high-fps",
       "widescreen"
     ],
-    "repositoryUrl": "https://github.com/NoRain211/doa2u-re",
+    "repositoryUrl": "https://github.com/NoRain211/Shizzo2U",
     "license": "",
     "colors": [],
     "install": "download",
@@ -2725,7 +2725,7 @@
     "description": "Dead or Alive 3 ported to run natively on PC from the Xbox version.",
     "requirement": "",
     "features": [],
-    "repositoryUrl": "https://github.com/NoRain211/doa3-re",
+    "repositoryUrl": "https://github.com/NoRain211/Shizzo3",
     "license": "",
     "colors": [],
     "install": "download",
@@ -2815,7 +2815,7 @@
     "features": [
       "high-fps"
     ],
-    "repositoryUrl": "https://github.com/NoRain211/doaxvb-re",
+    "repositoryUrl": "https://github.com/NoRain211/ShizzoX",
     "license": "",
     "colors": [],
     "install": "download",

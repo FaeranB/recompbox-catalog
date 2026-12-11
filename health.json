@@ -71,6 +71,10 @@
     "firstFailed": "2026-12-08T04:23:12.5899243+00:00",
     "lastError": "GitHub repository BrendleFly/Pong-The-Next-Level-Decomp not found"
   },
+  "projectstonehenge": {
+    "firstFailed": "2026-12-11T04:27:53.2367072+00:00",
+    "lastError": "GitHub repository Onaga00/ProjectStonehenge not found"
+  },
   "rage-racer-pc": {
     "firstFailed": "2026-12-04T17:10:30.7949497+00:00",
     "lastError": "GitHub repository khasinski/rage-racer-pc not found"
@@ -94,6 +98,14 @@
   "skyroad": {
     "firstFailed": "2026-12-10T04:28:47.1538545+00:00",
     "lastError": "GitHub repository Shagg88/SkyRoad not found"
+  },
+  "smashrecomp": {
+    "firstFailed": "2026-12-11T04:27:53.2367072+00:00",
+    "lastError": "GitHub repository ShadowHedgehog76/SmashRecomp not found"
+  },
+  "supermetroiddecomp": {
+    "firstFailed": "2026-12-11T04:27:53.2367072+00:00",
+    "lastError": "no release has an asset matching SuperMetroid-windows-x64.zip"
   },
   "tekken6-native-online": {
     "firstFailed": "2026-12-04T17:10:30.7949497+00:00",
