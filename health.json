@@ -31,6 +31,10 @@
     "firstFailed": "2026-12-03T04:30:11.2608111+00:00",
     "lastError": "GitHub repository StarlingK/extinction not found"
   },
+  "fukami": {
+    "firstFailed": "2026-12-13T04:27:23.9726746+00:00",
+    "lastError": "GitHub repository danisandoval/fukami not found"
+  },
   "gracemeriarecomp": {
     "firstFailed": "2026-12-04T17:10:30.7949497+00:00",
     "lastError": "GitHub repository Dipshet/GracemeriaRecomp not found"
@@ -118,6 +122,10 @@
   "vagrant": {
     "firstFailed": "2026-12-06T04:22:37.7878329+00:00",
     "lastError": "no release has an asset matching ProjectVagrant-*-windows-x64.zip"
+  },
+  "wwe-smackdown-vs-raw-2007-recomp-rexglue": {
+    "firstFailed": "2026-12-13T04:27:23.9726746+00:00",
+    "lastError": "GitHub repository chowder908/WWE-Smackdown-Vs-Raw-2007-Recomp--REXGLUE- not found"
   },
   "zuma-recomp": {
     "firstFailed": "2026-11-29T04:23:48.5086357+00:00",
