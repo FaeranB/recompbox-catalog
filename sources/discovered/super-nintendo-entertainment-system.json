@@ -91,6 +91,50 @@
     "mods": []
   },
   {
+    "id": "alien3-pc-recomp",
+    "name": "Alien 3 Recomp",
+    "game": "Alien 3",
+    "shortName": "Alien 3",
+    "platform": "Super Nintendo Entertainment System",
+    "aliases": [],
+    "developer": "scandro1d",
+    "kind": "port",
+    "description": "Alien 3 ported to run natively on PC from the SNES version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/scandro1d/Alien3-PC-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Alien3-Recomp-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "alttp-dx",
     "name": "Alttp Dx",
     "game": "The Legend of Zelda: A Link to the Past",
@@ -259,6 +303,92 @@
     "assets": [
       {
         "pattern": "Terranigma_Recompiled_*_Windows_x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "axelay-native",
+    "name": "Axelay Native",
+    "game": "Axelay",
+    "shortName": "Axelay",
+    "platform": "Super Nintendo Entertainment System",
+    "aliases": [
+      "Axelay (Axelay Native)"
+    ],
+    "developer": "joehonko",
+    "kind": "port",
+    "description": "Axelay ported to run natively on PC from the SNES version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/joehonko/axelay-native",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Axelay-Native-win-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "axelay-recomp-co-op",
+    "name": "Axelay",
+    "game": "Axelay",
+    "shortName": "Axelay",
+    "platform": "Super Nintendo Entertainment System",
+    "aliases": [],
+    "developer": "Rayko556",
+    "kind": "port",
+    "description": "Axelay ported to run natively on PC from the SNES version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Rayko556/Axelay-RECOMP_CO-OP",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "*Coop.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -1752,6 +1882,53 @@
     "mods": []
   },
   {
+    "id": "finalfantasymysticquestsnesrecomp",
+    "name": "Final Fantasy Mystic Quest",
+    "game": "Final Fantasy: Mystic Quest",
+    "shortName": "Final Fantasy: Mystic Quest",
+    "platform": "Super Nintendo Entertainment System",
+    "aliases": [
+      "Final Fantasy Mystic Quest"
+    ],
+    "developer": "rages4calm",
+    "kind": "port",
+    "description": "Final Fantasy: Mystic Quest ported to run natively on PC from the SNES version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/rages4calm/FinalFantasyMysticQuestSNESRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "finalfantasymysticquest-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "fzerorecomp",
     "name": "F-Zero Recomp",
     "game": "F Zero",
@@ -3205,6 +3382,96 @@
     "mods": []
   },
   {
+    "id": "mm7recomp",
+    "name": "MM7Recomp",
+    "game": "Mega Man 7",
+    "shortName": "Mega Man 7",
+    "platform": "Super Nintendo Entertainment System",
+    "aliases": [],
+    "developer": "desmou",
+    "kind": "port",
+    "description": "Mega Man 7 ported to run natively on PC from the SNES version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/desmou/MM7Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Mega-Man-7-Recomp-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "nhl98-snes-pc-port",
+    "name": "NHL 98 SNES PC Port",
+    "game": "NHL 98",
+    "shortName": "NHL 98",
+    "platform": "Super Nintendo Entertainment System",
+    "aliases": [],
+    "developer": "edremix",
+    "kind": "port",
+    "description": "NHL 98 ported to run natively on PC from the SNES version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/edremix/NHL98-SNES-PC-Port",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "NHL98-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "ogre-battle-pc",
     "name": "Ogre Battle PC",
     "game": "Ogre Battle: The March of the Black Queen",
@@ -3324,6 +3591,52 @@
     "assets": [
       {
         "pattern": "Phase-Distorter-*-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "plokrecomp",
+    "name": "Plok Recomp",
+    "game": "Plok",
+    "shortName": "Plok",
+    "platform": "Super Nintendo Entertainment System",
+    "aliases": [],
+    "developer": "NineKain",
+    "kind": "port",
+    "description": "Plok ported to run natively on PC from the SNES version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/NineKain/plokrecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Plok-*-win64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -3736,6 +4049,50 @@
     "mods": []
   },
   {
+    "id": "shadowrunsnesrecomp",
+    "name": "Shadowrun (SNES) Recomp",
+    "game": "Shadowrun",
+    "shortName": "Shadowrun",
+    "platform": "Super Nintendo Entertainment System",
+    "aliases": [],
+    "developer": "mrweedster",
+    "kind": "port",
+    "description": "Shadowrun ported to run natively on PC from the SNES version.",
+    "requirement": "",
+    "features": [
+      "mods"
+    ],
+    "repositoryUrl": "https://github.com/mrweedster/ShadowrunSNESRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "shadowrun-universal-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "simcity-snes-static-recomp",
     "name": "SimCity Recomp",
     "game": "SimCity",
@@ -3932,6 +4289,52 @@
     "assets": [
       {
         "pattern": "Secret_of_Evermore_Recompiled_*_Windows_x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "soulblazerecomp",
+    "name": "Soul Blazer Recomp",
+    "game": "Soul Blazer",
+    "shortName": "Soul Blazer",
+    "platform": "Super Nintendo Entertainment System",
+    "aliases": [],
+    "developer": "NineKain",
+    "kind": "port",
+    "description": "Soul Blazer ported to run natively on PC from the SNES version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/NineKain/soulblazerecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SoulBlazer-*-win64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -5020,6 +5423,48 @@
     "mods": []
   },
   {
+    "id": "tmnt-iv-turtles-in-time-pc-recomp",
+    "name": "TMNT IV: Turtles in Time PC",
+    "game": "Teenage Mutant Ninja Turtles IV: Turtles in Time",
+    "shortName": "Teenage Mutant Ninja Turtles IV: Turtles in Time",
+    "platform": "Super Nintendo Entertainment System",
+    "aliases": [],
+    "developer": "emanuelcnjunior",
+    "kind": "recomp",
+    "description": "Teenage Mutant Ninja Turtles IV: Turtles in Time recompiled from the SNES version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/emanuelcnjunior/TMNT-IV-Turtles-in-Time-PC-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "TMNT-IV-Turtles-in-Time-PC-*-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "top-gear-snes-static-recomp",
     "name": "Top Gear Recomp",
     "game": "Top Gear",
@@ -5093,6 +5538,50 @@
     "assets": [
       {
         "pattern": "topgear-pc-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "topgear3000-recompiled",
+    "name": "Top Gear 3000: Recompiled",
+    "game": "Top Gear 3000",
+    "shortName": "Top Gear 3000",
+    "platform": "Super Nintendo Entertainment System",
+    "aliases": [
+      "Top Gear 3000 (Top Gear 3000: Recompiled)"
+    ],
+    "developer": "MaChInEgUn3",
+    "kind": "port",
+    "description": "Top Gear 3000 ported to run natively on PC from the SNES version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/MaChInEgUn3/TopGear3000-Recompiled",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "tg3000-*-windows-x86_64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -5602,6 +6091,51 @@
     "assets": [
       {
         "pattern": "islandSnesRecomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "yoshissafarirecomp",
+    "name": "YoshisSafariRecomp",
+    "game": "Yoshi's Safari",
+    "shortName": "Yoshi's Safari",
+    "platform": "Super Nintendo Entertainment System",
+    "aliases": [],
+    "developer": "desmou",
+    "kind": "port",
+    "description": "Yoshi's Safari ported to run natively on PC from the SNES version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/desmou/YoshisSafariRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Yoshis-Safari-Recomp-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }

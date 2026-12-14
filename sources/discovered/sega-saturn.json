@@ -323,6 +323,50 @@
     "mods": []
   },
   {
+    "id": "mm8recomp",
+    "name": "MM8Recomp",
+    "game": "Mega Man 8: Anniversary Collector's Edition",
+    "shortName": "Mega Man 8: Anniversary Collector's Edition",
+    "platform": "Sega Saturn",
+    "aliases": [],
+    "developer": "desmou",
+    "kind": "port",
+    "description": "Mega Man 8: Anniversary Collector's Edition ported to run natively on PC from the Saturn version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/desmou/MM8Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Mega-Man-8-Recomp-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "mobile-suit-gundam-side-story-i-senritsu-no-blue-recomp",
     "name": "Mobile Suit Gundam Side Story I Senritsu No Blue Recomp",
     "game": "Mobile Suit Gundam Side Story I: Senritsu no Blue",
@@ -655,6 +699,51 @@
     "assets": [
       {
         "pattern": "SFIII-Native-*-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "thunderman",
+    "name": "Ald3baran",
+    "game": "Rayman",
+    "shortName": "Rayman",
+    "platform": "Sega Saturn",
+    "aliases": [],
+    "developer": "Ald3b4r4n",
+    "kind": "port",
+    "description": "Rayman ported to run natively on PC from the Saturn version.",
+    "requirement": "",
+    "features": [
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Ald3b4r4n/ThunderMan",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ThunderMan-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }

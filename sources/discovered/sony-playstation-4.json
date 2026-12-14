@@ -393,6 +393,95 @@
     "mods": []
   },
   {
+    "id": "catherine-full-body-pc",
+    "name": "PC Port",
+    "game": "Catherine: Full Body",
+    "shortName": "Catherine: Full Body",
+    "platform": "Sony Playstation 4",
+    "aliases": [
+      "Catherine: Full Body (PC Port)"
+    ],
+    "developer": "saulob",
+    "kind": "port",
+    "description": "Catherine: Full Body ported to run natively on PC from the PlayStation 4 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/saulob/catherine-full-body-pc",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "CatherineFullBodyPC-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "cgps4recomp",
+    "name": "Concrete Genie Recomp",
+    "game": "Concrete Genie",
+    "shortName": "Concrete Genie",
+    "platform": "Sony Playstation 4",
+    "aliases": [],
+    "developer": "mpolizel",
+    "kind": "port",
+    "description": "Concrete Genie ported to run natively on PC from the PlayStation 4 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/mpolizel/CGPS4Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "CGPS4Recomp-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "chocobos-mystery-dungeon-every-buddy-recomp",
     "name": "Chocobos Mystery Dungeon Every Buddy Recomp",
     "game": "Chocobo's Mystery Dungeon EVERY BUDDY!",
@@ -905,6 +994,50 @@
     "assets": [
       {
         "pattern": "driveclub-recomp-*-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "dw8port",
+    "name": "dw8port",
+    "game": "Dynasty Warriors 8: Xtreme Legends Complete Edition",
+    "shortName": "Dynasty Warriors 8: Xtreme Legends Complete Edition",
+    "platform": "Sony Playstation 4",
+    "aliases": [
+      "Dynasty Warriors 8: Xtreme Legends Complete Edition (dw8port)"
+    ],
+    "developer": "bses2018",
+    "kind": "port",
+    "description": "Dynasty Warriors 8: Xtreme Legends Complete Edition ported to run natively on PC from the PlayStation 4 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/bses2018/dw8port",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "dw8port-windows-*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -1916,6 +2049,48 @@
     "mods": []
   },
   {
+    "id": "jprojectreplus",
+    "name": "J-Project Re:+",
+    "game": "J-Stars Victory Vs+",
+    "shortName": "J-Stars Victory Vs+",
+    "platform": "Sony Playstation 4",
+    "aliases": [],
+    "developer": "2ndstatus",
+    "kind": "port",
+    "description": "J-Stars Victory Vs+ ported to run natively on PC from the PlayStation 4 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/2ndstatus/JProjectRePlus",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "J-Project-REplus-*-OFFLINE-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "jstarsreborn",
     "name": "J-Stars Victory VS+ (JStars Reborn)",
     "game": "J-Stars Victory VS+",
@@ -2032,6 +2207,48 @@
     "assets": [
       {
         "pattern": "KidoRecomp-win-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "killzone-shadowfall-owl",
+    "name": "Killzone Shadowfall Owl",
+    "game": "Killzone Shadow Fall",
+    "shortName": "Killzone Shadow Fall",
+    "platform": "Sony Playstation 4",
+    "aliases": [],
+    "developer": "buser2",
+    "kind": "port",
+    "description": "Killzone Shadow Fall ported to run natively on PC from the PlayStation 4 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/buser2/killzone-shadowfall-owl",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "KillzoneShadowFall-OWL-*-windows.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -2506,6 +2723,50 @@
     "assets": [
       {
         "pattern": "minustwo-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "nba-live-19-ps4-port-windows",
+    "name": "NBA LIVE 19 native port",
+    "game": "NBA LIVE 19",
+    "shortName": "NBA LIVE 19",
+    "platform": "Sony Playstation 4",
+    "aliases": [
+      "NBA LIVE 19 (NBA LIVE 19 native port)"
+    ],
+    "developer": "danilenko22",
+    "kind": "port",
+    "description": "NBA LIVE 19 ported to run natively on PC from the PlayStation 4 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/danilenko22/NBA-LIVE-19-PS4-PORT-WINDOWS",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "NBALive19Native-windows-x86_64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -3469,6 +3730,94 @@
     "mods": []
   },
   {
+    "id": "rnc-pc",
+    "name": "Ratchet and Clank on PC",
+    "game": "Ratchet and Clank",
+    "shortName": "Ratchet and Clank",
+    "platform": "Sony Playstation 4",
+    "aliases": [
+      "Ratchet and Clank (Ratchet and Clank on PC)"
+    ],
+    "developer": "YAPhoa",
+    "kind": "port",
+    "description": "Ratchet and Clank ported to run natively on PC from the PlayStation 4 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/YAPhoa/rnc-pc",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "rnc-pc-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "robot-vs-exmbo",
+    "name": "Robot vs exMBO",
+    "game": "Mobile Suit Gundam Extreme VS. Maxiboost ON",
+    "shortName": "Mobile Suit Gundam Extreme VS. Maxiboost ON",
+    "platform": "Sony Playstation 4",
+    "aliases": [
+      "Mobile Suit Gundam Extreme VS. Maxiboost ON (Robot vs exMBO)"
+    ],
+    "developer": "azlekayn",
+    "kind": "port",
+    "description": "Mobile Suit Gundam Extreme VS. Maxiboost ON ported to run natively on PC from the PlayStation 4 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/azlekayn/Robot-vs-exMBO",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Robot-vs-exMBO-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "rygt",
     "name": "RyGT",
     "game": "Gran Turismo Sport",
@@ -3820,6 +4169,141 @@
     "mods": []
   },
   {
+    "id": "show20-pc",
+    "name": "Show20 PC",
+    "game": "MLB The Show 20",
+    "shortName": "MLB The Show 20",
+    "platform": "Sony Playstation 4",
+    "aliases": [],
+    "developer": "ChronoRixun",
+    "kind": "port",
+    "description": "MLB The Show 20 ported to run natively on PC from the PlayStation 4 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/ChronoRixun/show20-pc",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "show20-emulator-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "show23-pc",
+    "name": "Show23 PC",
+    "game": "MLB The Show 23",
+    "shortName": "MLB The Show 23",
+    "platform": "Sony Playstation 4",
+    "aliases": [],
+    "developer": "ChronoRixun",
+    "kind": "port",
+    "description": "MLB The Show 23 ported to run natively on PC from the PlayStation 4 version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/ChronoRixun/show23-pc",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "show23-emulator-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "show24-pc",
+    "name": "Show24 PC",
+    "game": "MLB The Show 24",
+    "shortName": "MLB The Show 24",
+    "platform": "Sony Playstation 4",
+    "aliases": [],
+    "developer": "ChronoRixun",
+    "kind": "port",
+    "description": "MLB The Show 24 ported to run natively on PC from the PlayStation 4 version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/ChronoRixun/show24-pc",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "show24-emulator-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "sixfret",
     "name": "SixFret",
     "game": "Guitar Hero Live",
@@ -4106,6 +4590,50 @@
     "assets": [
       {
         "pattern": "stardust-pc-*-2026-11-17-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "tearaway-native",
+    "name": "Tearaway Native",
+    "game": "Tearaway: Unfolded",
+    "shortName": "Tearaway: Unfolded",
+    "platform": "Sony Playstation 4",
+    "aliases": [],
+    "developer": "sumeriangod",
+    "kind": "port",
+    "description": "Tearaway: Unfolded ported to run natively on PC from the PlayStation 4 version.",
+    "requirement": "",
+    "features": [
+      "high-fps"
+    ],
+    "repositoryUrl": "https://github.com/sumeriangod/tearaway-native",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "TearawayNative-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }

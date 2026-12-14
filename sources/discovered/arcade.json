@@ -48,6 +48,50 @@
     "mods": []
   },
   {
+    "id": "6rr-port-release",
+    "name": "wmport",
+    "game": "Wangan Midnight Maximum Tune 6RR",
+    "shortName": "Wangan Midnight Maximum Tune 6RR",
+    "platform": "Arcade",
+    "aliases": [
+      "Wangan Midnight Maximum Tune 6RR (wmport)"
+    ],
+    "developer": "Dyrox",
+    "kind": "port",
+    "description": "Wangan Midnight Maximum Tune 6RR ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Dyrox/6rr-port-release",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "wmport-win64-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "720-degrees-pc-port",
     "name": "720 Degrees PC Port",
     "game": "720 Degrees",
@@ -232,6 +276,50 @@
     "mods": []
   },
   {
+    "id": "alpha3upper-public",
+    "name": "Street Fighter Alpha 3 Upper",
+    "game": "Street Fighter Alpha 3 Upper",
+    "shortName": "Street Fighter Alpha 3 Upper",
+    "platform": "Arcade",
+    "aliases": [
+      "Street Fighter Alpha 3 Upper (Alpha3Upper)"
+    ],
+    "developer": "andreoka-debug",
+    "kind": "port",
+    "description": "Street Fighter Alpha 3 Upper ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/andreoka-debug/Alpha3Upper-Public",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Alpha3Upper-Public-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "apbarcade-qilinrecomp",
     "name": "ApbArcade QilinRecomp",
     "game": "APB - All Points Bulletin",
@@ -262,6 +350,53 @@
     "assets": [
       {
         "pattern": "ApbArcade--QilinRecomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "arcade-gdx",
+    "name": "Mario Kart GP DX - Ultimate",
+    "game": "Mario Kart Arcade GP DX",
+    "shortName": "Mario Kart Arcade GP DX",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "MrPinguimBr",
+    "kind": "port",
+    "description": "Mario Kart Arcade GP DX ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/MrPinguimBr/Arcade-GDX",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ArcadeGDX-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -562,6 +697,50 @@
     "assets": [
       {
         "pattern": "DoDonPachi-*-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "capslock4284-esprade-recomp",
+    "name": "ESPRaDe Recomp",
+    "game": "ESP Ra.De.",
+    "shortName": "ESP Ra.De.",
+    "platform": "Arcade",
+    "aliases": [
+      "ESP Ra.De. (ESPRaDe Recomp)"
+    ],
+    "developer": "CapsLock4284",
+    "kind": "port",
+    "description": "ESP Ra.De. ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/CapsLock4284/ESPRaDe-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ESPRaDe-*-win64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -1070,6 +1249,48 @@
     "mods": []
   },
   {
+    "id": "ddp2-recomp",
+    "name": "Ddp2 Recomp",
+    "game": "DoDonPachi II: Bee Storm",
+    "shortName": "DoDonPachi II: Bee Storm",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "Sjikkenjus1313",
+    "kind": "port",
+    "description": "DoDonPachi II: Bee Storm ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Sjikkenjus1313/ddp2-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ddp2-recomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "decomp-it-up-new-xenesis",
     "name": "NXReconstructed",
     "game": "Pump It Up NX",
@@ -1084,6 +1305,48 @@
     "requirement": "",
     "features": [],
     "repositoryUrl": "https://github.com/bmbelo87/decomp-it-up-New-Xenesis",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Pumpy-*-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "decomp-it-up-nx2",
+    "name": "Decomp It Up NX2",
+    "game": "Pump It Up NX2: Next Xenesis",
+    "shortName": "Pump It Up NX2: Next Xenesis",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "bmbelo87",
+    "kind": "port",
+    "description": "Pump It Up NX2: Next Xenesis ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/bmbelo87/decomp-it-up-NX2",
     "license": "",
     "colors": [],
     "install": "download",
@@ -1506,6 +1769,51 @@
     ],
     "launchArgs": [],
     "sourceFile": "ddonpach.zip",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "donkey-kong-arcade-pc-port",
+    "name": "Donkey Kong Arcade PC Port",
+    "game": "Donkey Kong",
+    "shortName": "Donkey Kong",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "edremix",
+    "kind": "port",
+    "description": "Donkey Kong ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/edremix/Donkey-Kong-Arcade-PC-Port",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "DonkeyKong-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
     "parentSet": "",
     "tools": [],
     "bios": [],
@@ -1993,6 +2301,51 @@
     "mods": []
   },
   {
+    "id": "gauntletdarkleg",
+    "name": "Gauntlet: Dark Legacy - Arcade Enhanced",
+    "game": "Gauntlet Dark Legacy",
+    "shortName": "Gauntlet Dark Legacy",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "meathax",
+    "kind": "port",
+    "description": "Gauntlet Dark Legacy ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/meathax/gauntletdarkleg",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "GauntletDarkLegacy-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "gigawing-recomp",
     "name": "Gigawing Recomp",
     "game": "Giga Wing",
@@ -2334,6 +2687,50 @@
     "assets": [
       {
         "pattern": "hiraku-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "hook-arcade-recomp",
+    "name": "Hook Recompiled",
+    "game": "Hook",
+    "shortName": "Hook",
+    "platform": "Arcade",
+    "aliases": [
+      "Hook (Hook Recompiled)"
+    ],
+    "developer": "SageChaozu",
+    "kind": "port",
+    "description": "Hook ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/SageChaozu/hook-arcade-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Hook-*-win64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -2860,6 +3257,50 @@
     "assets": [
       {
         "pattern": "KetsuiRecomp-Windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "killer-recomped-arcade",
+    "name": "Killer Recomped",
+    "game": "Killer Instinct",
+    "shortName": "Killer Instinct",
+    "platform": "Arcade",
+    "aliases": [
+      "Killer Instinct (Killer Recomped)"
+    ],
+    "developer": "MatiasSeb",
+    "kind": "port",
+    "description": "Killer Instinct ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/MatiasSeb/Killer-Recomped-Arcade",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "KI1Recomp-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -3550,6 +3991,51 @@
     "mods": []
   },
   {
+    "id": "moon-patrol-hd-remake",
+    "name": "Moon Patrol HD Remake",
+    "game": "Moon Patrol",
+    "shortName": "Moon Patrol",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "edremix",
+    "kind": "port",
+    "description": "Moon Patrol ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/edremix/Moon-Patrol-HD-Remake",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Moon-Patrol-HD-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "moondancer",
     "name": "MoonDancer",
     "game": "Michael Jackson's Moonwalker",
@@ -3628,6 +4114,48 @@
     "assets": [
       {
         "pattern": "MKRecomp-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "mushihimesama-futari-black-label-recomp",
+    "name": "Mushihimesama Futari Black Label Recomp",
+    "game": "Mushihime-sama Futari Black Label",
+    "shortName": "Mushihime-sama Futari Black Label",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "Gandalf4212",
+    "kind": "port",
+    "description": "Mushihime-sama Futari Black Label ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Gandalf4212/mushihimesama-futari-black-label-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "futaribl-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -3975,6 +4503,48 @@
     "assets": [
       {
         "pattern": "Ninjamasters-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "offroad-recomp",
+    "name": "Deten's Super Offroad Reborn",
+    "game": "Ivan \"Ironman\" Stewart's Super Off Road",
+    "shortName": "Ivan \"Ironman\" Stewart's Super Off Road",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "deten",
+    "kind": "port",
+    "description": "Ivan \"Ironman\" Stewart's Super Off Road ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/deten/offroad-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "OffroadRecomp-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -4547,6 +5117,50 @@
     "mods": []
   },
   {
+    "id": "raven-claw",
+    "name": "Raven Claw",
+    "game": "Halo: Fireteam Raven",
+    "shortName": "Halo: Fireteam Raven",
+    "platform": "Arcade",
+    "aliases": [
+      "Halo: Fireteam Raven (Raven Claw)"
+    ],
+    "developer": "LiamTrader43",
+    "kind": "port",
+    "description": "Halo: Fireteam Raven ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/LiamTrader43/Raven-Claw",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "RavenClaw-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "real-bout-fatal-fury-2-the-newcomers-recomp",
     "name": "Real Bout Fatal Fury 2 The Newcomers Recomp",
     "game": "Real Bout Fatal Fury 2: The Newcomers",
@@ -4749,6 +5363,94 @@
     "assets": [
       {
         "pattern": "remodel-*-x86_64-pc-windows-msvc.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "replicantgaiden",
+    "name": "ReplicantGaiden",
+    "game": "Darius Gaiden",
+    "shortName": "Darius Gaiden",
+    "platform": "Arcade",
+    "aliases": [
+      "Darius Gaiden (ReplicantGaiden)"
+    ],
+    "developer": "DanimanX",
+    "kind": "port",
+    "description": "Darius Gaiden ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/DanimanX/ReplicantGaiden",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ReplicantGaiden-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "run-and-gun-recomp",
+    "name": "Run And Gun Recomp",
+    "game": "Run and Gun",
+    "shortName": "Run and Gun",
+    "platform": "Arcade",
+    "aliases": [
+      "Run and Gun (Run And Gun Recomp)"
+    ],
+    "developer": "lovemakerz",
+    "kind": "port",
+    "description": "Run and Gun ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/lovemakerz/Run-And-Gun-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "RunAndGun_Recomp_*_Windows_x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -5680,6 +6382,50 @@
     "mods": []
   },
   {
+    "id": "ssf2t-decomp",
+    "name": "Ssf2t Decomp",
+    "game": "Super Street Fighter II Turbo",
+    "shortName": "Super Street Fighter II Turbo",
+    "platform": "Arcade",
+    "aliases": [
+      "Super Street Fighter II Turbo (ssf2t-decomp)"
+    ],
+    "developer": "ilitirit-za",
+    "kind": "port",
+    "description": "Super Street Fighter II Turbo ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/ilitirit-za/ssf2t-decomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ssf2t-decomp-*-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "star-wars-racer-recompilation",
     "name": "Star Wars Racer Recompilation",
     "game": "Star Wars Racer Arcade",
@@ -5814,6 +6560,94 @@
     "mods": []
   },
   {
+    "id": "sunset-port",
+    "name": "Sunset Riders PC Port",
+    "game": "Sunset Riders",
+    "shortName": "Sunset Riders",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "cheviman",
+    "kind": "port",
+    "description": "Sunset Riders ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/cheviman/sunset-port",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ssriders-anbernic.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "super-baseball-2020-recomp",
+    "name": "Super Baseball 2020 Recomp",
+    "game": "Super Baseball 2020",
+    "shortName": "Super Baseball 2020",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "owmyback",
+    "kind": "port",
+    "description": "Super Baseball 2020 ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/owmyback/super-baseball-2020-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "super-baseball-2020-recomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "super-street-fighter-ii-the-new-challengers-recomp",
     "name": "Super Street Fighter II The New Challengers Recomp",
     "game": "Super Street Fighter II: The New Challengers",
@@ -5842,6 +6676,92 @@
     "assets": [
       {
         "pattern": "Super-Street-Fighter-II-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "symphony68k",
+    "name": "Symphony68k",
+    "game": "Bubble Bobble II",
+    "shortName": "Bubble Bobble II",
+    "platform": "Arcade",
+    "aliases": [
+      "Bubble Bobble II (Symphony68k)"
+    ],
+    "developer": "DanimanX",
+    "kind": "port",
+    "description": "Bubble Bobble II ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/DanimanX/Symphony68k",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Symphony68k-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "taito-x-x2-online-app",
+    "name": "Taito X X2 Online App",
+    "game": "Taito Type X / X2 Online",
+    "shortName": "Taito Type X / X2 Online",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "nnnns75",
+    "kind": "port",
+    "description": "Taito Type X / X2 Online ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/nnnns75/taito-x-x2-online-app",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "TypeX-Recomp-*-Windows.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -5886,6 +6806,94 @@
     "assets": [
       {
         "pattern": "TECMO-WORLD-CUP-RECOMP-98-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "terra-diver-enhanced-edition",
+    "name": "Terra Diver Enhanced Edition",
+    "game": "Soukyuu Guren-tai",
+    "shortName": "Soukyuu Guren-tai",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "TheShmupDev",
+    "kind": "port",
+    "description": "Soukyuu Guren-tai ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/TheShmupDev/terra-diver-enhanced-edition",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Terra-Diver-Enhanced-Edition-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "tgmrecomp",
+    "name": "TGMRecomp",
+    "game": "Tetris The Grand Master",
+    "shortName": "Tetris The Grand Master",
+    "platform": "Arcade",
+    "aliases": [
+      "Tetris The Grand Master (TGMRecomp)"
+    ],
+    "developer": "mstan",
+    "kind": "port",
+    "description": "Tetris The Grand Master ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/mstan/TGMRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "TGMRecomp-*-windows-x86_64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -6506,6 +7514,48 @@
     "mods": []
   },
   {
+    "id": "vampire-night-recomp",
+    "name": "Vampire Night Recomp",
+    "game": "Vampire Night",
+    "shortName": "Vampire Night",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "davidptrssvea",
+    "kind": "port",
+    "description": "Vampire Night ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/davidptrssvea/Vampire-Night-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Vampire-Night-Recomp-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "vampire-savior-recomp",
     "name": "Vampire Savior Recomp",
     "game": "Vampire Savior: The Lord of Vampire",
@@ -6777,6 +7827,50 @@
     "mods": []
   },
   {
+    "id": "vf4-recomp",
+    "name": "VF4 Recomp",
+    "game": "Virtua Fighter 4",
+    "shortName": "Virtua Fighter 4",
+    "platform": "Arcade",
+    "aliases": [
+      "Virtua Fighter 4 (VF4 Recomp)"
+    ],
+    "developer": "mr-finster",
+    "kind": "port",
+    "description": "Virtua Fighter 4 ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/mr-finster/vf4-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "VirtuaFighter4Recomp-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "violent-storm-recomp",
     "name": "Violent Storm Recomp",
     "game": "Violent Storm",
@@ -6906,6 +8000,50 @@
     "mods": []
   },
   {
+    "id": "virtua-racing-vita",
+    "name": "Virtua Racing Linked for PS Vita",
+    "game": "Virtua Racing",
+    "shortName": "Virtua Racing",
+    "platform": "Arcade",
+    "aliases": [
+      "Virtua Racing (Virtua Racing Linked for PS Vita)"
+    ],
+    "developer": "caderbyshire",
+    "kind": "port",
+    "description": "Virtua Racing ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/caderbyshire/virtua-racing-vita",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "VR-Linked-Windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "virtua-tennis-recompilation",
     "name": "Virtua Tennis Recomp",
     "game": "Virtua Tennis",
@@ -6934,6 +8072,50 @@
     "assets": [
       {
         "pattern": "VirtuaTennis-Recomp-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "vr-complete",
+    "name": "Vr Complete",
+    "game": "Virtua Racing",
+    "shortName": "Virtua Racing",
+    "platform": "Arcade",
+    "aliases": [
+      "Virtua Racing (vr-complete)"
+    ],
+    "developer": "brunodpoliveira",
+    "kind": "port",
+    "description": "Virtua Racing ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/brunodpoliveira/vr-complete",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "vr-complete-*-windows.zip",
         "os": "windows",
         "arch": "x64"
       }

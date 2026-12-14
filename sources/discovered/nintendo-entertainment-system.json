@@ -216,6 +216,52 @@
     "mods": []
   },
   {
+    "id": "btdd-port",
+    "name": "btdd-port: native PC port of Battletoads & Double Dragon (NES)",
+    "game": "Battletoads / Double Dragon",
+    "shortName": "Battletoads / Double Dragon",
+    "platform": "Nintendo Entertainment System",
+    "aliases": [],
+    "developer": "ablindingnight",
+    "kind": "port",
+    "description": "Battletoads / Double Dragon ported to run natively on PC from the NES version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/ablindingnight/btdd-port",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "PondToPavement-tester-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "bubble-bobble-nes-static-recomp",
     "name": "Bubble Bobble Recomp",
     "game": "Bubble Bobble",
@@ -288,6 +334,51 @@
     "assets": [
       {
         "pattern": "ContraRecomp-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "crystalis-recomp",
+    "name": "Crystalis Recompilation",
+    "game": "Crystalis",
+    "shortName": "Crystalis",
+    "platform": "Nintendo Entertainment System",
+    "aliases": [],
+    "developer": "saftle",
+    "kind": "port",
+    "description": "Crystalis ported to run natively on PC from the NES version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/saftle/Crystalis-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "crystalis-recomp-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -1488,6 +1579,50 @@
     "mods": []
   },
   {
+    "id": "megaman2nesrecomp",
+    "name": "MegaMan2NESRecomp",
+    "game": "Mega Man 2",
+    "shortName": "Mega Man 2",
+    "platform": "Nintendo Entertainment System",
+    "aliases": [
+      "Mega Man 2 (Mega Man 2 Recompiled)"
+    ],
+    "developer": "mstan",
+    "kind": "port",
+    "description": "Mega Man 2 ported to run natively on PC from the NES version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/mstan/MegaMan2NESRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "MegaMan2Recomp-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "megaman2recomp",
     "name": "MegaMan2Recomp",
     "game": "Mega Man 2",
@@ -1558,6 +1693,48 @@
     "assets": [
       {
         "pattern": "MegaMan3Recomp-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "megaman4nesrecomp",
+    "name": "MegaMan4NESRecomp",
+    "game": "Mega Man 4",
+    "shortName": "Mega Man 4",
+    "platform": "Nintendo Entertainment System",
+    "aliases": [],
+    "developer": "mstan",
+    "kind": "port",
+    "description": "Mega Man 4 ported to run natively on PC from the NES version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/mstan/MegaMan4NESRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "MegaMan4Recomp-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -1684,6 +1861,50 @@
     "assets": [
       {
         "pattern": "MetroidNESRecomp-*-USA-NTSC-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "mjk-source-port",
+    "name": "Source Port",
+    "game": "Mighty Bomb Jack",
+    "shortName": "Mighty Bomb Jack",
+    "platform": "Nintendo Entertainment System",
+    "aliases": [
+      "Mighty Bomb Jack (Source Port)"
+    ],
+    "developer": "kanellot",
+    "kind": "port",
+    "description": "Mighty Bomb Jack ported to run natively on PC from the NES version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/kanellot/Mjk-Source-Port",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "mighty-bomb-jack-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -2001,6 +2222,50 @@
     "mods": []
   },
   {
+    "id": "ocarina1",
+    "name": "Ocarina1",
+    "game": "The Legend of Zelda",
+    "shortName": "The Legend of Zelda",
+    "platform": "Nintendo Entertainment System",
+    "aliases": [
+      "The Legend of Zelda (Ocarina1)"
+    ],
+    "developer": "Himuraa-BR",
+    "kind": "port",
+    "description": "The Legend of Zelda ported to run natively on PC from the NES version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Himuraa-BR/Ocarina1",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ocarina1-win.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "pacmanrecomp",
     "name": "Pac Man Recomp",
     "game": "Pac Man",
@@ -2243,6 +2508,50 @@
     "mods": []
   },
   {
+    "id": "smb3",
+    "name": "smb3",
+    "game": "Super Mario Bros. 3",
+    "shortName": "Super Mario Bros. 3",
+    "platform": "Nintendo Entertainment System",
+    "aliases": [
+      "Super Mario Bros. 3 (SMB3 Remastered PC)"
+    ],
+    "developer": "vectorDev58",
+    "kind": "port",
+    "description": "Super Mario Bros. 3 ported to run natively on PC from the NES version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/vectorDev58/smb3",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "smb3-pc-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "startropics-recomp",
     "name": "Startropics Recomp",
     "game": "StarTropics",
@@ -2362,6 +2671,48 @@
     "assets": [
       {
         "pattern": "nekketsu-koukou-dodgeball-bu-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "super-mario-bros-2-recomp",
+    "name": "Super Mario Bros. 2 Recomp",
+    "game": "Super Mario Bros. 2",
+    "shortName": "Super Mario Bros. 2",
+    "platform": "Nintendo Entertainment System",
+    "aliases": [],
+    "developer": "tylep99",
+    "kind": "port",
+    "description": "Super Mario Bros. 2 ported to run natively on PC from the NES version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/tylep99/Super-Mario-Bros.-2-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Super.Mario.Bros.2.Recomp.*.zip",
         "os": "windows",
         "arch": "x64"
       }

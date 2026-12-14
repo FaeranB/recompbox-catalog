@@ -221,6 +221,50 @@
     "mods": []
   },
   {
+    "id": "ps5-longshot",
+    "name": "PS5",
+    "game": "Longshot",
+    "shortName": "Longshot",
+    "platform": "Sony Playstation 5",
+    "aliases": [
+      "Longshot (PS5)"
+    ],
+    "developer": "heydemoura",
+    "kind": "port",
+    "description": "Longshot ported to run natively on PC from the PlayStation 5 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/heydemoura/PS5_Longshot",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "LongshotPS5Builder-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "regaliant",
     "name": "Regaliant",
     "game": "Demon's Souls",

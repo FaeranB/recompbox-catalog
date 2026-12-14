@@ -1324,6 +1324,48 @@
     "mods": []
   },
   {
+    "id": "aoxzh-digimon-rumble-arena-recomp",
+    "name": "Digimon Rumble Arena Recomp",
+    "game": "Digimon Rumble Arena",
+    "shortName": "Digimon Rumble Arena",
+    "platform": "Sony Playstation",
+    "aliases": [],
+    "developer": "aoxzh",
+    "kind": "port",
+    "description": "Digimon Rumble Arena ported to run natively on PC from the PlayStation version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/aoxzh/digimon-rumble-arena-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "DigimonRumbleArenaRecomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "ape-escape-recomp",
     "name": "Ape Escape Recompiled",
     "game": "Ape Escape",
@@ -2075,6 +2117,48 @@
     "assets": [
       {
         "pattern": "Armored-Core-Recomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "armymen3ddecomp",
+    "name": "armymen3ddecomp",
+    "game": "Army Men 3D",
+    "shortName": "Army Men 3D",
+    "platform": "Sony Playstation",
+    "aliases": [],
+    "developer": "Gradipoo",
+    "kind": "port",
+    "description": "Army Men 3D ported to run natively on PC from the PlayStation version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Gradipoo/armymen3ddecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "am3d-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -3663,6 +3747,51 @@
     "mods": []
   },
   {
+    "id": "bubsy3drecomp",
+    "name": "Bubsy 3D: Furbitten Planet Recomp",
+    "game": "Bubsy 3D",
+    "shortName": "Bubsy 3D",
+    "platform": "Sony Playstation",
+    "aliases": [],
+    "developer": "Blake20039",
+    "kind": "port",
+    "description": "Bubsy 3D ported to run natively on PC from the PlayStation version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Blake20039/Bubsy3DRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Bubsy3D-*-windows-kit.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "bugs-bunny-and-taz-time-busters-recomp",
     "name": "Bugs Bunny And Taz Time Busters Recomp",
     "game": "Bugs Bunny & Taz: Time Busters",
@@ -4261,6 +4390,48 @@
     "mods": []
   },
   {
+    "id": "cb2remix",
+    "name": "Cb2Remix",
+    "game": "Cool Boarders 2",
+    "shortName": "Cool Boarders 2",
+    "platform": "Sony Playstation",
+    "aliases": [],
+    "developer": "soaresden",
+    "kind": "port",
+    "description": "Cool Boarders 2 ported to run natively on PC from the PlayStation version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/soaresden/Cb2Remix",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "CoolBoarders2_PC.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "chaos-break-recomp",
     "name": "Chaos Break Recomp",
     "game": "Chaos Break",
@@ -4331,6 +4502,50 @@
     "assets": [
       {
         "pattern": "chase-the-express-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "chroniclesoftheswordrecompilation",
+    "name": "Chronicles of the Sword Recomp",
+    "game": "Chronicles of the Sword",
+    "shortName": "Chronicles of the Sword",
+    "platform": "Sony Playstation",
+    "aliases": [],
+    "developer": "Blake20039",
+    "kind": "port",
+    "description": "Chronicles of the Sword ported to run natively on PC from the PlayStation version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Blake20039/ChroniclesOfTheSwordRecompilation",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ChroniclesOfTheSword-*-windows-kit.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -6442,6 +6657,51 @@
     "mods": []
   },
   {
+    "id": "darktalesrecompilation",
+    "name": "Dark Tales: From the Lost Soul, Recompiled",
+    "game": "Dark Tales: From the Lost Soul",
+    "shortName": "Dark Tales: From the Lost Soul",
+    "platform": "Sony Playstation",
+    "aliases": [],
+    "developer": "unbalanced69",
+    "kind": "port",
+    "description": "Dark Tales: From the Lost Soul ported to run natively on PC from the PlayStation version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/unbalanced69/DarkTalesRecompilation",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "DarkTales-*-windows-kit.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "dave-mirra-freestyle-bmx-recomp",
     "name": "Dave Mirra Freestyle Bmx Recomp",
     "game": "Dave Mirra Freestyle BMX",
@@ -6470,6 +6730,50 @@
     "assets": [
       {
         "pattern": "dave-mirra-freestyle-bmx-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "dave-mirra-maximum-remix-recomp",
+    "name": "Recomp",
+    "game": "Dave Mirra Freestyle BMX: Maximum Remix",
+    "shortName": "Dave Mirra Freestyle BMX: Maximum Remix",
+    "platform": "Sony Playstation",
+    "aliases": [
+      "Dave Mirra Freestyle BMX: Maximum Remix (Recomp)"
+    ],
+    "developer": "ADHD-TISM",
+    "kind": "port",
+    "description": "Dave Mirra Freestyle BMX: Maximum Remix ported to run natively on PC from the PlayStation version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/ADHD-TISM/Dave-Mirra-Maximum-Remix-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "DaveMirraMaximumRemix-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -6768,6 +7072,50 @@
     "assets": [
       {
         "pattern": "dead-or-alive-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "deadballzonerecomp",
+    "name": "DeadBallZoneRecomp",
+    "game": "Dead Ball Zone",
+    "shortName": "Dead Ball Zone",
+    "platform": "Sony Playstation",
+    "aliases": [
+      "Dead Ball Zone (DeadBallZoneRecomp)"
+    ],
+    "developer": "Gowzers",
+    "kind": "port",
+    "description": "Dead Ball Zone ported to run natively on PC from the PlayStation version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Gowzers/DeadBallZoneRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "DeadBallZoneRecomp-*-windows.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -8052,6 +8400,52 @@
         "file": "bios/SCPH7000.BIN"
       }
     ],
+    "mods": []
+  },
+  {
+    "id": "dino-crisis-modern-edition",
+    "name": "Dino Crisis - Modern Edition",
+    "game": "Dino Crisis",
+    "shortName": "Dino Crisis",
+    "platform": "Sony Playstation",
+    "aliases": [],
+    "developer": "Rotmill",
+    "kind": "port",
+    "description": "Dino Crisis ported to run natively on PC from the PlayStation version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Rotmill/Dino-Crisis-Modern-Edition",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "DinoCrisisME_unpacked.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -9671,6 +10065,50 @@
     "mods": []
   },
   {
+    "id": "eggsofsteelrecomp",
+    "name": "EggsOfSteelRecomp",
+    "game": "Eggs of Steel: Charlie's Eggcellent Adventure",
+    "shortName": "Eggs of Steel: Charlie's Eggcellent Adventure",
+    "platform": "Sony Playstation",
+    "aliases": [
+      "Eggs of Steel: Charlie's Eggcellent Adventure (EggsOfSteelRecomp)"
+    ],
+    "developer": "Blake20039",
+    "kind": "port",
+    "description": "Eggs of Steel: Charlie's Eggcellent Adventure ported to run natively on PC from the PlayStation version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Blake20039/EggsOfSteelRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "EggsOfSteel-*-windows-kit.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "ehrgeiz-god-bless-the-ring-recomp",
     "name": "Ehrgeiz God Bless The Ring Recomp",
     "game": "Ehrgeiz: God Bless the Ring",
@@ -10334,6 +10772,50 @@
     "assets": [
       {
         "pattern": "felony-*-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "ff7-3ds",
+    "name": "Ff7 3ds",
+    "game": "Final Fantasy VII",
+    "shortName": "Final Fantasy VII",
+    "platform": "Sony Playstation",
+    "aliases": [
+      "Final Fantasy VII (FF7-3DS)"
+    ],
+    "developer": "jrbarkin",
+    "kind": "port",
+    "description": "Final Fantasy VII ported to run natively on PC from the PlayStation version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/jrbarkin/ff7-3ds",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ff7-3ds-builder-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -11355,6 +11837,48 @@
     "assets": [
       {
         "pattern": "forsaken-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "frank-war2",
+    "name": "Frank War2",
+    "game": "Warcraft II: The Dark Saga",
+    "shortName": "Warcraft II: The Dark Saga",
+    "platform": "Sony Playstation",
+    "aliases": [],
+    "developer": "rh1tech",
+    "kind": "port",
+    "description": "Warcraft II: The Dark Saga ported to run natively on PC from the PlayStation version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/rh1tech/frank-war2",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "frank-war2_windows_*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -12468,6 +12992,51 @@
     "mods": []
   },
   {
+    "id": "gt-enhanced",
+    "name": "GT Enhanced",
+    "game": "Gran Turismo",
+    "shortName": "Gran Turismo",
+    "platform": "Sony Playstation",
+    "aliases": [],
+    "developer": "Stormy1701",
+    "kind": "port",
+    "description": "Gran Turismo ported to run natively on PC from the PlayStation version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Stormy1701/GT-Enhanced",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "gtrecomp-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "gt2-multiplayer",
     "name": "Gran Turismo 2 (ianitsky)",
     "game": "Gran Turismo 2",
@@ -12944,6 +13513,50 @@
     "mods": []
   },
   {
+    "id": "hard-edge-coop",
+    "name": "Hard Edge - T.R.A.G. - Lan CO-OP",
+    "game": "T.R.A.G.: Tactical Rescue Assault Group - Mission of Mercy",
+    "shortName": "T.R.A.G.: Tactical Rescue Assault Group - Mission of Mercy",
+    "platform": "Sony Playstation",
+    "aliases": [],
+    "developer": "kesss3",
+    "kind": "port",
+    "description": "T.R.A.G.: Tactical Rescue Assault Group - Mission of Mercy ported to run natively on PC from the PlayStation version.",
+    "requirement": "",
+    "features": [
+      "mods"
+    ],
+    "repositoryUrl": "https://github.com/kesss3/HARD-EDGE-COOP",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "HardEdge-Coop-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "harvest-moon-back-to-nature-recomp",
     "name": "Harvest Moon Back To Nature Recomp",
     "game": "Harvest Moon: Back to Nature",
@@ -13275,6 +13888,51 @@
     "assets": [
       {
         "pattern": "HarvestMoonBTN-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "hootersroadtriprecom",
+    "name": "Hooters Road Trip Recomp",
+    "game": "Hooters Road Trip",
+    "shortName": "Hooters Road Trip",
+    "platform": "Sony Playstation",
+    "aliases": [],
+    "developer": "Blake20039",
+    "kind": "port",
+    "description": "Hooters Road Trip ported to run natively on PC from the PlayStation version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Blake20039/HootersRoadTripRecom",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "HootersRoadTrip-*-windows-kit.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -13624,6 +14282,48 @@
         "file": "bios/SCPH7000.BIN"
       }
     ],
+    "mods": []
+  },
+  {
+    "id": "issdrecomp",
+    "name": "ISSDRecomp",
+    "game": "International Superstar Soccer Deluxe",
+    "shortName": "International Superstar Soccer Deluxe",
+    "platform": "Sony Playstation",
+    "aliases": [],
+    "developer": "Mabec-games",
+    "kind": "port",
+    "description": "International Superstar Soccer Deluxe ported to run natively on PC from the PlayStation version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Mabec-games/ISSDRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ISSDRecomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -15163,6 +15863,51 @@
     "mods": []
   },
   {
+    "id": "kowloonsgaterecomp",
+    "name": "Kowloon's Gate Recomp",
+    "game": "Kowloon's Gate",
+    "shortName": "Kowloon's Gate",
+    "platform": "Sony Playstation",
+    "aliases": [],
+    "developer": "unbalanced69",
+    "kind": "port",
+    "description": "Kowloon's Gate ported to run natively on PC from the PlayStation version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/unbalanced69/KowloonsGateRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "KowloonsGate-*-windows-kit.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "ktdir",
     "name": "Kileak: The DNA Imperative",
     "game": "Kileak: The DNA Imperative",
@@ -15682,6 +16427,50 @@
     "mods": []
   },
   {
+    "id": "lifestream",
+    "name": "lifestream",
+    "game": "Final Fantasy VII",
+    "shortName": "Final Fantasy VII",
+    "platform": "Sony Playstation",
+    "aliases": [
+      "Final Fantasy VII (Lifestream)"
+    ],
+    "developer": "kozanryusui",
+    "kind": "port",
+    "description": "Final Fantasy VII ported to run natively on PC from the PlayStation version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/kozanryusui/lifestream",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "lifestream-*-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "lionheart",
     "name": "lionheart",
     "game": "Final Fantasy VIII",
@@ -15754,6 +16543,51 @@
     "assets": [
       {
         "pattern": "little-big-adventure-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "lom-native",
+    "name": "Legend of Mana Native",
+    "game": "Legend of Mana",
+    "shortName": "Legend of Mana",
+    "platform": "Sony Playstation",
+    "aliases": [],
+    "developer": "celophi",
+    "kind": "port",
+    "description": "Legend of Mana ported to run natively on PC from the PlayStation version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/celophi/lom-native",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "lom-native-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -16178,6 +17012,50 @@
     "assets": [
       {
         "pattern": "motk-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "mcpsxvr",
+    "name": "Magic Carpet (PS1) VR",
+    "game": "Magic Carpet",
+    "shortName": "Magic Carpet",
+    "platform": "Sony Playstation",
+    "aliases": [],
+    "developer": "Migcar69",
+    "kind": "port",
+    "description": "Magic Carpet ported to run natively on PC from the PlayStation version.",
+    "requirement": "",
+    "features": [
+      "mods"
+    ],
+    "repositoryUrl": "https://github.com/Migcar69/mcpsxvr",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "mcvr-*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -18809,6 +19687,50 @@
     "mods": []
   },
   {
+    "id": "nhl-rtr-recomp",
+    "name": "Nhl Rtr Recomp",
+    "game": "NHL Rock the Rink",
+    "shortName": "NHL Rock the Rink",
+    "platform": "Sony Playstation",
+    "aliases": [
+      "NHL Rock the Rink (nhl-rtr-recomp)"
+    ],
+    "developer": "Samska",
+    "kind": "port",
+    "description": "NHL Rock the Rink ported to run natively on PC from the PlayStation version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Samska/nhl-rtr-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "NHL-Rock-the-Rink-Recomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "nickelodeon-rugrats-search-for-reptar-recomp",
     "name": "Nickelodeon Rugrats Search For Reptar Recomp",
     "game": "Nickelodeon Rugrats: Search for Reptar",
@@ -19427,6 +20349,50 @@
     "assets": [
       {
         "pattern": "one-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "opengroove",
+    "name": "OpenGroove",
+    "game": "Bust a Groove",
+    "shortName": "Bust a Groove",
+    "platform": "Sony Playstation",
+    "aliases": [
+      "Bust a Groove (OpenGroove)"
+    ],
+    "developer": "Keyaku",
+    "kind": "port",
+    "description": "Bust a Groove ported to run natively on PC from the PlayStation version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Keyaku/OpenGroove",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "OpenGroove-*-windows-x86_64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -21479,6 +22445,51 @@
     "mods": []
   },
   {
+    "id": "psychicdetectiverecomp",
+    "name": "Psychic Detective Recomp",
+    "game": "Psychic Detective",
+    "shortName": "Psychic Detective",
+    "platform": "Sony Playstation",
+    "aliases": [],
+    "developer": "unbalanced69",
+    "kind": "port",
+    "description": "Psychic Detective ported to run natively on PC from the PlayStation version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/unbalanced69/PsychicDetectiveRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "PsychicDetective-*-windows-kit.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "psydoom",
     "name": "PsyDoom",
     "game": "Doom",
@@ -21597,6 +22608,50 @@
     "assets": [
       {
         "pattern": "PuyoPuyoBoxRecomp_Windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "quackattack",
+    "name": "QuackAttack",
+    "game": "Disney's Donald Duck: Quack Attack",
+    "shortName": "Disney's Donald Duck: Quack Attack",
+    "platform": "Sony Playstation",
+    "aliases": [
+      "Disney's Donald Duck: Quack Attack (QuackAttack)"
+    ],
+    "developer": "Wasongas",
+    "kind": "port",
+    "description": "Disney's Donald Duck: Quack Attack ported to run natively on PC from the PlayStation version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Wasongas/QuackAttack",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "quackattack-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -23809,6 +24864,50 @@
     "mods": []
   },
   {
+    "id": "shin-megami-tensei-1-pc-recompiled",
+    "name": "PSXRecomp",
+    "game": "Shin Megami Tensei",
+    "shortName": "Shin Megami Tensei",
+    "platform": "Sony Playstation",
+    "aliases": [
+      "Shin Megami Tensei (PSXRecomp)"
+    ],
+    "developer": "StarHelel",
+    "kind": "port",
+    "description": "Shin Megami Tensei ported to run natively on PC from the PlayStation version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/StarHelel/Shin-Megami-Tensei-1-PC-Recompiled",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SMT1_pc.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "silent-bomber-recomp",
     "name": "Silent Bomber Recomp",
     "game": "Silent Bomber Recomp",
@@ -24788,6 +25887,50 @@
     "assets": [
       {
         "pattern": "spyro-the-dragon-recomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "spyro3-recomp",
+    "name": "Spyro: Year of the Dragon",
+    "game": "Spyro: Year of the Dragon",
+    "shortName": "Spyro: Year of the Dragon",
+    "platform": "Sony Playstation",
+    "aliases": [],
+    "developer": "husainsandouk10-beep",
+    "kind": "port",
+    "description": "Spyro: Year of the Dragon ported to run natively on PC from the PlayStation version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/husainsandouk10-beep/spyro3-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Spyro3Recomp-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -25922,6 +27065,48 @@
     "mods": []
   },
   {
+    "id": "syphon-filtered-recomp",
+    "name": "Syphon Filtered Recomp",
+    "game": "Syphon Filter",
+    "shortName": "Syphon Filter",
+    "platform": "Sony Playstation",
+    "aliases": [],
+    "developer": "MatiasSeb",
+    "kind": "port",
+    "description": "Syphon Filter ported to run natively on PC from the PlayStation version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/MatiasSeb/Syphon-Filtered-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SyphonFilterRecomped-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "tactics-ogre-recomp",
     "name": "Tactics Ogre Recomp",
     "game": "Tactics Ogre",
@@ -26330,6 +27515,50 @@
     "assets": [
       {
         "pattern": "Tekken3Expanded-*-Windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "tekken3-native-port",
+    "name": "Native PC Port",
+    "game": "Tekken 3",
+    "shortName": "Tekken 3",
+    "platform": "Sony Playstation",
+    "aliases": [
+      "Tekken 3 (Native PC Port)"
+    ],
+    "developer": "LittleHelperVR",
+    "kind": "port",
+    "description": "Tekken 3 ported to run natively on PC from the PlayStation version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/LittleHelperVR/tekken3-native-port",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "tekken3native-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -27188,6 +28417,51 @@
     "mods": []
   },
   {
+    "id": "thrasher-recomp",
+    "name": "Thrasher Skate and Destroy",
+    "game": "Thrasher Presents: Skate and Destroy",
+    "shortName": "Thrasher Presents: Skate and Destroy",
+    "platform": "Sony Playstation",
+    "aliases": [],
+    "developer": "Piggl3s",
+    "kind": "port",
+    "description": "Thrasher Presents: Skate and Destroy ported to run natively on PC from the PlayStation version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Piggl3s/Thrasher-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "thrasher-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "threads-of-fate-recomp",
     "name": "Threads Of Fate Recomp",
     "game": "Threads Of Fate Recomp",
@@ -27320,6 +28594,52 @@
     "mods": []
   },
   {
+    "id": "thrillkillrecomp",
+    "name": "Thrill Kill Recomp",
+    "game": "Thrill Kill",
+    "shortName": "Thrill Kill",
+    "platform": "Sony Playstation",
+    "aliases": [],
+    "developer": "unbalanced69",
+    "kind": "port",
+    "description": "Thrill Kill ported to run natively on PC from the PlayStation version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/unbalanced69/ThrillKillRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ThrillKill-*-windows-x64-kit.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "thunder-force-v-perfect-system-recomp",
     "name": "Thunder Force V Perfect System Recomp",
     "game": "Thunder Force V: Perfect System",
@@ -27348,6 +28668,48 @@
     "assets": [
       {
         "pattern": "thunder-force-v-perfect-system-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "thypirate-syphon-filter-3-recomp",
+    "name": "Syphon Filter 3 Recomp",
+    "game": "Syphon Filter 3",
+    "shortName": "Syphon Filter 3",
+    "platform": "Sony Playstation",
+    "aliases": [],
+    "developer": "thypirate",
+    "kind": "port",
+    "description": "Syphon Filter 3 ported to run natively on PC from the PlayStation version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/thypirate/syphon-filter-3-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SyphonFilter3-*-windows-x64-build-kit.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -29228,6 +30590,48 @@
     "mods": []
   },
   {
+    "id": "tr2main",
+    "name": "TR2Main",
+    "game": "Tomb Raider II",
+    "shortName": "Tomb Raider II",
+    "platform": "Sony Playstation",
+    "aliases": [],
+    "developer": "Arsunt",
+    "kind": "port",
+    "description": "Tomb Raider II ported to run natively on PC from the PlayStation version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Arsunt/TR2Main",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "TR2Main_*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "trag-recomp",
     "name": "Trag Recomp",
     "game": "T.R.A.G. - Tactical Rescue Assault Group",
@@ -29340,6 +30744,51 @@
     "assets": [
       {
         "pattern": "TrapGunner_Recompiled-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "treasureplanetrecomp",
+    "name": "Treasure Planet Recompiled",
+    "game": "Disney's Treasure Planet",
+    "shortName": "Disney's Treasure Planet",
+    "platform": "Sony Playstation",
+    "aliases": [],
+    "developer": "kingTaven",
+    "kind": "port",
+    "description": "Disney's Treasure Planet ported to run natively on PC from the PlayStation version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/kingTaven/TreasurePlanetRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "treasureplanet-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -29471,6 +30920,50 @@
     "assets": [
       {
         "pattern": "TsumuLightRecomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "turismopc",
+    "name": "TurismoPC",
+    "game": "Gran Turismo",
+    "shortName": "Gran Turismo",
+    "platform": "Sony Playstation",
+    "aliases": [
+      "Gran Turismo (Turismo PC)"
+    ],
+    "developer": "BirdSentinel",
+    "kind": "port",
+    "description": "Gran Turismo ported to run natively on PC from the PlayStation version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/BirdSentinel/TurismoPC",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "turismo-windows-x86-*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -30857,6 +32350,48 @@
     "assets": [
       {
         "pattern": "Vigilante-8-Recomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "vigilante82psxrecomp",
+    "name": "Vigilante82PSXRecomp",
+    "game": "Vigilante 8: 2nd Offense",
+    "shortName": "Vigilante 8: 2nd Offense",
+    "platform": "Sony Playstation",
+    "aliases": [],
+    "developer": "mstan",
+    "kind": "port",
+    "description": "Vigilante 8: 2nd Offense ported to run natively on PC from the PlayStation version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/mstan/Vigilante82PSXRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Vigilante82PSXRecomp-*-playtest-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -32845,6 +34380,48 @@
     "assets": [
       {
         "pattern": "zen-nihon-joshi-pro-wrestling-joou-densetsu-yume-no-taikousen-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "zenogias",
+    "name": "Project Zenogias",
+    "game": "Xenogears",
+    "shortName": "Xenogears",
+    "platform": "Sony Playstation",
+    "aliases": [],
+    "developer": "project-geas",
+    "kind": "port",
+    "description": "Xenogears ported to run natively on PC from the PlayStation version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/project-geas/zenogias",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ProjectZenogias-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }

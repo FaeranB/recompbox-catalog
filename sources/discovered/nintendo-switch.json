@@ -219,6 +219,48 @@
     "mods": []
   },
   {
+    "id": "arms-vr",
+    "name": "Arms Desktop and VR",
+    "game": "Arms",
+    "shortName": "Arms",
+    "platform": "Nintendo Switch",
+    "aliases": [],
+    "developer": "ShawnGengar",
+    "kind": "port",
+    "description": "Arms ported to run natively on PC from the Switch version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/ShawnGengar/arms-vr",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "arms-vr-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "astralchain-pc",
     "name": "Astral Chain PC",
     "game": "Astral Chain",
@@ -333,6 +375,94 @@
     "assets": [
       {
         "pattern": "B3-Express-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "bayo2-ps5-recomp",
+    "name": "Bayo2 PS5 Recomp",
+    "game": "Bayonetta 2",
+    "shortName": "Bayonetta 2",
+    "platform": "Nintendo Switch",
+    "aliases": [
+      "Bayonetta 2 (Bayo2 PS5 Recomp)"
+    ],
+    "developer": "Cloudiny",
+    "kind": "port",
+    "description": "Bayonetta 2 ported to run natively on PC from the Switch version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Cloudiny/bayo2-ps5-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "PS5Bayo2Builder-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "bayo3-ps5-recomp",
+    "name": "PS5 Recomp",
+    "game": "Bayonetta 3",
+    "shortName": "Bayonetta 3",
+    "platform": "Nintendo Switch",
+    "aliases": [
+      "Bayonetta 3 (PS5 Recomp)"
+    ],
+    "developer": "Cloudiny",
+    "kind": "port",
+    "description": "Bayonetta 3 ported to run natively on PC from the Switch version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Cloudiny/bayo3-ps5-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "PS5Bayo3Builder-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -595,6 +725,52 @@
     "assets": [
       {
         "pattern": "Catherine-Full-Body-PC-*-Windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "country-box",
+    "name": "Country Box",
+    "game": "Donkey Kong Country Returns HD and Donkey Kong Country: Tropical Freeze",
+    "shortName": "Donkey Kong Country Returns HD and Donkey Kong Country: Tropical Freeze",
+    "platform": "Nintendo Switch",
+    "aliases": [
+      "Donkey Kong Country Returns"
+    ],
+    "developer": "zWalt01",
+    "kind": "recomp",
+    "description": "Donkey Kong Country Returns HD and Donkey Kong Country: Tropical Freeze recompiled from the Switch version into a native PC game.",
+    "requirement": "",
+    "features": [
+      "high-fps"
+    ],
+    "repositoryUrl": "https://github.com/zWalt01/Country-Box",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Country-Box-*-Windows-x86_64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -959,6 +1135,48 @@
     "mods": []
   },
   {
+    "id": "engage-recomp",
+    "name": "Engage Recomp",
+    "game": "Fire Emblem Engage",
+    "shortName": "Fire Emblem Engage",
+    "platform": "Nintendo Switch",
+    "aliases": [],
+    "developer": "Rio77",
+    "kind": "port",
+    "description": "Fire Emblem Engage ported to run natively on PC from the Switch version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Rio77/engage-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Engage-Recomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "eow-ps5-recomp",
     "name": "PS5 Recomp",
     "game": "The Legend of Zelda: Echoes of Wisdom",
@@ -1117,6 +1335,50 @@
     "assets": [
       {
         "pattern": "MLBTS-Setup-*-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "fastrmx-recomp",
+    "name": "FAST RMX Recomp",
+    "game": "Fast RMX",
+    "shortName": "Fast RMX",
+    "platform": "Nintendo Switch",
+    "aliases": [],
+    "developer": "hcc35980-ai",
+    "kind": "port",
+    "description": "Fast RMX ported to run natively on PC from the Switch version.",
+    "requirement": "",
+    "features": [
+      "high-fps"
+    ],
+    "repositoryUrl": "https://github.com/hcc35980-ai/FASTRMX-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "FASTRMX-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -1416,6 +1678,53 @@
     "assets": [
       {
         "pattern": "hayarigami-123-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "horizons",
+    "name": "Project Horizons",
+    "game": "Animal Crossing: New Horizons",
+    "shortName": "Animal Crossing: New Horizons",
+    "platform": "Nintendo Switch",
+    "aliases": [],
+    "developer": "ProjectHorizons",
+    "kind": "port",
+    "description": "Animal Crossing: New Horizons ported to run natively on PC from the Switch version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/ProjectHorizons/Horizons",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ProjectHorizons-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -3088,6 +3397,50 @@
     "mods": []
   },
   {
+    "id": "papercutrecomp",
+    "name": "PaperCutRecomp",
+    "game": "Snipperclips",
+    "shortName": "Snipperclips",
+    "platform": "Nintendo Switch",
+    "aliases": [
+      "Snipperclips (Paper Cut Recomp)"
+    ],
+    "developer": "rydof",
+    "kind": "port",
+    "description": "Snipperclips ported to run natively on PC from the Switch version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/rydof/PaperCutRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "PaperCut-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "penguin-explosion",
     "name": "Penguin Explosion",
     "game": "Prinny 1 & 2: Exploded and Reloaded",
@@ -4502,6 +4855,52 @@
     "mods": []
   },
   {
+    "id": "supertreasure",
+    "name": "SuperTreasure",
+    "game": "Captain Toad: Treasure Tracker",
+    "shortName": "Captain Toad: Treasure Tracker",
+    "platform": "Nintendo Switch",
+    "aliases": [],
+    "developer": "vfjoo888",
+    "kind": "port",
+    "description": "Captain Toad: Treasure Tracker ported to run natively on PC from the Switch version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/vfjoo888/SuperTreasure",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SuperTreasure-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "superwonders",
     "name": "SuperWonders",
     "game": "Super Mario Bros. Wonder",
@@ -5100,6 +5499,52 @@
     "assets": [
       {
         "pattern": "TTYDRecomp-*-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "ultra-instinct-tears",
+    "name": "Ultra Instinct Tears",
+    "game": "The Legend of Zelda: Tears of the Kingdom",
+    "shortName": "The Legend of Zelda: Tears of the Kingdom",
+    "platform": "Nintendo Switch",
+    "aliases": [],
+    "developer": "SuperSenad",
+    "kind": "port",
+    "description": "The Legend of Zelda: Tears of the Kingdom ported to run natively on PC from the Switch version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/SuperSenad/Ultra-Instinct-Tears",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "UltraInstinctTears-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }

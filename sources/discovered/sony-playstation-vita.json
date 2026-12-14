@@ -341,6 +341,50 @@
     "mods": []
   },
   {
+    "id": "phantasy-star-nova-recomp",
+    "name": "Phantasy Star Nova Recomp",
+    "game": "Phantasy Star Nova",
+    "shortName": "Phantasy Star Nova",
+    "platform": "Sony Playstation Vita",
+    "aliases": [],
+    "developer": "aggc01",
+    "kind": "port",
+    "description": "Phantasy Star Nova ported to run natively on PC from the PlayStation Vita version.",
+    "requirement": "",
+    "features": [
+      "high-fps"
+    ],
+    "repositoryUrl": "https://github.com/aggc01/phantasy-star-nova-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Phantasy-Star-Nova-Recomp-*-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "silenthill-bookofmemories-pc",
     "name": "Silent Hill: Book of Memories PC",
     "game": "Silent Hill: Book of Memories",

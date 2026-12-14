@@ -1,5 +1,49 @@
 [
   {
+    "id": "aosds",
+    "name": "AOSDS",
+    "game": "Advance Wars: Dual Strike",
+    "shortName": "Advance Wars: Dual Strike",
+    "platform": "Nintendo DS",
+    "aliases": [
+      "Advance Wars: Dual Strike (Advanced Orbital Strike DS)"
+    ],
+    "developer": "Sinon-Hecate-II",
+    "kind": "port",
+    "description": "Advance Wars: Dual Strike ported to run natively on PC from the DS version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Sinon-Hecate-II/AOSDS",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "AOSDS-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "asphalt-urban-gt-2-recomp",
     "name": "Asphalt Urban GT 2 Recomp",
     "game": "Asphalt: Urban GT 2",
@@ -699,6 +743,52 @@
     "mods": []
   },
   {
+    "id": "ie-recomp",
+    "name": "Inazuma Eleven Recomp",
+    "game": "Inazuma Eleven",
+    "shortName": "Inazuma Eleven",
+    "platform": "Nintendo DS",
+    "aliases": [],
+    "developer": "NassCT",
+    "kind": "port",
+    "description": "Inazuma Eleven ported to run natively on PC from the DS version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/NassCT/ie-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "IE-Recomp-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "ie3ogre-nds-recomp",
     "name": "Inazuma Eleven 3: The Ogre Recomp",
     "game": "Inazuma Eleven 3: Sekai heno Chousen!! The Ogre",
@@ -818,6 +908,52 @@
     "assets": [
       {
         "pattern": "InazumaElevenRecomp-*-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "jusdecomp",
+    "name": "JUS Decomp",
+    "game": "Jump Ultimate Stars",
+    "shortName": "Jump Ultimate Stars",
+    "platform": "Nintendo DS",
+    "aliases": [],
+    "developer": "piuzera",
+    "kind": "recomp",
+    "description": "Jump Ultimate Stars recompiled from the DS version into a native PC game.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/piuzera/JUSDecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "JUSDecomp-*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -1038,6 +1174,48 @@
     "assets": [
       {
         "pattern": "MassAttackRecomp-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "metalmax3-recompiled",
+    "name": "MetalMax3 Recompiled",
+    "game": "Metal Max 3",
+    "shortName": "Metal Max 3",
+    "platform": "Nintendo DS",
+    "aliases": [],
+    "developer": "lvmaozilinke",
+    "kind": "port",
+    "description": "Metal Max 3 ported to run natively on PC from the DS version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/lvmaozilinke/MetalMax3-Recompiled",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "MetalMax3-Recompiled-R2R-win-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -1450,6 +1628,92 @@
     "mods": []
   },
   {
+    "id": "ph-pc-recomp",
+    "name": "PH PC Recomp",
+    "game": "The Legend of Zelda: Phantom Hourglass",
+    "shortName": "The Legend of Zelda: Phantom Hourglass",
+    "platform": "Nintendo DS",
+    "aliases": [
+      "The Legend of Zelda: Phantom Hourglass (PH PC Recomp)"
+    ],
+    "developer": "LinkFarore",
+    "kind": "port",
+    "description": "The Legend of Zelda: Phantom Hourglass ported to run natively on PC from the DS version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/LinkFarore/PH-PC-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Phantom-Hourglass-PC-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "phantom-tracks",
+    "name": "Phantom Tracks",
+    "game": "The Legend of Zelda: Phantom Hourglass",
+    "shortName": "The Legend of Zelda: Phantom Hourglass",
+    "platform": "Nintendo DS",
+    "aliases": [],
+    "developer": "dguillot-gh",
+    "kind": "port",
+    "description": "The Legend of Zelda: Phantom Hourglass ported to run natively on PC from the DS version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/dguillot-gh/phantom-tracks",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "PhantomTracks-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "platinum",
     "name": "Pokémon Platinum (by xgcModding)",
     "game": "Pokemon Platinum",
@@ -1627,6 +1891,48 @@
     "mods": []
   },
   {
+    "id": "pokeblack2-pc",
+    "name": "Pokeblack2 Pc",
+    "game": "Pokémon Black Version 2",
+    "shortName": "Pokémon Black Version 2",
+    "platform": "Nintendo DS",
+    "aliases": [],
+    "developer": "Pokemon-PC",
+    "kind": "port",
+    "description": "Pokémon Black Version 2 ported to run natively on PC from the DS version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Pokemon-PC/pokeblack2-pc",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "PokemonBlanche2-FR-PC-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "pokemon-fulldex",
     "name": "Pokemon Fulldex",
     "game": "Pokemon FireRed",
@@ -1697,6 +2003,139 @@
     "assets": [
       {
         "pattern": "release_win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "pokeplatinum-pc",
+    "name": "Pokeplatinum Pc",
+    "game": "Pokemon Platinum",
+    "shortName": "Pokemon Platinum",
+    "platform": "Nintendo DS",
+    "aliases": [
+      "Pokemon Platinum (pokeplatinum-pc)"
+    ],
+    "developer": "Pokemon-PC",
+    "kind": "port",
+    "description": "Pokemon Platinum ported to run natively on PC from the DS version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Pokemon-PC/pokeplatinum-pc",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "PokemonPlatinum-PC-windows-amd64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "portemon",
+    "name": "portemon",
+    "game": "Pokémon HeartGold/SoulSilver",
+    "shortName": "Pokémon HeartGold/SoulSilver",
+    "platform": "Nintendo DS",
+    "aliases": [
+      "Pokémon HeartGold/SoulSilver (Portémon Nitro)"
+    ],
+    "developer": "portemon-nitro",
+    "kind": "port",
+    "description": "Pokémon HeartGold/SoulSilver ported to run natively on PC from the DS version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/portemon-nitro/portemon",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "portemon-nitro-*-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "project-ivalice-playtest",
+    "name": "Project Ivalice: FFTA2 as a native PC game",
+    "game": "Final Fantasy Tactics A2: Grimoire of the Rift",
+    "shortName": "Final Fantasy Tactics A2: Grimoire of the Rift",
+    "platform": "Nintendo DS",
+    "aliases": [],
+    "developer": "peachpuppy",
+    "kind": "port",
+    "description": "Final Fantasy Tactics A2: Grimoire of the Rift ported to run natively on PC from the DS version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/peachpuppy/Project-Ivalice-Playtest",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Project-Ivalice-Playtest.zip",
         "os": "windows",
         "arch": "x64"
       }

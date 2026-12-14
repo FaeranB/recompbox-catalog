@@ -215,6 +215,48 @@
     "mods": []
   },
   {
+    "id": "carnage-heart-exa-decomp",
+    "name": "Carnage Heart EXA Decomp",
+    "game": "Carnage Heart EXA",
+    "shortName": "Carnage Heart EXA",
+    "platform": "Sony PSP",
+    "aliases": [],
+    "developer": "ComfyShorts",
+    "kind": "port",
+    "description": "Carnage Heart EXA ported to run natively on PC from the Sony PSP version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/ComfyShorts/Carnage-Heart-EXA-Decomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "CarnageHeartEXA-*-windows-x86.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "dissidia012-pc",
     "name": "Dissidia012 PC",
     "game": "Dissidia 012 Duodecim Final Fantasy",
@@ -245,6 +287,94 @@
     "assets": [
       {
         "pattern": "Dissidia012-PC-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "dissidia012-releases",
+    "name": "Dissidia 012 PC",
+    "game": "Dissidia 012 Final Fantasy",
+    "shortName": "Dissidia 012 Final Fantasy",
+    "platform": "Sony PSP",
+    "aliases": [
+      "Dissidia 012 Final Fantasy (Dissidia 012 PC)"
+    ],
+    "developer": "synvdev",
+    "kind": "port",
+    "description": "Dissidia 012 Final Fantasy ported to run natively on PC from the Sony PSP version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/synvdev/Dissidia012-Releases",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Dissidia012-PC-*-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "divaextendrecomp",
+    "name": "DivaExtendRecomp",
+    "game": "Hatsune Miku: Project Diva Extend",
+    "shortName": "Hatsune Miku: Project Diva Extend",
+    "platform": "Sony PSP",
+    "aliases": [],
+    "developer": "abdiCobos",
+    "kind": "port",
+    "description": "Hatsune Miku: Project Diva Extend ported to run natively on PC from the Sony PSP version.",
+    "requirement": "",
+    "features": [
+      "high-fps"
+    ],
+    "repositoryUrl": "https://github.com/abdiCobos/DivaExtendRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "DivaExtendRecomp-*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -833,6 +963,50 @@
     "mods": []
   },
   {
+    "id": "maverickhunterxrecomp",
+    "name": "MaverickHunterXRecomp",
+    "game": "Mega Man Maverick Hunter X",
+    "shortName": "Mega Man Maverick Hunter X",
+    "platform": "Sony PSP",
+    "aliases": [
+      "Mega Man Maverick Hunter X (Maverick Hunter X Recompiled)"
+    ],
+    "developer": "mstan",
+    "kind": "port",
+    "description": "Mega Man Maverick Hunter X ported to run natively on PC from the Sony PSP version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/mstan/MaverickHunterXRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "MaverickHunterX-*-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "metalgearacid-recomp",
     "name": "Metal Gear Acid",
     "game": "Metal Gear Acid",
@@ -1047,6 +1221,50 @@
     "mods": []
   },
   {
+    "id": "persona-psp-recomp",
+    "name": "Shin Megami Tensei: Persona",
+    "game": "Shin Megami Tensei: Persona",
+    "shortName": "Shin Megami Tensei: Persona",
+    "platform": "Sony PSP",
+    "aliases": [],
+    "developer": "vVKamiVv",
+    "kind": "port",
+    "description": "Shin Megami Tensei: Persona ported to run natively on PC from the Sony PSP version.",
+    "requirement": "",
+    "features": [
+      "mods"
+    ],
+    "repositoryUrl": "https://github.com/vVKamiVv/persona-psp-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Persona-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "persona2-psp-recomp",
     "name": "Persona2 PSP Recomp",
     "game": "Persona 2: Innocent Sin",
@@ -1119,6 +1337,90 @@
     "assets": [
       {
         "pattern": "P2R-*-beta-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "pettonrecomp",
+    "name": "PettonRecomp",
+    "game": "LocoRoco",
+    "shortName": "LocoRoco",
+    "platform": "Sony PSP",
+    "aliases": [],
+    "developer": "DoubleARepos",
+    "kind": "port",
+    "description": "LocoRoco ported to run natively on PC from the Sony PSP version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/DoubleARepos/PettonRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "PettonRecomp-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "phantasystarportable-recomp",
+    "name": "PhantasyStarPortable Recomp",
+    "game": "Phantasy Star Portable",
+    "shortName": "Phantasy Star Portable",
+    "platform": "Sony PSP",
+    "aliases": [],
+    "developer": "Vorlain",
+    "kind": "port",
+    "description": "Phantasy Star Portable ported to run natively on PC from the Sony PSP version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Vorlain/PhantasyStarPortable-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "PhantasyStarPortable1+2_Online_Windows_x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -1383,6 +1685,48 @@
     "assets": [
       {
         "pattern": "redigitize-native-*-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "red-wings",
+    "name": "Red Wings",
+    "game": "Final Fantasy IV: The Complete Collection",
+    "shortName": "Final Fantasy IV: The Complete Collection",
+    "platform": "Sony PSP",
+    "aliases": [],
+    "developer": "r44x",
+    "kind": "port",
+    "description": "Final Fantasy IV: The Complete Collection ported to run natively on PC from the Sony PSP version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/r44x/red-wings",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Red-Wings-*-windows-x64-portable.zip",
         "os": "windows",
         "arch": "x64"
       }

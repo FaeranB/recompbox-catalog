@@ -128,6 +128,50 @@
     "mods": []
   },
   {
+    "id": "akmw40",
+    "name": "Akmw40",
+    "game": "Alex Kidd in Miracle World",
+    "shortName": "Alex Kidd in Miracle World",
+    "platform": "Sony Playstation 3",
+    "aliases": [],
+    "developer": "mr-finster",
+    "kind": "port",
+    "description": "Alex Kidd in Miracle World ported to run natively on PC from the PlayStation 3 version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/mr-finster/akmw40",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "AlexKidd-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "allstars-port",
     "name": "PlayStation All-Stars Battle Royale PC Port",
     "game": "PlayStation All-Stars Battle Royale",
@@ -690,6 +734,50 @@
     "mods": []
   },
   {
+    "id": "divaf2ndrecomp",
+    "name": "Diva F2nd",
+    "game": "Hatsune Miku: Project Diva F 2nd",
+    "shortName": "Hatsune Miku: Project Diva F 2nd",
+    "platform": "Sony Playstation 3",
+    "aliases": [],
+    "developer": "Amiiax",
+    "kind": "port",
+    "description": "Hatsune Miku: Project Diva F 2nd ported to run natively on PC from the PlayStation 3 version.",
+    "requirement": "",
+    "features": [
+      "high-fps"
+    ],
+    "repositoryUrl": "https://github.com/Amiiax/DivaF2ndRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "DivaF2ndRecomp-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "dod3-recomp",
     "name": "Drakengard 3 Recompiled",
     "game": "Drakengard 3",
@@ -1068,6 +1156,48 @@
     "assets": [
       {
         "pattern": "GOWA_cMc_OmniPort-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "gowc-pc",
+    "name": "God of War Collection PC",
+    "game": "God of War",
+    "shortName": "God of War",
+    "platform": "Sony Playstation 3",
+    "aliases": [],
+    "developer": "Supermedo",
+    "kind": "port",
+    "description": "God of War ported to run natively on PC from the PlayStation 3 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Supermedo/gowc-pc",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "GOWC-PC-*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -1649,6 +1779,53 @@
     "mods": []
   },
   {
+    "id": "motorstormpcificrift",
+    "name": "MotorStorm: PCific Rift",
+    "game": "MotorStorm: Pacific Rift",
+    "shortName": "MotorStorm: Pacific Rift",
+    "platform": "Sony Playstation 3",
+    "aliases": [],
+    "developer": "OddTrie",
+    "kind": "port",
+    "description": "MotorStorm: Pacific Rift ported to run natively on PC from the PlayStation 3 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/OddTrie/MotorstormPCificRift",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "MotorStormPR-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "nexus-recomp",
     "name": "Project Raccoon",
     "game": "Ratchet & Clank: Into the Nexus",
@@ -2080,6 +2257,50 @@
     "mods": []
   },
   {
+    "id": "racingclub",
+    "name": "Racing Club+ — GTI Club+ Rally Côte d'Azur nativo para PC",
+    "game": "GTI Club+: Rally Côte d'Azur",
+    "shortName": "GTI Club+: Rally Côte d'Azur",
+    "platform": "Sony Playstation 3",
+    "aliases": [],
+    "developer": "kensaiken",
+    "kind": "port",
+    "description": "GTI Club+: Rally Côte d'Azur ported to run natively on PC from the PlayStation 3 version.",
+    "requirement": "",
+    "features": [
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/kensaiken/Racingclub",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "RacingClubPlus-Update-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "racit",
     "name": "RACiT",
     "game": "Ratchet & Clank Future: A Crack in Time",
@@ -2242,6 +2463,53 @@
     "assets": [
       {
         "pattern": "CodeVeronica-PC-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "rebusters2nd",
+    "name": "ReBusters 2nd",
+    "game": "Re Loaded",
+    "shortName": "Re Loaded",
+    "platform": "Sony Playstation 3",
+    "aliases": [
+      "Re-Loaded",
+      "Beast Busters: Second Nightmare"
+    ],
+    "developer": "QuietClubGames",
+    "kind": "port",
+    "description": "Re Loaded ported to run natively on PC from the PlayStation 3 version.",
+    "requirement": "",
+    "features": [
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/QuietClubGames/ReBusters2nd",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ReBusters2nd-Setup.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -2515,6 +2783,50 @@
     "mods": []
   },
   {
+    "id": "soundshapes-pc",
+    "name": "Soundshapes Pc",
+    "game": "Sound Shapes",
+    "shortName": "Sound Shapes",
+    "platform": "Sony Playstation 3",
+    "aliases": [
+      "Sound Shapes (soundshapes-pc)"
+    ],
+    "developer": "lupinthird",
+    "kind": "port",
+    "description": "Sound Shapes ported to run natively on PC from the PlayStation 3 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/lupinthird/soundshapes-pc",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "soundshapes-*-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "t5dronline",
     "name": "T5DR Online",
     "game": "Tekken 5: Dark Resurrection Online",
@@ -2592,6 +2904,50 @@
     "assets": [
       {
         "pattern": "TokyoJungle-Recompiled-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "tokyojunglerecomp",
+    "name": "Tokyo Jungle Recomp",
+    "game": "Tokyo Jungle",
+    "shortName": "Tokyo Jungle",
+    "platform": "Sony Playstation 3",
+    "aliases": [],
+    "developer": "sumeriangod",
+    "kind": "port",
+    "description": "Tokyo Jungle ported to run natively on PC from the PlayStation 3 version.",
+    "requirement": "",
+    "features": [
+      "high-fps"
+    ],
+    "repositoryUrl": "https://github.com/sumeriangod/TokyoJungleRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "TokyoJungle-Recomp-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -2725,6 +3081,50 @@
     "assets": [
       {
         "pattern": "WhiteRecomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "yakuza-dead-souls-recomp",
+    "name": "Yakuza Dead Souls Recomp",
+    "game": "Yakuza: Dead Souls",
+    "shortName": "Yakuza: Dead Souls",
+    "platform": "Sony Playstation 3",
+    "aliases": [],
+    "developer": "IvanBarbosaFilho",
+    "kind": "port",
+    "description": "Yakuza: Dead Souls ported to run natively on PC from the PlayStation 3 version.",
+    "requirement": "",
+    "features": [
+      "high-fps"
+    ],
+    "repositoryUrl": "https://github.com/IvanBarbosaFilho/Yakuza-Dead-Souls-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "DeadSouls-Windows.zip",
         "os": "windows",
         "arch": "x64"
       }

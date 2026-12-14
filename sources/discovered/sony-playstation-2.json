@@ -132,6 +132,52 @@
     "mods": []
   },
   {
+    "id": "ae3-pc",
+    "name": "Ape Escape 3 PC",
+    "game": "Ape Escape 3",
+    "shortName": "Ape Escape 3",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "datibrr",
+    "kind": "port",
+    "description": "Ape Escape 3 ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/datibrr/ae3-pc",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ApeEscape3PC-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "baroque-decomp",
     "name": "Baroque Decomp",
     "game": "Baroque",
@@ -328,6 +374,51 @@
     "assets": [
       {
         "pattern": "BR4_Windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "breath-of-fire-dragon-quarter-recomp",
+    "name": "Breath of Fire: Dragon Quarter",
+    "game": "Breath of Fire: Dragon Quarter",
+    "shortName": "Breath of Fire: Dragon Quarter",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "TheBozos",
+    "kind": "port",
+    "description": "Breath of Fire: Dragon Quarter ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Breath_Of_Fire_Dragon_Quarter_Recomp-*-bozo.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -689,6 +780,48 @@
     "mods": []
   },
   {
+    "id": "crash-nitro-kart-pc",
+    "name": "Crash Nitro Kart Pc",
+    "game": "Crash Nitro Kart",
+    "shortName": "Crash Nitro Kart",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "paralhama",
+    "kind": "port",
+    "description": "Crash Nitro Kart ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/paralhama/crash-nitro-kart-pc",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "CrashNitroKart-PC.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "crash-tag-team-racing-pc",
     "name": "Crash Tag Team Racing PC",
     "game": "Crash Tag Team Racing",
@@ -914,6 +1047,50 @@
     "mods": []
   },
   {
+    "id": "cvs2-decomp",
+    "name": "Cvs2 Decomp",
+    "game": "Capcom vs. SNK 2",
+    "shortName": "Capcom vs. SNK 2",
+    "platform": "Sony Playstation 2",
+    "aliases": [
+      "Capcom vs. SNK 2 (cvs2-decomp)"
+    ],
+    "developer": "mrbrainz",
+    "kind": "port",
+    "description": "Capcom vs. SNK 2 ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/mrbrainz/cvs2-decomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "CvS2-*-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "dave-mirra-2-recomp",
     "name": "Dave Mirra 2 Recomp",
     "game": "Dave Mirra Freestyle BMX 2",
@@ -942,6 +1119,48 @@
     "assets": [
       {
         "pattern": "DaveMirraFreestyleBMX2-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "dawn-of-fate-recompiled",
+    "name": "Terminator: Dawn of Fate Recomp",
+    "game": "The Terminator: Dawn of Fate",
+    "shortName": "The Terminator: Dawn of Fate",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "VenomSnakeTwitch",
+    "kind": "port",
+    "description": "The Terminator: Dawn of Fate ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/VenomSnakeTwitch/dawn-of-fate-recompiled",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "dawn-of-fate-win-x64-test-build-7.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -1386,6 +1605,51 @@
     "mods": []
   },
   {
+    "id": "diax-mkarmageddon",
+    "name": "Diax Mkarmageddon",
+    "game": "Mortal Kombat: Armageddon",
+    "shortName": "Mortal Kombat: Armageddon",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "0diax",
+    "kind": "port",
+    "description": "Mortal Kombat: Armageddon ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/0diax/diax-mkarmageddon",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "MKArmageddon-*-starter.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "digicomp4",
     "name": "DIGICOMP4",
     "game": "Digimon World 4",
@@ -1414,6 +1678,94 @@
     "assets": [
       {
         "pattern": "DigimonWorld4-preview-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "doc-recomp",
+    "name": "DoC Recomp",
+    "game": "Dirge of Cerberus: Final Fantasy VII",
+    "shortName": "Dirge of Cerberus: Final Fantasy VII",
+    "platform": "Sony Playstation 2",
+    "aliases": [
+      "Dirge of Cerberus: Final Fantasy VII (DoC Recomp)"
+    ],
+    "developer": "steviebunn08-sudo",
+    "kind": "port",
+    "description": "Dirge of Cerberus: Final Fantasy VII ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/steviebunn08-sudo/doc-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "DoC-Recomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "dod2-recomp",
+    "name": "Drakengard 2 Recompiled",
+    "game": "Drakengard 2",
+    "shortName": "Drakengard 2",
+    "platform": "Sony Playstation 2",
+    "aliases": [
+      "Drakengard 2 (Drakengard 2 Recompiled)"
+    ],
+    "developer": "soyjxck",
+    "kind": "port",
+    "description": "Drakengard 2 ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/soyjxck/dod2-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "dod2-recomp-*-win64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -1545,6 +1897,48 @@
     "assets": [
       {
         "pattern": "DQ8Recomp-*-Windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "dragon-ball-z-infinite-world",
+    "name": "Dragon Ball Z Infinite World",
+    "game": "Dragon Ball Z: Infinite World",
+    "shortName": "Dragon Ball Z: Infinite World",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "aynthor-recomps",
+    "kind": "port",
+    "description": "Dragon Ball Z: Infinite World ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/aynthor-recomps/dragon-ball-z-infinite-world",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "DBZ-Converter-Windows.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -1716,6 +2110,52 @@
     "assets": [
       {
         "pattern": "Eve-of-Destruction-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "eppc",
+    "name": "Eternal Poison PC",
+    "game": "Eternal Poison",
+    "shortName": "Eternal Poison",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "marlonmikami",
+    "kind": "port",
+    "description": "Eternal Poison ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/marlonmikami/eppc",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Eternal-Poison-Recomp-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -1978,6 +2418,90 @@
     "assets": [
       {
         "pattern": "FalenaReborn-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "fate-uc-recomp",
+    "name": "fate UC Recomp",
+    "game": "Fate/unlimited codes",
+    "shortName": "Fate/unlimited codes",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "ohackercego",
+    "kind": "port",
+    "description": "Fate/unlimited codes ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/ohackercego/fate-UC-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "fate-UC-recomp-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "fightingforonepiece-recomp",
+    "name": "Fighting for One Piece",
+    "game": "Fighting For One Piece",
+    "shortName": "Fighting For One Piece",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "TheBozos",
+    "kind": "port",
+    "description": "Fighting For One Piece ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/TheBozos/FightingForOnePiece_Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "FightingForOnePiece_Recomp-*-sources.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -2429,6 +2953,51 @@
     "mods": []
   },
   {
+    "id": "god-of-war-2-recompiled",
+    "name": "God of War 2",
+    "game": "God of War II",
+    "shortName": "God of War II",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "almost-drowned-rat",
+    "kind": "port",
+    "description": "God of War II ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/almost-drowned-rat/God-of-War-2-Recompiled",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "GoW2-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "gow-native-pc",
     "name": "God of War Native PC",
     "game": "God of War",
@@ -2720,6 +3289,52 @@
     "assets": [
       {
         "pattern": "LCS-Recomp-*-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "gta-sa-ps2-recompiled",
+    "name": "GTA San Andreas PS2 Recompiled",
+    "game": "Grand Theft Auto: San Andreas",
+    "shortName": "Grand Theft Auto: San Andreas",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "batinium",
+    "kind": "port",
+    "description": "Grand Theft Auto: San Andreas ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/batinium/gta-sa-ps2-recompiled",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "GTA-SA-PS2-Recompiled-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -3337,6 +3952,139 @@
     "mods": []
   },
   {
+    "id": "jc2-recomp",
+    "name": "Jade Cocoon 2",
+    "game": "Jade Cocoon 2",
+    "shortName": "Jade Cocoon 2",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "TheBozos",
+    "kind": "port",
+    "description": "Jade Cocoon 2 ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/TheBozos/JC2_Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "JC2_Recomp-*-bozo.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "kamata",
+    "name": "Kamata",
+    "game": "Ridge Racer V",
+    "shortName": "Ridge Racer V",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "danisandoval",
+    "kind": "port",
+    "description": "Ridge Racer V ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [
+      "high-fps"
+    ],
+    "repositoryUrl": "https://github.com/danisandoval/Kamata",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Kamata-*-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "kessen2-recomp",
+    "name": "Kessen II PC",
+    "game": "Kessen II",
+    "shortName": "Kessen II",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "nacholuver1",
+    "kind": "port",
+    "description": "Kessen II ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/nacholuver1/Kessen2-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Kessen2PC-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "killzonerecomp",
     "name": "KillzoneRecomp",
     "game": "Killzone",
@@ -3468,6 +4216,50 @@
     "mods": []
   },
   {
+    "id": "luxantiqua",
+    "name": "Lux Antiqua",
+    "game": "King's Field: The Ancient City",
+    "shortName": "King's Field: The Ancient City",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "SeventySixx",
+    "kind": "port",
+    "description": "King's Field: The Ancient City ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/SeventySixx/LuxAntiqua",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "LuxAntiqua-*-win-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "make-baseball-team-game-project",
     "name": "Yakyuu Tsuku 3 PC",
     "game": "Pro Yakyuu Team wo Tsukurou! 3",
@@ -3497,6 +4289,52 @@
     "assets": [
       {
         "pattern": "YKTK3-PC-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "mat-hoffman-2-recomp",
+    "name": "Mat Hoffman's Pro BMX 2",
+    "game": "Mat Hoffman's Pro BMX 2",
+    "shortName": "Mat Hoffman's Pro BMX 2",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "ADHD-TISM",
+    "kind": "port",
+    "description": "Mat Hoffman's Pro BMX 2 ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/ADHD-TISM/Mat-Hoffman-2-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "MatHoffmanProBMX2-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -3818,6 +4656,50 @@
     "mods": []
   },
   {
+    "id": "mmx8recomp",
+    "name": "MMX8Recomp",
+    "game": "Mega Man X8",
+    "shortName": "Mega Man X8",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "desmou",
+    "kind": "port",
+    "description": "Mega Man X8 ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/desmou/MMX8Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Mega-Man-X8-Recomp-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "mojo-ps2-recomp",
     "name": "MOJO! PS2 Recomp",
     "game": "MOJO!",
@@ -3890,6 +4772,51 @@
     "assets": [
       {
         "pattern": "MoonEngine-*-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "moto-gp4-recomp",
+    "name": "MotoGP4Recomp",
+    "game": "MotoGP4",
+    "shortName": "MotoGP4",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "TheBozos",
+    "kind": "port",
+    "description": "MotoGP4 ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/TheBozos/Moto_GP4_Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Moto_GP4_Recomp-*-bozo.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -3978,6 +4905,96 @@
     "assets": [
       {
         "pattern": "mssaga-recomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "mssaganative",
+    "name": "MSSagaNative",
+    "game": "MS Saga: A New Dawn",
+    "shortName": "MS Saga: A New Dawn",
+    "platform": "Sony Playstation 2",
+    "aliases": [
+      "MS Saga: A New Dawn (MS Saga Native)"
+    ],
+    "developer": "Spamroach",
+    "kind": "port",
+    "description": "MS Saga: A New Dawn ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Spamroach/MSSagaNative",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "MSSagaNative-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "mystics",
+    "name": "Mystics",
+    "game": "Legaia 2: Duel Saga",
+    "shortName": "Legaia 2: Duel Saga",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "WeAreTommyBruh",
+    "kind": "port",
+    "description": "Legaia 2: Duel Saga ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/WeAreTommyBruh/Mystics",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Mystics-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -4106,6 +5123,50 @@
     "assets": [
       {
         "pattern": "Nightfire-PC-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "ninebreaker-pc",
+    "name": "Armoured Core: Nine Breaker",
+    "game": "Armored Core: Nine Breaker",
+    "shortName": "Armored Core: Nine Breaker",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "Nezara",
+    "kind": "port",
+    "description": "Armored Core: Nine Breaker ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/Nezara/NineBreaker-PC",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "NineBreaker-PC-*-win64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -4251,6 +5312,92 @@
     "mods": []
   },
   {
+    "id": "open-blood-money",
+    "name": "Open Blood Money",
+    "game": "Hitman: Blood Money",
+    "shortName": "Hitman: Blood Money",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "RobiasTheTieper",
+    "kind": "port",
+    "description": "Hitman: Blood Money ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [
+      "high-fps"
+    ],
+    "repositoryUrl": "https://github.com/RobiasTheTieper/open-blood-money",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "openbloodmoney-*-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "openbf",
+    "name": "openbf",
+    "game": "openbf",
+    "shortName": "openbf",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "sprucey149",
+    "kind": "port",
+    "description": "openbf ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/sprucey149/openbf",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "openbf-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "openhuey",
     "name": "Open Huey",
     "game": "Haunting Ground",
@@ -4339,6 +5486,51 @@
     "mods": []
   },
   {
+    "id": "openmh2",
+    "name": "OpenMH2",
+    "game": "Monster Hunter 2",
+    "shortName": "Monster Hunter 2",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "Batenkaitos-dev",
+    "kind": "port",
+    "description": "Monster Hunter 2 ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Batenkaitos-dev/openmh2",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "openmh2-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "openmx",
     "name": "openMX",
     "game": "MX Unleashed",
@@ -4367,6 +5559,48 @@
     "assets": [
       {
         "pattern": "openmx-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "openoutbreak",
+    "name": "Biohazard Outbreak / File 2 / HAB3X Apple Silicon",
+    "game": "Biohazard Outbreak",
+    "shortName": "Biohazard Outbreak",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "HAB3X",
+    "kind": "port",
+    "description": "Biohazard Outbreak ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/HAB3X/OpenOutbreak",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "OpenOutbreak-*-test1-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -4425,6 +5659,51 @@
     "mods": []
   },
   {
+    "id": "orpheus",
+    "name": "Persona 3 FES",
+    "game": "Persona 3 FES",
+    "shortName": "Persona 3 FES",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "Raikaru",
+    "kind": "port",
+    "description": "Persona 3 FES ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Raikaru/Orpheus",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Orpheus-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "overetheria",
     "name": "The Sword of Etheria — Sword-Of-Etheria-PC-Recomp (AncletoCEO)",
     "game": "The Sword of Etheria",
@@ -4453,6 +5732,50 @@
     "assets": [
       {
         "pattern": "OverEtheria-*-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "parappa2-recomp",
+    "name": "PaRappa the Rapper 2",
+    "game": "PaRappa the Rapper 2",
+    "shortName": "PaRappa the Rapper 2",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "Vyzroh",
+    "kind": "port",
+    "description": "PaRappa the Rapper 2 ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [
+      "mods"
+    ],
+    "repositoryUrl": "https://github.com/Vyzroh/parappa2-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "PaRappa2Recomp-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -4595,6 +5918,51 @@
     "mods": []
   },
   {
+    "id": "pmw2-pc-port",
+    "name": "Pac-Man World 2",
+    "game": "Pac-Man World 2",
+    "shortName": "Pac-Man World 2",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "FalconeeXX",
+    "kind": "port",
+    "description": "Pac-Man World 2 ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/FalconeeXX/pmw2-pc-port",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "PacManWorld2-PC-Port-*-Win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "project-geofortress",
     "name": "Project Geo-Fortress",
     "game": "Shining Force EXA",
@@ -4670,6 +6038,52 @@
     "assets": [
       {
         "pattern": "toolchain-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "project-zohar",
+    "name": "Project Zohar",
+    "game": "Xenosaga Episode I: Der Wille zur Macht",
+    "shortName": "Xenosaga Episode I: Der Wille zur Macht",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "OpokXeno",
+    "kind": "port",
+    "description": "Xenosaga Episode I: Der Wille zur Macht ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/OpokXeno/project-zohar",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "zohar-*-windows-x86_64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -5655,6 +7069,48 @@
     "mods": []
   },
   {
+    "id": "saint-seiya-sanctuary-decomp",
+    "name": "Saint Seiya Sanctuary Recomp",
+    "game": "Saint Seiya: The Sanctuary",
+    "shortName": "Saint Seiya: The Sanctuary",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "Nicolasalucin",
+    "kind": "port",
+    "description": "Saint Seiya: The Sanctuary ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Nicolasalucin/saint-seiya-sanctuary-decomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SaintSeiya-TheSanctuary-PC-*-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "saintseiyarecomp",
     "name": "Saint Seiya Recomp",
     "game": "Saint Seiya: The Hades",
@@ -6048,6 +7504,50 @@
     "mods": []
   },
   {
+    "id": "shield-recomp",
+    "name": "Shield Recomp",
+    "game": "The Shield",
+    "shortName": "The Shield",
+    "platform": "Sony Playstation 2",
+    "aliases": [
+      "The Shield (shield-recomp)"
+    ],
+    "developer": "creamyisatranny-cpu",
+    "kind": "port",
+    "description": "The Shield ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/creamyisatranny-cpu/shield-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ShieldLauncher-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "shiningforceneo-recomp",
     "name": "ShiningForceNeo Recomp",
     "game": "Shining Force Neo",
@@ -6356,6 +7856,48 @@
     "mods": []
   },
   {
+    "id": "smashcourttennisprotournament2-recomp",
+    "name": "Smash Court Tennis Pro Tournament 2",
+    "game": "Smash Court Tennis Pro Tournament 2",
+    "shortName": "Smash Court Tennis Pro Tournament 2",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "TheBozos",
+    "kind": "port",
+    "description": "Smash Court Tennis Pro Tournament 2 ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/TheBozos/SmashCourtTennisProTournament2_Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SmashCourtTennisProTournament2_Recomp-*-sources.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "sotc-vibe-pc",
     "name": "Shadow of the Colossus (LightVelox)",
     "game": "Shadow of the Colossus",
@@ -6576,6 +8118,50 @@
     "mods": []
   },
   {
+    "id": "survivor2-code-veronica-vr",
+    "name": "Survivor 2 - Code: Veronica VR",
+    "game": "Resident Evil Survivor 2 Code: Veronica",
+    "shortName": "Resident Evil Survivor 2 Code: Veronica",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "vr4all-standalone",
+    "kind": "port",
+    "description": "Resident Evil Survivor 2 Code: Veronica ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [
+      "mods"
+    ],
+    "repositoryUrl": "https://github.com/vr4all-standalone/survivor2-code-veronica-vr",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "survivor2-code-veronica-vr-pcvr.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "syphon-filter-omega-strain-playtest",
     "name": "Syphon Filter Omega Strain Playtest",
     "game": "Syphon Filter: The Omega Strain",
@@ -6646,6 +8232,96 @@
     "assets": [
       {
         "pattern": "TalesOfTheAbyss-*-win.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "tekcomps-punisher",
+    "name": "TeKComps Punisher",
+    "game": "The Punisher",
+    "shortName": "The Punisher",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "TeKComps",
+    "kind": "port",
+    "description": "The Punisher ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [
+      "hd-textures",
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/TeKComps/TeKComps-Punisher",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "TeKComps-Punisher-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "tekken4nativerecomp",
+    "name": "Tekken 4 Native Recomp",
+    "game": "Tekken 4",
+    "shortName": "Tekken 4",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "Isaaki87",
+    "kind": "port",
+    "description": "Tekken 4 ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Isaaki87/Tekken4NativeRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Tekken4NativeRecomp-*-win64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -6732,6 +8408,50 @@
     "assets": [
       {
         "pattern": "TekkenTagNativeRecomp-*-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "tenkaichi-3-tag-team-decomp",
+    "name": "Tenkaichi 3 Tag Team Decomp",
+    "game": "Dragon Ball Z: Budokai Tenkaichi 3",
+    "shortName": "Dragon Ball Z: Budokai Tenkaichi 3",
+    "platform": "Sony Playstation 2",
+    "aliases": [
+      "Dragon Ball Z: Budokai Tenkaichi 3 (Tenkaichi 3 Tag Team Decomp)"
+    ],
+    "developer": "sippin42",
+    "kind": "port",
+    "description": "Dragon Ball Z: Budokai Tenkaichi 3 ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/sippin42/tenkaichi-3-tag-team-decomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Tenkaichi3TagTeamDecomp-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -7319,6 +9039,48 @@
     "mods": []
   },
   {
+    "id": "vp2s-recomp",
+    "name": "VP2SRecomp",
+    "game": "Valkyrie Profile 2: Silmeria",
+    "shortName": "Valkyrie Profile 2: Silmeria",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "TheBozos",
+    "kind": "port",
+    "description": "Valkyrie Profile 2: Silmeria ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/TheBozos/VP2S_Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "VP2S_Recomp-0.1.3.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "war-of-the-monsters-recomp",
     "name": "War of the Monsters Recomp",
     "game": "War of the Monsters",
@@ -7393,6 +9155,51 @@
     "assets": [
       {
         "pattern": "WrcRecomp-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "wrc-recomp",
+    "name": "WRC: World Rally Championship",
+    "game": "World Rally Championship",
+    "shortName": "World Rally Championship",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "ADHD-TISM",
+    "kind": "port",
+    "description": "World Rally Championship ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/ADHD-TISM/WRC-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "WRCWorldRallyChampionship-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }

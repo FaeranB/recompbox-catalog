@@ -227,6 +227,94 @@
     "mods": []
   },
   {
+    "id": "pokecrystal-pc",
+    "name": "Pokecrystal Pc",
+    "game": "Pokemon Crystal",
+    "shortName": "Pokemon Crystal",
+    "platform": "Nintendo Game Boy Color",
+    "aliases": [
+      "Pokemon Crystal (pokecrystal-pc)"
+    ],
+    "developer": "Pokemon-PC",
+    "kind": "port",
+    "description": "Pokemon Crystal ported to run natively on PC from the Game Boy Color version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Pokemon-PC/pokecrystal-pc",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "pokecrystal-pc-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "pokegold-pc",
+    "name": "Pokegold Pc",
+    "game": "Pokemon Gold",
+    "shortName": "Pokemon Gold",
+    "platform": "Nintendo Game Boy Color",
+    "aliases": [
+      "Pokemon Gold (pokegold-pc)"
+    ],
+    "developer": "Pokemon-PC",
+    "kind": "port",
+    "description": "Pokemon Gold ported to run natively on PC from the Game Boy Color version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Pokemon-PC/pokegold-pc",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "pokegold-pc-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "pokemon-card-game-2-native-port",
     "name": "Pokémon TCG 2 Native Port",
     "game": "Pokémon Trading Card Game 2: The Invasion of Team GR!",
@@ -255,6 +343,94 @@
     "assets": [
       {
         "pattern": "pokemon-tcg2-*-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "pokesilver-pc",
+    "name": "Pokesilver Pc",
+    "game": "Pokemon Silver",
+    "shortName": "Pokemon Silver",
+    "platform": "Nintendo Game Boy Color",
+    "aliases": [
+      "Pokemon Silver (pokesilver-pc)"
+    ],
+    "developer": "Pokemon-PC",
+    "kind": "port",
+    "description": "Pokemon Silver ported to run natively on PC from the Game Boy Color version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Pokemon-PC/pokesilver-pc",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "pokesilver-pc-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "pokeyellow-pc",
+    "name": "Pokeyellow Pc",
+    "game": "Pokemon Yellow",
+    "shortName": "Pokemon Yellow",
+    "platform": "Nintendo Game Boy Color",
+    "aliases": [
+      "Pokemon Yellow (pokeyellow-pc)"
+    ],
+    "developer": "Pokemon-PC",
+    "kind": "port",
+    "description": "Pokemon Yellow ported to run natively on PC from the Game Boy Color version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Pokemon-PC/pokeyellow-pc",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "pokeyellow-pc-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -394,6 +570,90 @@
     "assets": [
       {
         "pattern": "shantae-recomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "super-mario-land-2-dx-hd-pc-port",
+    "name": "Super Mario Land 2 DX HD PC Port",
+    "game": "Super Mario Land 2 DX",
+    "shortName": "Super Mario Land 2 DX",
+    "platform": "Nintendo Game Boy Color",
+    "aliases": [],
+    "developer": "edremix",
+    "kind": "port",
+    "description": "Super Mario Land 2 DX ported to run natively on PC from the Game Boy Color version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/edremix/Super-Mario-Land-2-DX-HD-PC-Port",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Super-Mario-Land-2-DX-HD-PC-Port-*-Windows-x64-Portable.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "super-mario-land-dx-hd-pc-port",
+    "name": "Super Mario Land DX HD PC Port",
+    "game": "Super Mario Land DX",
+    "shortName": "Super Mario Land DX",
+    "platform": "Nintendo Game Boy Color",
+    "aliases": [],
+    "developer": "edremix",
+    "kind": "port",
+    "description": "Super Mario Land DX ported to run natively on PC from the Game Boy Color version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/edremix/Super-Mario-Land-DX-HD-PC-Port",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Super-Mario-Land-DX-HD-PC-Port-*-Windows-x64-Portable.zip",
         "os": "windows",
         "arch": "x64"
       }

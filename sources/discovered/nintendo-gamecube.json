@@ -171,6 +171,48 @@
     "mods": []
   },
   {
+    "id": "beach-spikers-pc",
+    "name": "Beach Spikers Pc",
+    "game": "Beach Spikers: Virtua Beach Volleyball",
+    "shortName": "Beach Spikers: Virtua Beach Volleyball",
+    "platform": "Nintendo GameCube",
+    "aliases": [],
+    "developer": "DKLunatic",
+    "kind": "port",
+    "description": "Beach Spikers: Virtua Beach Volleyball ported to run natively on PC from the GameCube version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/DKLunatic/beach-spikers-pc",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "BeachSpikers-PC.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "billyhatcher-qilinrecomp",
     "name": "BillyHatcher QilinRecomp",
     "game": "Billy Hatcher and the Giant Egg",
@@ -781,6 +823,51 @@
       "--iso",
       "{source}"
     ],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "geist-recomp",
+    "name": "GEIST Recomp",
+    "game": "Geist",
+    "shortName": "Geist",
+    "platform": "Nintendo GameCube",
+    "aliases": [],
+    "developer": "LegendarySavageGamer",
+    "kind": "port",
+    "description": "Geist ported to run natively on PC from the GameCube version.",
+    "requirement": "",
+    "features": [
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/LegendarySavageGamer/Geist-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "GeistRecompiled-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
     "sourceFile": "",
     "parentSet": "",
     "tools": [],
@@ -1451,6 +1538,50 @@
     "mods": []
   },
   {
+    "id": "mmxcm-pc",
+    "name": "MMXCM PC",
+    "game": "Mega Man X Command Mission",
+    "shortName": "Mega Man X Command Mission",
+    "platform": "Nintendo GameCube",
+    "aliases": [
+      "Mega Man X Command Mission (MMXCM_PC)"
+    ],
+    "developer": "Dekirai",
+    "kind": "port",
+    "description": "Mega Man X Command Mission ported to run natively on PC from the GameCube version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Dekirai/MMXCM_PC",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "MMXCM_PC-*-*-win32.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "mmxcmrecomp",
     "name": "Desmou",
     "game": "Mega Man X: Command Mission",
@@ -1612,6 +1743,52 @@
     "assets": [
       {
         "pattern": "starlit-party-v*-win-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "mp7-recomp",
+    "name": "Vyzroh",
+    "game": "Mario Party 7",
+    "shortName": "Mario Party 7",
+    "platform": "Nintendo GameCube",
+    "aliases": [],
+    "developer": "Vyzroh",
+    "kind": "port",
+    "description": "Mario Party 7 ported to run natively on PC from the GameCube version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/Vyzroh/mp7-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "MP7Recomp-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -2322,6 +2499,134 @@
     "mods": []
   },
   {
+    "id": "ps5-luigismansion",
+    "name": "PS5 LuigisMansion",
+    "game": "Luigi's Mansion",
+    "shortName": "Luigi's Mansion",
+    "platform": "Nintendo GameCube",
+    "aliases": [],
+    "developer": "leafyjerk",
+    "kind": "port",
+    "description": "Luigi's Mansion ported to run natively on PC from the GameCube version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/leafyjerk/PS5_LuigisMansion",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "LuigisMansion-PS5-Builder-*-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "recompful-joe",
+    "name": "Recompful Joe",
+    "game": "Viewtiful Joe",
+    "shortName": "Viewtiful Joe",
+    "platform": "Nintendo GameCube",
+    "aliases": [],
+    "developer": "IlluminaeX",
+    "kind": "port",
+    "description": "Viewtiful Joe ported to run natively on PC from the GameCube version.",
+    "requirement": "",
+    "features": [
+      "high-fps"
+    ],
+    "repositoryUrl": "https://github.com/IlluminaeX/Recompful-Joe",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "RecompfulJoe-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "recompful-joe-2",
+    "name": "Recompful Joe 2",
+    "game": "Viewtiful Joe 2",
+    "shortName": "Viewtiful Joe 2",
+    "platform": "Nintendo GameCube",
+    "aliases": [],
+    "developer": "IlluminaeX",
+    "kind": "port",
+    "description": "Viewtiful Joe 2 ported to run natively on PC from the GameCube version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/IlluminaeX/Recompful-Joe-2",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "RecompfulJoe2-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "recompheroes",
     "name": "RecompHeroes",
     "game": "Sonic Heroes",
@@ -2617,6 +2922,50 @@
     "assets": [
       {
         "pattern": "ScoobyDooReMasked.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "secondsight-recompiled",
+    "name": "SECOND SIGHT RECOMPILED",
+    "game": "Second Sight",
+    "shortName": "Second Sight",
+    "platform": "Nintendo GameCube",
+    "aliases": [],
+    "developer": "LegendarySavageGamer",
+    "kind": "port",
+    "description": "Second Sight ported to run natively on PC from the GameCube version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/LegendarySavageGamer/SecondSight-Recompiled",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SecondSight-*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -3268,6 +3617,51 @@
     "assets": [
       {
         "pattern": "strikers-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "toadstool-retour",
+    "name": "Toadstool ReTour",
+    "game": "Mario Golf: Toadstool Tour",
+    "shortName": "Mario Golf: Toadstool Tour",
+    "platform": "Nintendo GameCube",
+    "aliases": [],
+    "developer": "8bitninja64",
+    "kind": "port",
+    "description": "Mario Golf: Toadstool Tour ported to run natively on PC from the GameCube version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/8bitninja64/Toadstool_ReTour",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ToadstoolReTour-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }

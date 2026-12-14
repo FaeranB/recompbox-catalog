@@ -1,5 +1,47 @@
 [
   {
+    "id": "dungeon-explorer-pc",
+    "name": "Dungeon Explorer PC",
+    "game": "Dungeon Explorer",
+    "shortName": "Dungeon Explorer",
+    "platform": "NEC TurboGrafx-16",
+    "aliases": [],
+    "developer": "gorigamia",
+    "kind": "port",
+    "description": "Dungeon Explorer ported to run natively on PC from the NEC TurboGrafx-16 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/gorigamia/dungeon-explorer-pc",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "DungeonExplorer-*-win-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "pcesplatterhouse-recomp",
     "name": "Pcesplatterhouse Recomp",
     "game": "Splatterhouse",
@@ -22,6 +64,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -31,6 +77,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -54,6 +106,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -63,6 +119,54 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "valis2-sharpx68000-recomp",
+    "name": "Valis 2 - Sharp X68000 Recomp",
+    "game": "Valis II",
+    "shortName": "Valis II",
+    "platform": "NEC TurboGrafx-16",
+    "aliases": [],
+    "developer": "stanton0arch",
+    "kind": "port",
+    "description": "Valis II ported to run natively on PC from the NEC TurboGrafx-16 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/stanton0arch/valis2_sharpx68000_recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Valis2-windows-x64-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -89,6 +193,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -98,6 +206,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   }
 ]

@@ -391,6 +391,50 @@
     "mods": []
   },
   {
+    "id": "splatquest",
+    "name": "SplatQuest",
+    "game": "Splatoon",
+    "shortName": "Splatoon",
+    "platform": "Nintendo Wii U",
+    "aliases": [
+      "Splatoon (SplatQuest)"
+    ],
+    "developer": "cpstest-tech",
+    "kind": "port",
+    "description": "Splatoon ported to run natively on PC from the Wii U version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/cpstest-tech/SplatQuest",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SplatQuest-Builder-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "twilight-princess-hd-recomp",
     "name": "Twilight Princess HD Recompiled",
     "game": "The Legend of Zelda: Twilight Princess HD",

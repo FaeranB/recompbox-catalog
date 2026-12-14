@@ -991,6 +991,48 @@
     "mods": []
   },
   {
+    "id": "megaman9recomp",
+    "name": "MegaMan9Recomp",
+    "game": "Mega Man 9",
+    "shortName": "Mega Man 9",
+    "platform": "Nintendo Wii",
+    "aliases": [],
+    "developer": "mstan",
+    "kind": "port",
+    "description": "Mega Man 9 ported to run natively on PC from the Wii version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/mstan/MegaMan9Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "MegaMan9Recomp-windows-x86_64-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "mindovermutant-wiicompiled",
     "name": "Crash: Mind over Mutant - Wiicompiled",
     "game": "Crash: Mind over Mutant",
@@ -1343,6 +1385,48 @@
     "mods": []
   },
   {
+    "id": "nice-crash",
+    "name": "Nice Crash",
+    "game": "Excite Truck",
+    "shortName": "Excite Truck",
+    "platform": "Nintendo Wii",
+    "aliases": [],
+    "developer": "ablindingnight",
+    "kind": "port",
+    "description": "Excite Truck ported to run natively on PC from the Wii version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/ablindingnight/nice-crash",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "NiceCrash-2026-12-10-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "nsmb-wii-recompilation",
     "name": "NSMB Wii Recompiled",
     "game": "New Super Mario Bros. Wii",
@@ -1500,6 +1584,51 @@
     "assets": [
       {
         "pattern": "OtherMRecompiled-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "party9recomp",
+    "name": "Party9Recomp",
+    "game": "Mario Party 9",
+    "shortName": "Mario Party 9",
+    "platform": "Nintendo Wii",
+    "aliases": [],
+    "developer": "Hottuck71",
+    "kind": "port",
+    "description": "Mario Party 9 ported to run natively on PC from the Wii version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/Hottuck71/Party9Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Party9Recomp-*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -1692,6 +1821,48 @@
     "mods": []
   },
   {
+    "id": "ps5-mariogalaxy",
+    "name": "PS5 MarioGalaxy",
+    "game": "Super Mario Galaxy",
+    "shortName": "Super Mario Galaxy",
+    "platform": "Nintendo Wii",
+    "aliases": [],
+    "developer": "griches",
+    "kind": "port",
+    "description": "Super Mario Galaxy ported to run natively on PC from the Wii version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/griches/PS5_MarioGalaxy",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SuperMarioGalaxy-PS5-Builder-*-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "punch-drunk",
     "name": "Punch-Drunk: Punch-Out (Wii) Recomp",
     "game": "Punch-Drunk: Punch-Out",
@@ -1869,6 +2040,50 @@
     "mods": []
   },
   {
+    "id": "recomparch",
+    "name": "RecompArch",
+    "game": "Sonic and the Black Knight",
+    "shortName": "Sonic and the Black Knight",
+    "platform": "Nintendo Wii",
+    "aliases": [
+      "Sonic and the Black Knight (RecompArch)"
+    ],
+    "developer": "Flankrat",
+    "kind": "port",
+    "description": "Sonic and the Black Knight ported to run natively on PC from the Wii version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Flankrat/RecompArch",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "RecompArch-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "resident-evil-darkside-chronicles-recomp",
     "name": "Resident Evil Darkside Chronicles Recomp",
     "game": "Resident Evil: The Darkside Chronicles",
@@ -1983,6 +2198,51 @@
     "assets": [
       {
         "pattern": "ResortCompiled-*-eos-preview-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "resortrecomp",
+    "name": "ResortRecomp",
+    "game": "Wii Sports Resort",
+    "shortName": "Wii Sports Resort",
+    "platform": "Nintendo Wii",
+    "aliases": [],
+    "developer": "Hottuck71",
+    "kind": "port",
+    "description": "Wii Sports Resort ported to run natively on PC from the Wii version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/Hottuck71/ResortRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ResortRecomp-*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -2214,6 +2474,50 @@
     "mods": []
   },
   {
+    "id": "saltos-recomps",
+    "name": "Salto's Recomps",
+    "game": "Mario Party 8",
+    "shortName": "Mario Party 8",
+    "platform": "Nintendo Wii",
+    "aliases": [
+      "Mario Party 8 (Salto's Recomps)"
+    ],
+    "developer": "saltoback",
+    "kind": "port",
+    "description": "Mario Party 8 ported to run natively on PC from the Wii version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/saltoback/saltos-recomps",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Saltos-Recomps-Launcher-*-win.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "sinandpun",
     "name": "Sin & Punishment: Star Successor Enhanced",
     "game": "Sin & Punishment: Star Successor",
@@ -2333,6 +2637,51 @@
     "assets": [
       {
         "pattern": "SonicColorsRecomp-*-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "sportsrecomp",
+    "name": "SportsRecomp",
+    "game": "Wii Sports",
+    "shortName": "Wii Sports",
+    "platform": "Nintendo Wii",
+    "aliases": [],
+    "developer": "Hottuck71",
+    "kind": "port",
+    "description": "Wii Sports ported to run natively on PC from the Wii version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/Hottuck71/SportsRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SportsRecomp-*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -2517,6 +2866,48 @@
     "launchArgs": [
       "{source}"
     ],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "swbf3-pc",
+    "name": "SWBF3 PC",
+    "game": "Star Wars: Battlefront III",
+    "shortName": "Star Wars: Battlefront III",
+    "platform": "Nintendo Wii",
+    "aliases": [],
+    "developer": "xbenjames",
+    "kind": "port",
+    "description": "Star Wars: Battlefront III ported to run natively on PC from the Wii version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/xbenjames/SWBF3-PC",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SWBF3_PC_*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
     "sourceFile": "",
     "parentSet": "",
     "tools": [],
@@ -2781,6 +3172,51 @@
     "launchArgs": [
       "{source}"
     ],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "wiisports-wiiplay-qilinrecomp",
+    "name": "WiiSports WiiPlay QilinRecomp",
+    "game": "Wii Play",
+    "shortName": "Wii Play",
+    "platform": "Nintendo Wii",
+    "aliases": [],
+    "developer": "Qilin1066",
+    "kind": "port",
+    "description": "Wii Play ported to run natively on PC from the Wii version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Qilin1066/WiiSports-WiiPlay--QilinRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "WiiSports-WiiPlay--QilinRecomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
     "sourceFile": "",
     "parentSet": "",
     "tools": [],

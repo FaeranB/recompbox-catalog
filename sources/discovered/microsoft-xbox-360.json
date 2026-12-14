@@ -2953,6 +2953,48 @@
     "mods": []
   },
   {
+    "id": "eamma-recomp",
+    "name": "EA Sports MMA Recomp",
+    "game": "EA Sports MMA",
+    "shortName": "EA Sports MMA",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "360recomper",
+    "kind": "port",
+    "description": "EA Sports MMA ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/360recomper/eamma-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "EAMMA-Recomp-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "earthworm-jim-hd-recomp",
     "name": "Earthworm Jim HD — Earthworm Jim HD PC port (devEx780)",
     "game": "Earthworm Jim HD",
@@ -3067,6 +3109,50 @@
     "assets": [
       {
         "pattern": "rexglue-*-*-el7-win-amd64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "eatleadrecomp",
+    "name": "EatLeadRecomp",
+    "game": "Eat Lead: The Return of Matt Hazard",
+    "shortName": "Eat Lead: The Return of Matt Hazard",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [
+      "Eat Lead: The Return of Matt Hazard (EatLeadRecomp)"
+    ],
+    "developer": "HandsomeStrife",
+    "kind": "port",
+    "description": "Eat Lead: The Return of Matt Hazard ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/HandsomeStrife/EatLeadRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "EatLeadRecomp-*-win-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -4540,6 +4626,51 @@
     "mods": []
   },
   {
+    "id": "frogger-hyper-arcade-hd-pc-port-by-edremix",
+    "name": "Frogger Hyper Arcade HD PC Port",
+    "game": "Frogger: Hyper Arcade Edition",
+    "shortName": "Frogger: Hyper Arcade Edition",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "edremix",
+    "kind": "port",
+    "description": "Frogger: Hyper Arcade Edition ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/edremix/Frogger-Hyper-Arcade-HD-PC-Port-by-edremix",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Frogger-Hyper-Arcade-HD-Edition-*-Windows-x64-Without-ROM.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "fuserecomp",
     "name": "Fuse Recomp",
     "game": "Fuse",
@@ -4869,6 +5000,50 @@
     "assets": [
       {
         "pattern": "Gears-of-war-judgment-Pc-*-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "geometry-wars-retro-evolved-2-online",
+    "name": "Geometry Wars: Retro Evolved 2 Online",
+    "game": "Geometry Wars: Retro Evolved 2",
+    "shortName": "Geometry Wars: Retro Evolved 2",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "rauwman",
+    "kind": "port",
+    "description": "Geometry Wars: Retro Evolved 2 ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/rauwman/geometry-wars-retro-evolved-2-online",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "GeometryWarsRetroEvolved2-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -5743,6 +5918,50 @@
     "mods": []
   },
   {
+    "id": "guitar-hero-3-recomp",
+    "name": "Guitar Hero III: Legends of Rock Recomp",
+    "game": "Guitar Hero III: Legends of Rock",
+    "shortName": "Guitar Hero III: Legends of Rock",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "luisxl15",
+    "kind": "port",
+    "description": "Guitar Hero III: Legends of Rock ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "mods"
+    ],
+    "repositoryUrl": "https://github.com/luisxl15/Guitar-Hero-3-Recomp-",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Guitar.Hero.3.Recomp.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "guitar-hero-warriors-of-rock-pc",
     "name": "Guitar Hero Warriors Of Rock PC",
     "game": "Guitar Hero: Warriors of Rock",
@@ -5815,6 +6034,51 @@
     "assets": [
       {
         "pattern": "Halo3-Windows-Portable.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "halo-3-odst",
+    "name": "Halo 3: ODST",
+    "game": "Halo 3: ODST",
+    "shortName": "Halo 3: ODST",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "summers-aaron",
+    "kind": "port",
+    "description": "Halo 3: ODST ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/summers-aaron/halo-3-odst",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Halo3ODST-Windows-Portable.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -6423,6 +6687,50 @@
     "assets": [
       {
         "pattern": "InfiniteUndiscoveryRecomp-v*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "iron-man-recomp",
+    "name": "Iron Man Recomp",
+    "game": "Iron Man",
+    "shortName": "Iron Man",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "NitroGear504-1",
+    "kind": "port",
+    "description": "Iron Man ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "high-fps"
+    ],
+    "repositoryUrl": "https://github.com/NitroGear504-1/Iron-Man-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "IronManRecomp-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -7379,6 +7687,50 @@
     "assets": [
       {
         "pattern": "MarathonRecomp-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "marsroverlanding-recomp",
+    "name": "Mars Rover Landing Recomp",
+    "game": "Kinect Fun Labs: Mars Rover Landing",
+    "shortName": "Kinect Fun Labs: Mars Rover Landing",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "fellypsantos",
+    "kind": "port",
+    "description": "Kinect Fun Labs: Mars Rover Landing ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/fellypsantos/MarsRoverLanding-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "MarsRoverLanding-PC-starter-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -9299,6 +9651,53 @@
     "mods": []
   },
   {
+    "id": "ninja-blade-enhanced-edition-recomp",
+    "name": "Ninja Blade Enhanced Edition Recomp",
+    "game": "Ninja Blade",
+    "shortName": "Ninja Blade",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "OriginalSwayze",
+    "kind": "port",
+    "description": "Ninja Blade ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/OriginalSwayze/ninja-blade-enhanced-edition-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Ninja-Blade-Enhanced-Edition-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "ninja-gaiden-2-pc",
     "name": "Ninja Gaiden 2 PC",
     "game": "Ninja Gaiden II",
@@ -11085,6 +11484,50 @@
     "mods": []
   },
   {
+    "id": "raskulls-pc",
+    "name": "Raskulls PC",
+    "game": "Raskulls",
+    "shortName": "Raskulls",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "AmPulaMica",
+    "kind": "port",
+    "description": "Raskulls ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "high-fps"
+    ],
+    "repositoryUrl": "https://github.com/AmPulaMica/Raskulls-PC",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Raskulls-PC-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "rayman3-hd-recompiled",
     "name": "Rayman 3 HD Recompiled",
     "game": "Rayman 3 HD",
@@ -11199,6 +11642,50 @@
     "assets": [
       {
         "pattern": "RB2Recomp-*-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "rb3deluxe-pcport",
+    "name": "PC port",
+    "game": "Rock Band 3 Deluxe",
+    "shortName": "Rock Band 3 Deluxe",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [
+      "Rock Band 3 Deluxe (PC port)"
+    ],
+    "developer": "mercurialw0rld",
+    "kind": "port",
+    "description": "Rock Band 3 Deluxe ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/mercurialw0rld/rb3deluxe-pcport",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "RockBand3Deluxe-v*-preview-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -11816,6 +12303,50 @@
     "mods": []
   },
   {
+    "id": "rock-band-blitz-recompilation",
+    "name": "Rock Band Blitz Recomp",
+    "game": "Rock Band Blitz",
+    "shortName": "Rock Band Blitz",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "Jacxpearce",
+    "kind": "port",
+    "description": "Rock Band Blitz ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "mods"
+    ],
+    "repositoryUrl": "https://github.com/Jacxpearce/Rock-Band-Blitz-Recompilation",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "RBBRecomp-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "rock-band-recomp",
     "name": "Rock Band 1",
     "game": "Rock Band",
@@ -11928,6 +12459,50 @@
     "assets": [
       {
         "pattern": "RRXX-Recomp-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "saintsrow-xexrecomp",
+    "name": "Saints Row - XEX Recomp",
+    "game": "Saints Row",
+    "shortName": "Saints Row",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "TGP482",
+    "kind": "port",
+    "description": "Saints Row ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/TGP482/SaintsRow-XEXRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SaintsRow-XEXRecomp.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -12230,6 +12805,51 @@
     "assets": [
       {
         "pattern": "sf3tsoereborn-tu-*-win-amd64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "shootmanyrobots-pc-recomp",
+    "name": "Shoot Many Robots Recomp",
+    "game": "Shoot Many Robots",
+    "shortName": "Shoot Many Robots",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "scandro1d",
+    "kind": "port",
+    "description": "Shoot Many Robots ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/scandro1d/ShootManyRobots-PC-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ShootManyRobots-Recomp-*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -12660,6 +13280,48 @@
     "assets": [
       {
         "pattern": "CoreOfLightPortable-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "sonic-4-episode-1-definitive-edition-recompiled",
+    "name": "Sonic 4 Episode 1 Definitive Edition Recompiled",
+    "game": "Sonic the Hedgehog 4: Episode I",
+    "shortName": "Sonic the Hedgehog 4: Episode I",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "GustavoCaruzoGoncalves",
+    "kind": "port",
+    "description": "Sonic the Hedgehog 4: Episode I ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Sonic4RecompLauncher_Windows_x64_*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -13376,6 +14038,50 @@
     "mods": []
   },
   {
+    "id": "svr2009rewrite",
+    "name": "SvR2009Rewrite",
+    "game": "WWE SmackDown vs. Raw 2009",
+    "shortName": "WWE SmackDown vs. Raw 2009",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [
+      "WWE SmackDown vs. Raw 2009 (SvR2009Rewrite)"
+    ],
+    "developer": "GaetanVigner",
+    "kind": "port",
+    "description": "WWE SmackDown vs. Raw 2009 ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/GaetanVigner/SvR2009Rewrite",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SvR2009Rewrite-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "svr2011-recomp",
     "name": "SVR2011 Recomp",
     "game": "WWE SmackDown vs. Raw 2011",
@@ -13406,6 +14112,95 @@
     "assets": [
       {
         "pattern": "SVR2011-2026.10.02-6a12d52.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "swos-hd-edition",
+    "name": "Sensible World of Soccer HD Edition PC Port",
+    "game": "Sensible World of Soccer",
+    "shortName": "Sensible World of Soccer",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "edremix",
+    "kind": "port",
+    "description": "Sensible World of Soccer ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/edremix/SWOS-HD-Edition",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SWOS-HD-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "sws-recomp-release",
+    "name": "Shaun White Snowboarding",
+    "game": "Shaun White Snowboarding",
+    "shortName": "Shaun White Snowboarding",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "DuckyNerdball",
+    "kind": "port",
+    "description": "Shaun White Snowboarding ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/DuckyNerdball/sws-recomp-release",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SWS-Recomp-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -13756,6 +14551,48 @@
     "assets": [
       {
         "pattern": "Tekken6-Builder-Windows-0.9.4.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "tekken6-xexrecomp",
+    "name": "Tekken 6 - XEX Recomp",
+    "game": "Tekken 6",
+    "shortName": "Tekken 6",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "PotatoRecomp",
+    "kind": "port",
+    "description": "Tekken 6 ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/PotatoRecomp/Tekken6-XEXRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Tekken6-XEXRecomp.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -14536,6 +15373,51 @@
     "assets": [
       {
         "pattern": "Torchlight-Recomp-*-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "torchlightrecomp",
+    "name": "Torchlight Recompiled",
+    "game": "Torchlight",
+    "shortName": "Torchlight",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "retrogameworld",
+    "kind": "port",
+    "description": "Torchlight ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/retrogameworld/TorchlightRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Torchlight-Recompiled-*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -15889,6 +16771,48 @@
     "assets": [
       {
         "pattern": "WWE2K17-PC-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "wwof-x360-port",
+    "name": "Wwof X360 Port",
+    "game": "Wanted: Weapons of Fate",
+    "shortName": "Wanted: Weapons of Fate",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "thegh0sts",
+    "kind": "port",
+    "description": "Wanted: Weapons of Fate ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/thegh0sts/wwof-x360-port",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "rexglue-*-*-wwof5-win-amd64.zip",
         "os": "windows",
         "arch": "x64"
       }

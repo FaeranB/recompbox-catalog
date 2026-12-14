@@ -1048,6 +1048,51 @@
     "mods": []
   },
   {
+    "id": "bilborecomp",
+    "name": "The Hobbit",
+    "game": "The Hobbit",
+    "shortName": "The Hobbit",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "Wakiry",
+    "kind": "port",
+    "description": "The Hobbit ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Wakiry/BilboRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "BilboRecomp.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "black-2006-recomp",
     "name": "BLACK (2006) Recomp",
     "game": "Black",
@@ -2185,6 +2230,50 @@
     "mods": []
   },
   {
+    "id": "crash-nitro-komp",
+    "name": "Crash Nitro Komp",
+    "game": "Crash Nitro Kart",
+    "shortName": "Crash Nitro Kart",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "onedeck-launcher",
+    "kind": "port",
+    "description": "Crash Nitro Kart ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/onedeck-launcher/crash-nitro-komp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "CrashNitroKart.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "crimson-skies-high-road-to-revenge-repo",
     "name": "Crimson Skies High Road To Revenge Repo",
     "game": "Crimson Skies: High Road to Revenge",
@@ -2402,6 +2491,50 @@
     "mods": []
   },
   {
+    "id": "dbzs-xberecomp",
+    "name": "DBZS XBERecomp",
+    "game": "Dragon Ball Z: Sagas",
+    "shortName": "Dragon Ball Z: Sagas",
+    "platform": "Microsoft Xbox",
+    "aliases": [
+      "Dragon Ball Z: Sagas (DBZS-XBERecomp)"
+    ],
+    "developer": "Pirobito16",
+    "kind": "port",
+    "description": "Dragon Ball Z: Sagas ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Pirobito16/DBZS-XBERecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "DBZSagas-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "defjam-xbox-re",
     "name": "Def Jam: Fight for NY (vh-ssantos)",
     "game": "Def Jam: Fight for NY",
@@ -2516,6 +2649,48 @@
     "assets": [
       {
         "pattern": "DigimonWorld4-Recomp-*-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "doa123x-xbox-collection-pc-native-port",
+    "name": "DOA123x Xbox Collection Pc Native Port",
+    "game": "Dead or Alive 1 Ultimate",
+    "shortName": "Dead or Alive 1 Ultimate",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "akirahayabusa",
+    "kind": "port",
+    "description": "Dead or Alive 1 Ultimate ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/akirahayabusa/DOA123x-xbox-collection-pc-native-port",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "doa-pc-*-win32.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -2888,6 +3063,50 @@
     "mods": []
   },
   {
+    "id": "enter-the-matrix-recomp",
+    "name": "Enter the Matrix",
+    "game": "Enter the Matrix",
+    "shortName": "Enter the Matrix",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "jeremybris",
+    "kind": "port",
+    "description": "Enter the Matrix ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/jeremybris/enter-the-matrix-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "EnterTheMatrixRecomp-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "exonerated",
     "name": "Exonerated",
     "game": "Deathrow",
@@ -3193,6 +3412,95 @@
     "mods": []
   },
   {
+    "id": "froggerancientshadow-recompiled",
+    "name": "Frogger: Ancient Shadow",
+    "game": "Frogger: Ancient Shadow",
+    "shortName": "Frogger: Ancient Shadow",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "jeremybris",
+    "kind": "port",
+    "description": "Frogger: Ancient Shadow ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/jeremybris/FroggerAncientShadow-Recompiled",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "FroggerAncientShadow-Recompiled-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "froggerbeyond-recompiled",
+    "name": "Frogger Beyond",
+    "game": "Frogger Beyond",
+    "shortName": "Frogger Beyond",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "jeremybris",
+    "kind": "port",
+    "description": "Frogger Beyond ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/jeremybris/FroggerBeyond-Recompiled",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "FroggerBeyond-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "futurama-the-game-the-recomp",
     "name": "Futurama: The Game",
     "game": "Futurama",
@@ -3235,6 +3543,48 @@
     "mods": []
   },
   {
+    "id": "fuzionfrenzy-nx",
+    "name": "Fuzionfrenzy Nx",
+    "game": "Fuzion Frenzy",
+    "shortName": "Fuzion Frenzy",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "brendongl",
+    "kind": "port",
+    "description": "Fuzion Frenzy ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/brendongl/fuzionfrenzy-nx",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "fuzionfrenzy-nx-builder-*-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "fuzionfrenzy-recomp",
     "name": "Fuzion Frenzy Recomp",
     "game": "Fuzion Frenzy",
@@ -3263,6 +3613,50 @@
     "assets": [
       {
         "pattern": "FuzionFrenzy-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "gabrielrecomp",
+    "name": "GabrielRecomp",
+    "game": "Van Helsing",
+    "shortName": "Van Helsing",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "johnatan28",
+    "kind": "port",
+    "description": "Van Helsing ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/johnatan28/GabrielRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "GabrielRecomp-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -3495,6 +3889,51 @@
     "mods": []
   },
   {
+    "id": "gr2-xberecomp",
+    "name": "Ghost Recon 2",
+    "game": "Tom Clancy's Ghost Recon 2",
+    "shortName": "Tom Clancy's Ghost Recon 2",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "PepperBelly01",
+    "kind": "port",
+    "description": "Tom Clancy's Ghost Recon 2 ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/PepperBelly01/GR2-XBERecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "GR2Recomp-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "grabbed-by-the-ghoulies-windows-port",
     "name": "Windows preview",
     "game": "Grabbed by the Ghoulies",
@@ -3569,6 +4008,50 @@
     "assets": [
       {
         "pattern": "GunValkyrieRecomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "half-life-2-xbox-recomp",
+    "name": "hl2xbe",
+    "game": "Half-Life 2",
+    "shortName": "Half-Life 2",
+    "platform": "Microsoft Xbox",
+    "aliases": [
+      "Half-Life 2 (hl2xbe)"
+    ],
+    "developer": "AlexXT",
+    "kind": "port",
+    "description": "Half-Life 2 ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/AlexXT/Half-Life-2-Xbox-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "hl2xbe-*-win64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -4232,6 +4715,51 @@
     "mods": []
   },
   {
+    "id": "hunter-redeemer-recomp",
+    "name": "Hunter: The Reckoning - Redeemer",
+    "game": "Hunter: The Reckoning - Redeemer",
+    "shortName": "Hunter: The Reckoning - Redeemer",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "dalves408",
+    "kind": "port",
+    "description": "Hunter: The Reckoning - Redeemer ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/dalves408/hunter-redeemer-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "HunterRedeemer-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "i-ninja-recompiled",
     "name": "I-Ninja Recompiled",
     "game": "I Ninja",
@@ -4474,6 +5002,48 @@
     "assets": [
       {
         "pattern": "JSRF-PC-*-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "jsrf-pc-recomp",
+    "name": "Jsrf Pc Recomp",
+    "game": "Jet Set Radio Future",
+    "shortName": "Jet Set Radio Future",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "moff3tt",
+    "kind": "port",
+    "description": "Jet Set Radio Future ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/moff3tt/jsrf-pc-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "JSRF-PC-*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -4865,6 +5435,50 @@
     "assets": [
       {
         "pattern": "LiveAndRecompiled-*-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "maddashrecomp",
+    "name": "maddashrecomp",
+    "game": "Mad Dash Racing",
+    "shortName": "Mad Dash Racing",
+    "platform": "Microsoft Xbox",
+    "aliases": [
+      "Mad Dash Racing (Mad Dash Recomp)"
+    ],
+    "developer": "wootbeer",
+    "kind": "port",
+    "description": "Mad Dash Racing ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/wootbeer/maddashrecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "MadDashRecomp-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -5394,6 +6008,51 @@
     "assets": [
       {
         "pattern": "MindOverRecomp-*-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "minorityreporteverybodyrunsprecogedition",
+    "name": "Minority Report Everybody Runs: Precog Edition",
+    "game": "Minority Report: Everybody Runs",
+    "shortName": "Minority Report: Everybody Runs",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "linkssy2",
+    "kind": "port",
+    "description": "Minority Report: Everybody Runs ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/linkssy2/MinorityReportEverybodyRunsPrecogEdition",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Minority-Report-Everybody-Runs-Precog-Edition-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -6144,6 +6803,51 @@
     "mods": []
   },
   {
+    "id": "obiwan-pc-port",
+    "name": "Star Wars: Obi-Wan — PC port (static recompilation)",
+    "game": "Star Wars: Obi-Wan",
+    "shortName": "Star Wars: Obi-Wan",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "The128ReBits",
+    "kind": "port",
+    "description": "Star Wars: Obi-Wan ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/The128ReBits/obiwan-pc-port",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Obi-Wan-PC-*-instalacion-manual.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "og-xbox-pc-ports",
     "name": "OG Xbox Pc Ports",
     "game": "Jet Set Radio Future",
@@ -6618,6 +7322,50 @@
     "mods": []
   },
   {
+    "id": "pathofneo-recomp",
+    "name": "The Matrix: Path of Neo",
+    "game": "The Matrix: Path of Neo",
+    "shortName": "The Matrix: Path of Neo",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "jeremybris",
+    "kind": "port",
+    "description": "The Matrix: Path of Neo ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/jeremybris/PathOfNeo-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "PathOfNeo-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "payne-recompiled",
     "name": "Max Payne",
     "game": "Max Payne",
@@ -6648,6 +7396,51 @@
     "assets": [
       {
         "pattern": "PayneRecompiled-Windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "pepperbelly01-aaroas-xberecomp",
+    "name": "America's Army: Rise of a Soldier",
+    "game": "America's Army: Rise of a Soldier",
+    "shortName": "America's Army: Rise of a Soldier",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "PepperBelly01",
+    "kind": "port",
+    "description": "America's Army: Rise of a Soldier ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/PepperBelly01/AARoaS-XBERecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "AARoaS-*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -6715,7 +7508,7 @@
     "description": "Phantom Crash ported to run natively on PC from the Xbox version.",
     "requirement": "",
     "features": [],
-    "repositoryUrl": "https://github.com/GeneralAtrox/PhantomCrash_Xbox_NativePort",
+    "repositoryUrl": "https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort",
     "license": "",
     "colors": [],
     "install": "download",
@@ -6790,6 +7583,50 @@
     "mods": []
   },
   {
+    "id": "princeofpersia-sot-recompiled",
+    "name": "Prince of Persia: The Sands of Time",
+    "game": "Prince of Persia: The Sands of Time",
+    "shortName": "Prince of Persia: The Sands of Time",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "jeremybris",
+    "kind": "port",
+    "description": "Prince of Persia: The Sands of Time ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "POPSoT-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "project-gauntlet",
     "name": "Project Gauntlet",
     "game": "Gauntlet: Dark Legacy",
@@ -6818,6 +7655,51 @@
     "assets": [
       {
         "pattern": "ProjectGauntlet-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "project-golden-lion",
+    "name": "Medal of Honor: Frontline (Xbox Recomp)",
+    "game": "Medal of Honor: Frontline",
+    "shortName": "Medal of Honor: Frontline",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "MrBaldyMod",
+    "kind": "port",
+    "description": "Medal of Honor: Frontline ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/MrBaldyMod/project-golden-lion",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "MOHF-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -6991,6 +7873,50 @@
     "assets": [
       {
         "pattern": "qrs-wizard-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "r6lockdown-xbox2pc",
+    "name": "R6Lockdown Xbox2PC",
+    "game": "Tom Clancy's Rainbow Six: Lockdown",
+    "shortName": "Tom Clancy's Rainbow Six: Lockdown",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "DRPC87",
+    "kind": "port",
+    "description": "Tom Clancy's Rainbow Six: Lockdown ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/DRPC87/R6Lockdown-Xbox2PC",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "R6Lockdown.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -7390,6 +8316,50 @@
     "assets": [
       {
         "pattern": "ReSqueezed_Launcher_win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "riddick-recompiled",
+    "name": "The Chronicles of Riddick: Escape from Butcher Bay - XBE Recomp",
+    "game": "The Chronicles of Riddick: Escape from Butcher Bay",
+    "shortName": "The Chronicles of Riddick: Escape from Butcher Bay",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "jeremybris",
+    "kind": "port",
+    "description": "The Chronicles of Riddick: Escape from Butcher Bay ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/jeremybris/Riddick-Recompiled",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Riddick-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -7842,6 +8812,48 @@
     "mods": []
   },
   {
+    "id": "silent-hill-4-the-room-xbox-recomp",
+    "name": "Silent Hill 4 The Room Xbox Recomp",
+    "game": "Silent Hill 4: The Room",
+    "shortName": "Silent Hill 4: The Room",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "AlexXT",
+    "kind": "port",
+    "description": "Silent Hill 4: The Room ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/AlexXT/Silent-Hill-4-The-Room-Xbox-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SH4-Recomp-*-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "sims1-recomp",
     "name": "The Sims - Static Recompilation",
     "game": "The Sims",
@@ -7917,6 +8929,50 @@
     "assets": [
       {
         "pattern": "Sims2-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "simsponsroadrage-qilinrecomp",
+    "name": "SimsponsRoadRage QilinRecomp",
+    "game": "The Simpsons: Road Rage",
+    "shortName": "The Simpsons: Road Rage",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "Qilin1066",
+    "kind": "port",
+    "description": "The Simpsons: Road Rage ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Qilin1066/SimsponsRoadRage--QilinRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SimsponsRoadRage--QilinRecomp-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -8153,6 +9209,51 @@
     "mods": []
   },
   {
+    "id": "splashdown-recompiled",
+    "name": "Splashdown",
+    "game": "Splashdown",
+    "shortName": "Splashdown",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "jeremybris",
+    "kind": "port",
+    "description": "Splashdown ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/jeremybris/Splashdown-Recompiled",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Splashdown-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "split2-recomp",
     "name": "Split2 Recomp",
     "game": "TimeSplitters 2",
@@ -8271,6 +9372,48 @@
     "assets": [
       {
         "pattern": "SSX3-Recomp-*-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "star-wars-obi-comp",
+    "name": "Star Wars: Obi Comp",
+    "game": "Star Wars: Obi-Wan",
+    "shortName": "Star Wars: Obi-Wan",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "onedeck-launcher",
+    "kind": "port",
+    "description": "Star Wars: Obi-Wan ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/onedeck-launcher/star-wars-obi-comp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ObiWan.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -8761,6 +9904,50 @@
     "mods": []
   },
   {
+    "id": "thug2-recompiled",
+    "name": "Tony Hawk's Underground 2",
+    "game": "Tony Hawk's Underground 2",
+    "shortName": "Tony Hawk's Underground 2",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "jeremybris",
+    "kind": "port",
+    "description": "Tony Hawk's Underground 2 ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [
+      "high-fps"
+    ],
+    "repositoryUrl": "https://github.com/jeremybris/THUG2-Recompiled",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "THUG2-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "tigerwoods2004-xbe-recomp",
     "name": "Tiger Woods PGA Tour 2004 - XBE Recomp",
     "game": "Tiger Woods PGA Tour 2004",
@@ -9110,6 +10297,50 @@
     "mods": []
   },
   {
+    "id": "twothronesrecomp",
+    "name": "Prince of Persia: The Two Thrones",
+    "game": "Prince of Persia: The Two Thrones",
+    "shortName": "Prince of Persia: The Two Thrones",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "jeremybris",
+    "kind": "port",
+    "description": "Prince of Persia: The Two Thrones ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/jeremybris/TwoThronesRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "TwoThrones-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "unchained",
     "name": "Unchained",
     "game": "Whiplash",
@@ -9272,6 +10503,96 @@
     "assets": [
       {
         "pattern": "WarriorsReborn-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "warriorwithin-recompiled",
+    "name": "Prince of Persia: Warrior Within",
+    "game": "Prince of Persia: Warrior Within",
+    "shortName": "Prince of Persia: Warrior Within",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "jeremybris",
+    "kind": "port",
+    "description": "Prince of Persia: Warrior Within ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/jeremybris/WarriorWithin-Recompiled",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "WarriorWithin-Recompiled-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "webbug2",
+    "name": "WebBug 2",
+    "game": "Spider-Man 2",
+    "shortName": "Spider-Man 2",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "w1284603830",
+    "kind": "port",
+    "description": "Spider-Man 2 ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/w1284603830/WebBug2",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "WebBug2-*-win32.zip",
         "os": "windows",
         "arch": "x64"
       }

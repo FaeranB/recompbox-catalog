@@ -1,5 +1,47 @@
 [
   {
+    "id": "18wheeler-qilinrecomp",
+    "name": "18Wheeler QilinRecomp",
+    "game": "18 Wheeler: American Pro Trucker",
+    "shortName": "18 Wheeler: American Pro Trucker",
+    "platform": "Sega Dreamcast",
+    "aliases": [],
+    "developer": "Qilin1066",
+    "kind": "port",
+    "description": "18 Wheeler: American Pro Trucker ported to run natively on PC from the Dreamcast version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Qilin1066/18Wheeler--QilinRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "18Wheeler--QilinRecomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "army-men-sarges-heroes-recomp",
     "name": "Army Men: Sarge's Heroes — Recompiled",
     "game": "Army Men: Sarge's Heroes",
@@ -565,6 +607,52 @@
     "mods": []
   },
   {
+    "id": "metropolis-street-racer-hd-pc-port-by-edremix",
+    "name": "Metropolis Street Racer HD PC Port",
+    "game": "Metropolis Street Racer",
+    "shortName": "Metropolis Street Racer",
+    "platform": "Sega Dreamcast",
+    "aliases": [],
+    "developer": "edremix",
+    "kind": "port",
+    "description": "Metropolis Street Racer ported to run natively on PC from the Dreamcast version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/edremix/Metropolis-Street-Racer-HD-PC-Port-by-edremix",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "MSR-HD-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "metropolisstreetracer-qilinrecomp",
     "name": "MetropolisStreetRacer QilinRecomp",
     "game": "Metropolis Street Racer",
@@ -891,6 +979,52 @@
     "assets": [
       {
         "pattern": "SpaceChannel5-*-Windows-X64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "stillbleed",
+    "name": "STILLBLEED",
+    "game": "Illbleed",
+    "shortName": "Illbleed",
+    "platform": "Sega Dreamcast",
+    "aliases": [],
+    "developer": "Recompost",
+    "kind": "port",
+    "description": "Illbleed ported to run natively on PC from the Dreamcast version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Recompost/STILLBLEED",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "STILLBLEED-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }

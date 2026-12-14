@@ -2787,6 +2787,50 @@
     "mods": []
   },
   {
+    "id": "gauntlet-legends-windows",
+    "name": "Gauntlet Legends Windows",
+    "game": "Gauntlet Legends",
+    "shortName": "Gauntlet Legends",
+    "platform": "Nintendo 64",
+    "aliases": [],
+    "developer": "championofwar",
+    "kind": "port",
+    "description": "Gauntlet Legends ported to run natively on PC from the 64 version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/championofwar/gauntlet-legends-windows",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Gauntlet-Legends-Windows-*x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "gdx-3ds",
     "name": "G-Diffuser 3DS",
     "game": "F-Zero X",
@@ -5392,6 +5436,50 @@
     "mods": []
   },
   {
+    "id": "oot64-ps5",
+    "name": "Ship of Harkinian for PS5",
+    "game": "The Legend of Zelda: Ocarina of Time",
+    "shortName": "The Legend of Zelda: Ocarina of Time",
+    "platform": "Nintendo 64",
+    "aliases": [
+      "The Legend of Zelda: Ocarina of Time (Ship of Harkinian for PS5)"
+    ],
+    "developer": "mshivam019",
+    "kind": "port",
+    "description": "The Legend of Zelda: Ocarina of Time ported to run natively on PC from the 64 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/mshivam019/oot64-ps5",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "soh-ps5-2160p120-camera-controls-*-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "paper-mario-recomp",
     "name": "Paper Mario: Recompiled",
     "game": "Paper Mario",
@@ -7848,6 +7936,92 @@
     "mods": []
   },
   {
+    "id": "superbowling64-decomp",
+    "name": "Superbowling64 Decomp",
+    "game": "Super Bowling 64",
+    "shortName": "Super Bowling 64",
+    "platform": "Nintendo 64",
+    "aliases": [],
+    "developer": "CalenCyr",
+    "kind": "port",
+    "description": "Super Bowling 64 ported to run natively on PC from the 64 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/CalenCyr/superbowling64-decomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "sb64-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "thermik-recomp",
+    "name": "Thermic64 Recompiled",
+    "game": "Pilotwings 64",
+    "shortName": "Pilotwings 64",
+    "platform": "Nintendo 64",
+    "aliases": [
+      "Pilotwings 64 (Thermic64 Recompiled)"
+    ],
+    "developer": "DaReelRigo85",
+    "kind": "port",
+    "description": "Pilotwings 64 ported to run natively on PC from the 64 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/DaReelRigo85/thermik-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "thermic64-recomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "thps1-64recomp",
     "name": "THPS1 64 Recomp",
     "game": "Tony Hawk's Pro Skater",
@@ -9136,6 +9310,54 @@
         "sizeBytes": 33554432
       }
     ],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "xg2-decomp",
+    "name": "SkylineDrop",
+    "game": "Extreme-G: XG2",
+    "shortName": "Extreme-G: XG2",
+    "platform": "Nintendo 64",
+    "aliases": [
+      "XG2: Extreme-G 2"
+    ],
+    "developer": "jrnelluc",
+    "kind": "port",
+    "description": "Extreme-G: XG2 ported to run natively on PC from the 64 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/jrnelluc/xg2-decomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SkylineDrop-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
     "sourceTypes": [],
     "launchArgs": [],
     "sourceFile": "",

@@ -44,6 +44,52 @@
     "mods": []
   },
   {
+    "id": "ariaofsorrow-recomp",
+    "name": "AriaRecomp",
+    "game": "Castlevania: Aria of Sorrow",
+    "shortName": "Castlevania: Aria of Sorrow",
+    "platform": "Nintendo Game Boy Advance",
+    "aliases": [],
+    "developer": "sergiomanzur",
+    "kind": "port",
+    "description": "Castlevania: Aria of Sorrow ported to run natively on PC from the Game Boy Advance version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/sergiomanzur/ariaOfSorrow-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "AriaRecomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "ariaofsorrowrecomp",
     "name": "AriaOfSorrowRecomp",
     "game": "Castlevania: Aria of Sorrow",
@@ -1242,6 +1288,48 @@
     "mods": []
   },
   {
+    "id": "hamtaro-native",
+    "name": "Hamtaro: Ham-Ham Heartbreak PC Port",
+    "game": "Hamtaro: Ham-Ham Heartbreak",
+    "shortName": "Hamtaro: Ham-Ham Heartbreak",
+    "platform": "Nintendo Game Boy Advance",
+    "aliases": [],
+    "developer": "josealmon",
+    "kind": "port",
+    "description": "Hamtaro: Ham-Ham Heartbreak ported to run natively on PC from the Game Boy Advance version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/josealmon/hamtaro-native",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Hamtaro-Ham-Ham-Heartbreak-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "hyperbolic",
     "name": "Hyperbolic",
     "game": "Dragon Ball Z: The Legacy of Goku, Dragon Ball Z: The Legacy of Goku II and Dragon Ball Z: Buu's Fury",
@@ -1358,6 +1446,90 @@
     "assets": [
       {
         "pattern": "KAMO-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "klonoa2dreamchamptournamentrecomp",
+    "name": "Klonoa2DreamChampTournamentRecomp",
+    "game": "Klonoa 2: Dream Champ Tournament",
+    "shortName": "Klonoa 2: Dream Champ Tournament",
+    "platform": "Nintendo Game Boy Advance",
+    "aliases": [],
+    "developer": "Zaxaerith",
+    "kind": "port",
+    "description": "Klonoa 2: Dream Champ Tournament ported to run natively on PC from the Game Boy Advance version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Zaxaerith/Klonoa2DreamChampTournamentRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "klonoa2-dct-setup-pack-v-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "klonoaheroesdensetsunostarmedalrecomp",
+    "name": "KlonoaHeroesDensetsuNoStarMedalRecomp",
+    "game": "Klonoa Heroes: Densetsu no Star Medal",
+    "shortName": "Klonoa Heroes: Densetsu no Star Medal",
+    "platform": "Nintendo Game Boy Advance",
+    "aliases": [],
+    "developer": "Zaxaerith",
+    "kind": "port",
+    "description": "Klonoa Heroes: Densetsu no Star Medal ported to run natively on PC from the Game Boy Advance version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Zaxaerith/KlonoaHeroesDensetsuNoStarMedalRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "klonoa-heroes-setup-pack-v-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -2078,6 +2250,48 @@
     "mods": []
   },
   {
+    "id": "pedestal",
+    "name": "Pedestal",
+    "game": "The Legend of Zelda: Four Swords",
+    "shortName": "The Legend of Zelda: Four Swords",
+    "platform": "Nintendo Game Boy Advance",
+    "aliases": [],
+    "developer": "Jyhsus",
+    "kind": "port",
+    "description": "The Legend of Zelda: Four Swords ported to run natively on PC from the Game Boy Advance version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Jyhsus/Pedestal",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Pedestal-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "pmd-green",
     "name": "Pokémon Mystery Dungeon: Red Rescue Team",
     "game": "Pokémon Mystery Dungeon: Red Rescue Team",
@@ -2192,6 +2406,50 @@
     "assets": [
       {
         "pattern": "pokeemerald-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "pokeemerald-pc",
+    "name": "Pokeemerald Pc",
+    "game": "Pokemon Emerald",
+    "shortName": "Pokemon Emerald",
+    "platform": "Nintendo Game Boy Advance",
+    "aliases": [
+      "Pokemon Emerald (pokeemerald-pc)"
+    ],
+    "developer": "Pokemon-PC",
+    "kind": "port",
+    "description": "Pokemon Emerald ported to run natively on PC from the Game Boy Advance version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Pokemon-PC/pokeemerald-pc",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "pokeemerald-pc-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }

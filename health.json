@@ -79,6 +79,10 @@
     "firstFailed": "2026-12-11T04:27:53.2367072+00:00",
     "lastError": "GitHub repository Onaga00/ProjectStonehenge not found"
   },
+  "rabbitsgone": {
+    "firstFailed": "2026-12-14T03:55:18.8204826+00:00",
+    "lastError": "GitHub repository Zorba01/RabbitsGone not found"
+  },
   "rage-racer-pc": {
     "firstFailed": "2026-12-04T17:10:30.7949497+00:00",
     "lastError": "GitHub repository khasinski/rage-racer-pc not found"
@@ -118,6 +122,10 @@
   "tekken6-recomp": {
     "firstFailed": "2026-12-04T17:10:30.7949497+00:00",
     "lastError": "GitHub repository mahmoud-mess/tekken6-recomp not found"
+  },
+  "ucmr": {
+    "firstFailed": "2026-12-14T03:55:18.8204826+00:00",
+    "lastError": "no release has an asset matching UCMR_windows.zip"
   },
   "vagrant": {
     "firstFailed": "2026-12-06T04:22:37.7878329+00:00",

@@ -20,6 +20,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -29,6 +33,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -43,6 +53,7 @@
     "description": "Hotel Mario recompiled from the Philips CD-i version into a native PC game.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/tools81/hotel-mario-static-recomp",
     "license": "",
     "colors": [],
@@ -52,6 +63,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -61,14 +76,17 @@
       }
     ],
     "roms": [],
-    "mods": [],
     "sourceTypes": [
       ".cue"
     ],
     "launchArgs": [
       "{source}"
     ],
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "hotelmario-decomp",
@@ -91,6 +109,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -100,6 +122,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -116,6 +144,7 @@
     "features": [
       "high-fps"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/tools81/kether-static-recomp",
     "license": "",
     "colors": [],
@@ -125,6 +154,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -134,14 +167,17 @@
       }
     ],
     "roms": [],
-    "mods": [],
     "sourceTypes": [
       ".cue"
     ],
     "launchArgs": [
       "{source}"
     ],
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "laser-lords-static-recomp",
@@ -155,6 +191,7 @@
     "description": "Laser Lords ported to run natively on PC from the Philips CD-i version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/tools81/laser-lords-static-recomp",
     "license": "",
     "colors": [],
@@ -164,6 +201,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -173,14 +214,61 @@
       }
     ],
     "roms": [],
-    "mods": [],
     "sourceTypes": [
       ".cue"
     ],
     "launchArgs": [
       "{source}"
     ],
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "link-faces-of-evil-static-recomp",
+    "name": "Link: The Faces of Evil Static Recomp",
+    "game": "Link: The Faces of Evil",
+    "shortName": "Link: The Faces of Evil",
+    "platform": "Philips CD-i",
+    "aliases": [],
+    "developer": "tools81",
+    "kind": "recomp",
+    "description": "Link: The Faces of Evil recompiled from the Philips CD-i version into a native PC game.",
+    "requirement": "",
+    "features": [
+      "high-fps"
+    ],
+    "repositoryUrl": "https://github.com/tools81/link-faces-of-evil-static-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "LinkFacesOfEvil-v*-portable.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "mutant-rampage-bodyslam-static-recomp",
@@ -196,6 +284,7 @@
     "features": [
       "high-fps"
     ],
+    "verified": true,
     "repositoryUrl": "https://github.com/tools81/mutant-rampage-bodyslam-static-recomp",
     "license": "",
     "colors": [],
@@ -205,6 +294,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -214,14 +307,17 @@
       }
     ],
     "roms": [],
-    "mods": [],
     "sourceTypes": [
       ".cue"
     ],
     "launchArgs": [
       "{source}"
     ],
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "the-apprentice-static-recomp",
@@ -235,6 +331,7 @@
     "description": "The Apprentice ported to run natively on PC from the Philips CD-i version.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/tools81/the-apprentice-static-recomp",
     "license": "",
     "colors": [],
@@ -244,6 +341,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -253,14 +354,17 @@
       }
     ],
     "roms": [],
-    "mods": [],
     "sourceTypes": [
       ".cue"
     ],
     "launchArgs": [
       "{source}"
     ],
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "zelda-adventures-static-recomp",
@@ -274,6 +378,7 @@
     "description": "Zelda's Adventure recompiled from the Philips CD-i version into a native PC game.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/tools81/zelda-adventures-static-recomp",
     "license": "",
     "colors": [],
@@ -283,6 +388,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -292,14 +401,17 @@
       }
     ],
     "roms": [],
-    "mods": [],
     "sourceTypes": [
       ".cue"
     ],
     "launchArgs": [
       "{source}"
     ],
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   },
   {
     "id": "zelda-wand-of-gamelon-static-recomp",
@@ -313,6 +425,7 @@
     "description": "Zelda: The Wand of Gamelon recompiled from the Philips CD-i version into a native PC game.",
     "requirement": "",
     "features": [],
+    "verified": true,
     "repositoryUrl": "https://github.com/tools81/zelda-wand-of-gamelon-static-recomp",
     "license": "",
     "colors": [],
@@ -322,6 +435,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -331,13 +448,16 @@
       }
     ],
     "roms": [],
-    "mods": [],
     "sourceTypes": [
       ".cue"
     ],
     "launchArgs": [
       "{source}"
     ],
-    "verified": true
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
   }
 ]

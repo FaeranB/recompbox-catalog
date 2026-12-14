@@ -263,6 +263,50 @@
     "mods": []
   },
   {
+    "id": "borradorsonicorecomp",
+    "name": "Borradorsonicorecomp",
+    "game": "Sonic Eraser",
+    "shortName": "Sonic Eraser",
+    "platform": "Sega Genesis",
+    "aliases": [
+      "Sonic Eraser (Sonic Eraser Recomp)"
+    ],
+    "developer": "Sonic1908",
+    "kind": "port",
+    "description": "Sonic Eraser ported to run natively on PC from the Genesis version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Sonic1908/Borradorsonicorecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SonicEraser-*-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "busters-hidden-treasure-pc",
     "name": "Busters Hidden Treasure Pc",
     "game": "Tiny Toon Adventures: Buster's Hidden Treasure",
@@ -586,6 +630,50 @@
     "mods": []
   },
   {
+    "id": "golden-axe-recomp-hd",
+    "name": "Golden Axe Recomp HD",
+    "game": "Golden Axe",
+    "shortName": "Golden Axe",
+    "platform": "Sega Genesis",
+    "aliases": [
+      "Golden Axe (Golden Axe Recomp HD)"
+    ],
+    "developer": "TheOmega-hash",
+    "kind": "port",
+    "description": "Golden Axe ported to run natively on PC from the Genesis version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/TheOmega-hash/Golden-Axe_Recomp_HD",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Golden-Axe-Recomp-HD-Windows-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "gunstars",
     "name": "gunstars",
     "game": "Gunstar Heroes",
@@ -712,6 +800,48 @@
         "sizeBytes": 2097152
       }
     ],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "mean-bean-recomp",
+    "name": "Mean Bean Recomp",
+    "game": "Dr. Robotnik's Mean Bean Machine",
+    "shortName": "Dr. Robotnik's Mean Bean Machine",
+    "platform": "Sega Genesis",
+    "aliases": [],
+    "developer": "lilscarecrow",
+    "kind": "port",
+    "description": "Dr. Robotnik's Mean Bean Machine ported to run natively on PC from the Genesis version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/lilscarecrow/mean-bean-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "bean-machine-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
     "sourceTypes": [],
     "launchArgs": [],
     "sourceFile": "",
@@ -913,6 +1043,51 @@
     "mods": []
   },
   {
+    "id": "openstallone",
+    "name": "OpenStallone",
+    "game": "Cliffhanger",
+    "shortName": "Cliffhanger",
+    "platform": "Sega Genesis",
+    "aliases": [],
+    "developer": "johnkeel105",
+    "kind": "port",
+    "description": "Cliffhanger ported to run natively on PC from the Genesis version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/johnkeel105/OpenStallone",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "OpenStallone-*-win-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "paper-boi",
     "name": "Paper Boi",
     "game": "Paperboy",
@@ -999,6 +1174,48 @@
     "mods": []
   },
   {
+    "id": "papriumpc-achievements",
+    "name": "Paprium",
+    "game": "Paprium",
+    "shortName": "Paprium",
+    "platform": "Sega Genesis",
+    "aliases": [],
+    "developer": "Cappuccin0PT",
+    "kind": "port",
+    "description": "Paprium ported to run natively on PC from the Genesis version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Cappuccin0PT/PapriumPC-Achievements",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "PapriumPC-Achievements-BETA-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "phantasystar4rebuild",
     "name": "ps4recomp",
     "game": "Phantasy Star IV",
@@ -1029,6 +1246,52 @@
     "assets": [
       {
         "pattern": "PS4_Recomp_Windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "picapaurecomp",
+    "name": "PicaPauRecomp",
+    "game": "Férias frustradas do Pica-Pau",
+    "shortName": "Férias frustradas do Pica-Pau",
+    "platform": "Sega Genesis",
+    "aliases": [],
+    "developer": "wellingtonraam",
+    "kind": "port",
+    "description": "Férias frustradas do Pica-Pau ported to run natively on PC from the Genesis version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/wellingtonraam/PicaPauRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "PicaPauRecomp-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }

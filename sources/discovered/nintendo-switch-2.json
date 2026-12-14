@@ -258,6 +258,50 @@
     "mods": []
   },
   {
+    "id": "dkb-ps5-recomp",
+    "name": "Dkb Ps5 Recomp",
+    "game": "Donkey Kong Bananza",
+    "shortName": "Donkey Kong Bananza",
+    "platform": "Nintendo Switch 2",
+    "aliases": [
+      "Donkey Kong Bananza (dkb-ps5-recomp)"
+    ],
+    "developer": "Cloudiny",
+    "kind": "port",
+    "description": "Donkey Kong Bananza ported to run natively on PC from the Switch 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Cloudiny/dkb-ps5-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "PS5DkbBuilder-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "donkey-kong-bananza-pc-lowspec",
     "name": "Donkey Kong Bananza Recomp (Low-Spec)",
     "game": "Donkey Kong Bananza",
@@ -376,6 +420,51 @@
     "assets": [
       {
         "pattern": "EmblemWeave-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "fastfusion-recomp",
+    "name": "FAST Fusion Recomp",
+    "game": "Fast Fusion",
+    "shortName": "Fast Fusion",
+    "platform": "Nintendo Switch 2",
+    "aliases": [],
+    "developer": "hcc35980-ai",
+    "kind": "port",
+    "description": "Fast Fusion ported to run natively on PC from the Switch 2 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/hcc35980-ai/FASTFusion-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "FASTFusion-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -944,6 +1033,48 @@
     "assets": [
       {
         "pattern": "MTF-Recomp-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "nx2navi",
+    "name": "NX2navi",
+    "game": "The Legend of Zelda: Ocarina of Time",
+    "shortName": "The Legend of Zelda: Ocarina of Time",
+    "platform": "Nintendo Switch 2",
+    "aliases": [],
+    "developer": "tangerineturtle1",
+    "kind": "port",
+    "description": "The Legend of Zelda: Ocarina of Time ported to run natively on PC from the Switch 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/tangerineturtle1/NX2navi",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "NX2navi-app-*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -1751,6 +1882,48 @@
     "mods": []
   },
   {
+    "id": "xc3-ns2-recomp",
+    "name": "Xc3 Ns2 Recomp",
+    "game": "Xenoblade Chronicles 3: Nintendo Switch 2 Edition",
+    "shortName": "Xenoblade Chronicles 3: Nintendo Switch 2 Edition",
+    "platform": "Nintendo Switch 2",
+    "aliases": [],
+    "developer": "oakosb",
+    "kind": "port",
+    "description": "Xenoblade Chronicles 3: Nintendo Switch 2 Edition ported to run natively on PC from the Switch 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/oakosb/xc3-ns2-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "xc3-ns2-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "xcde-ns2-recomp",
     "name": "Switch 2 Edition",
     "game": "Xenoblade Chronicles: Definitive Edition",
@@ -1781,6 +1954,52 @@
     "assets": [
       {
         "pattern": "n2den-nvnhle-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "yatmb",
+    "name": "SteelTemple YATMB",
+    "game": "Yoshi and the Mysterious Book",
+    "shortName": "Yoshi and the Mysterious Book",
+    "platform": "Nintendo Switch 2",
+    "aliases": [],
+    "developer": "STS78721",
+    "kind": "port",
+    "description": "Yoshi and the Mysterious Book ported to run natively on PC from the Switch 2 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/STS78721/YATMB",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SteelTemple-YATMB-*-Portable-StandAlone.zip",
         "os": "windows",
         "arch": "x64"
       }
