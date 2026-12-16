@@ -2433,7 +2433,7 @@
     "description": "Pokemon Emerald ported to run natively on PC from the Game Boy Advance version.",
     "requirement": "",
     "features": [],
-    "repositoryUrl": "https://github.com/Pokemon-PC/pokeemerald-pc",
+    "repositoryUrl": "https://github.com/Ludoport/pokeemerald-pc",
     "license": "",
     "colors": [],
     "install": "download",

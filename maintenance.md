@@ -1,29 +1,49 @@
 # Catalog upkeep
 
-Written by the catalog job. 3095 ports listed.
+Written by the catalog job. 3094 ports listed.
 
-## Moved (0)
+## Moved (12)
 
-None.
+GitHub reports these repositories moved. The catalog and our source files now use the new address.
 
-## Failing (12)
+- `alien-trilogy-remastered`: Atlantean98/Alien-Trilogy-Remastered → Atlantean98/Alien-Trilogy-Enhanced-Version
+- `holyland`: Voicedrew11/holyland → verdite-project/holyland
+- `pokeblack2-pc`: Pokemon-PC/pokeblack2-pc → Ludoport/pokeblack2-pc
+- `pokecrystal-pc`: Pokemon-PC/pokecrystal-pc → Ludoport/pokecrystal-pc
+- `pokeemerald-pc`: Pokemon-PC/pokeemerald-pc → Ludoport/pokeemerald-pc
+- `pokegold-pc`: Pokemon-PC/pokegold-pc → Ludoport/pokegold-pc
+- `pokeplatinum-pc`: Pokemon-PC/pokeplatinum-pc → Ludoport/pokeplatinum-pc
+- `pokered-pc`: Pokemon-PC/pokered-pc → Ludoport/pokered-pc
+- `pokesilver-pc`: Pokemon-PC/pokesilver-pc → Ludoport/pokesilver-pc
+- `pokeyellow-pc`: Pokemon-PC/pokeyellow-pc → Ludoport/pokeyellow-pc
+- `verdite2`: Voicedrew11/verdite2 → verdite-project/verdite2
+- `verdite3`: Voicedrew11/verdite3 → verdite-project/verdite3
+
+## Failing (19)
 
 Stopped working recently. Still listed as last seen, in case it's temporary.
 
-- `athelas` (sources/discovered/microsoft-xbox.json): GitHub repository Shagg88/Athelas not found. Failing 4 days; still listed, removed after 7.
-- `biohazard-outbreak-pc` (sources/discovered/sony-playstation-2.json): no release has an asset matching Biohazard-Outbreak-*-Windows-x64.zip. Failing 5 days; still listed, removed after 7.
-- `cogbox` (sources/discovered/microsoft-xbox-360.json): GitHub repository Shagg88/COGBox not found. Failing 4 days; still listed, removed after 7.
-- `fukami` (sources/discovered/sony-playstation-2.json): GitHub repository danisandoval/fukami not found. Failing 1 days; still listed, removed after 7.
-- `pong-the-next-level-decomp` (sources/discovered/sony-playstation.json): GitHub repository BrendleFly/Pong-The-Next-Level-Decomp not found. Failing 6 days; still listed, removed after 7.
-- `projectstonehenge` (sources/discovered/sony-playstation-2.json): GitHub repository Onaga00/ProjectStonehenge not found. Failing 3 days; still listed, removed after 7.
-- `rabbitsgone` (sources/discovered/nintendo-wii.json): GitHub repository Zorba01/RabbitsGone not found. Failing 0 days; still listed, removed after 7.
-- `skyroad` (sources/discovered/microsoft-xbox.json): GitHub repository Shagg88/SkyRoad not found. Failing 4 days; still listed, removed after 7.
-- `smashrecomp` (sources/discovered/nintendo-wii-u.json): GitHub repository ShadowHedgehog76/SmashRecomp not found. Failing 3 days; still listed, removed after 7.
-- `supermetroiddecomp` (sources/discovered/super-nintendo-entertainment-system.json): no release has an asset matching SuperMetroid-windows-x64.zip. Failing 3 days; still listed, removed after 7.
-- `ucmr` (sources/discovered/sony-playstation-4.json): no release has an asset matching UCMR_windows.zip. Failing 0 days; still listed, removed after 7.
-- `wwe-smackdown-vs-raw-2007-recomp-rexglue` (sources/discovered/microsoft-xbox-360.json): GitHub repository chowder908/WWE-Smackdown-Vs-Raw-2007-Recomp--REXGLUE- not found. Failing 1 days; still listed, removed after 7.
+- `athelas` (sources/discovered/microsoft-xbox.json): GitHub repository Shagg88/Athelas not found. Failing 5 days; still listed, removed after 7.
+- `bayo2-ps5-recomp` (sources/discovered/nintendo-switch.json): no release has an asset matching PS5Bayo2Builder-*-windows-x64.zip. Failing 0 days; still listed, removed after 7.
+- `bayo3-ps5-recomp` (sources/discovered/nintendo-switch.json): no release has an asset matching PS5Bayo3Builder-*-windows-x64.zip. Failing 0 days; still listed, removed after 7.
+- `biohazard-outbreak-pc` (sources/discovered/sony-playstation-2.json): no release has an asset matching Biohazard-Outbreak-*-Windows-x64.zip. Failing 6 days; still listed, removed after 7.
+- `cogbox` (sources/discovered/microsoft-xbox-360.json): GitHub repository Shagg88/COGBox not found. Failing 5 days; still listed, removed after 7.
+- `doa4-online` (sources/discovered/microsoft-xbox-360.json): no release has an asset matching DOA4-alpha-*-win64.zip. Failing 0 days; still listed, removed after 7.
+- `eow-ps5-recomp` (sources/discovered/nintendo-switch.json): no release has an asset matching PS5EowBuilder-*-windows-x64.zip. Failing 0 days; still listed, removed after 7.
+- `fukami` (sources/discovered/sony-playstation-2.json): GitHub repository danisandoval/fukami not found. Failing 2 days; still listed, removed after 7.
+- `monster-madness-revenge-of-suburbia` (sources/discovered/microsoft-xbox-360.json): GitHub repository MaxDeadBear/Monster-Madness-revenge-of-suburbia not found. Failing 0 days; still listed, removed after 7.
+- `naughtybear-restuff-rexglue-ostentation` (sources/discovered/microsoft-xbox-360.json): GitHub repository MaxDeadBear/NaughtyBear_ReStuff_rexglue-ostentation not found. Failing 0 days; still listed, removed after 7.
+- `projectstonehenge` (sources/discovered/sony-playstation-2.json): GitHub repository Onaga00/ProjectStonehenge not found. Failing 4 days; still listed, removed after 7.
+- `rabbitsgone` (sources/discovered/nintendo-wii.json): GitHub repository Zorba01/RabbitsGone not found. Failing 2 days; still listed, removed after 7.
+- `re-cherry` (sources/discovered/microsoft-xbox-360.json): GitHub repository MaxDeadBear/Re-Cherry not found. Failing 0 days; still listed, removed after 7.
+- `skyroad` (sources/discovered/microsoft-xbox.json): GitHub repository Shagg88/SkyRoad not found. Failing 5 days; still listed, removed after 7.
+- `smashrecomp` (sources/discovered/nintendo-wii-u.json): GitHub repository ShadowHedgehog76/SmashRecomp not found. Failing 4 days; still listed, removed after 7.
+- `supermetroiddecomp` (sources/discovered/super-nintendo-entertainment-system.json): no release has an asset matching SuperMetroid-windows-x64.zip. Failing 4 days; still listed, removed after 7.
+- `totk-ps5-recomp` (sources/discovered/nintendo-switch.json): no release has an asset matching PS5TotkBuilder-*-windows-x64.zip. Failing 0 days; still listed, removed after 7.
+- `ucmr` (sources/discovered/sony-playstation-4.json): no release has an asset matching UCMR_windows.zip. Failing 2 days; still listed, removed after 7.
+- `wwe-smackdown-vs-raw-2007-recomp-rexglue` (sources/discovered/microsoft-xbox-360.json): GitHub repository chowder908/WWE-Smackdown-Vs-Raw-2007-Recomp--REXGLUE- not found. Failing 2 days; still listed, removed after 7.
 
-## Removed (23)
+## Removed (24)
 
 Stopped working for too long and left out of the catalog. Their entries stay, so they return once they work again.
 
@@ -41,6 +61,7 @@ Stopped working for too long and left out of the catalog. Their entries stay, so
 - `mk-3d-rollback` (sources/discovered/microsoft-xbox.json): no release has an asset matching MK3D-Online-*-windows.zip. Failing since 2026-12-06; comes back on its own once it works.
 - `pcesplatterhouse-recomp` (sources/discovered/nec-turbografx-16.json): GitHub repository ijezabella/pcesplatterhouse-recomp not found. Failing since 2026-12-04; comes back on its own once it works.
 - `perfect-dark-2` (sources/discovered/nintendo-64.json): GitHub repository MikeHazeJr/perfect-dark-2 not found. Failing since 2026-12-02; comes back on its own once it works.
+- `pong-the-next-level-decomp` (sources/discovered/sony-playstation.json): GitHub repository BrendleFly/Pong-The-Next-Level-Decomp not found. Failing since 2026-12-08; comes back on its own once it works.
 - `rage-racer-pc` (sources/discovered/sony-playstation.json): GitHub repository khasinski/rage-racer-pc not found. Failing since 2026-12-04; comes back on its own once it works.
 - `ridge-racer-type-4-pc` (sources/discovered/sony-playstation.json): GitHub repository khasinski/ridge-racer-type-4-pc not found. Failing since 2026-12-04; comes back on its own once it works.
 - `s1forever` (sources/discovered/sega-genesis.json): GitHub repository ElspethThePict/S1Forever not found. Failing since 2026-12-04; comes back on its own once it works.
