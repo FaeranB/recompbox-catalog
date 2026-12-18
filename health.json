@@ -55,6 +55,10 @@
     "firstFailed": "2026-12-04T17:10:30.7949497+00:00",
     "lastError": "GitHub repository Dipshet/GracemeriaRecomp not found"
   },
+  "hp-ps-xbox-recomp": {
+    "firstFailed": "2026-12-18T04:22:00.0431528+00:00",
+    "lastError": "no release has an asset matching hpps_v*_windows.zip"
+  },
   "jojo-eoh-pc-poc": {
     "firstFailed": "2026-12-05T04:22:45.4178258+00:00",
     "lastError": "GitHub repository Mevlock/jojo-eoh-pc-poc not found"
@@ -86,6 +90,10 @@
   "naughtybear-restuff-rexglue-ostentation": {
     "firstFailed": "2026-12-16T04:21:46.2076227+00:00",
     "lastError": "GitHub repository MaxDeadBear/NaughtyBear_ReStuff_rexglue-ostentation not found"
+  },
+  "ooa-godot": {
+    "firstFailed": "2026-12-18T04:22:00.0431528+00:00",
+    "lastError": "no release has an asset matching oracle-of-ages-*-windows-x64.zip"
   },
   "pcesplatterhouse-recomp": {
     "firstFailed": "2026-12-04T17:10:30.7949497+00:00",
