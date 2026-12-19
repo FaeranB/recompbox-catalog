@@ -3,6 +3,10 @@
     "firstFailed": "2026-12-06T04:22:37.7878329+00:00",
     "lastError": "GitHub repository PlasticCog/720_Degrees-PC_Port not found"
   },
+  "a3mx": {
+    "firstFailed": "2026-12-19T04:21:02.2322003+00:00",
+    "lastError": "GitHub repository theweathervane/a3mx not found"
+  },
   "adam": {
     "firstFailed": "2026-11-26T04:24:11.9939482+00:00",
     "lastError": "GitHub repository evaa-01/adam not found"
@@ -90,10 +94,6 @@
   "naughtybear-restuff-rexglue-ostentation": {
     "firstFailed": "2026-12-16T04:21:46.2076227+00:00",
     "lastError": "GitHub repository MaxDeadBear/NaughtyBear_ReStuff_rexglue-ostentation not found"
-  },
-  "ooa-godot": {
-    "firstFailed": "2026-12-18T04:22:00.0431528+00:00",
-    "lastError": "no release has an asset matching oracle-of-ages-*-windows-x64.zip"
   },
   "pcesplatterhouse-recomp": {
     "firstFailed": "2026-12-04T17:10:30.7949497+00:00",

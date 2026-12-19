@@ -1104,7 +1104,7 @@
     "description": "Fire Emblem Engage ported to run natively on PC from the Switch version.",
     "requirement": "",
     "features": [],
-    "repositoryUrl": "https://github.com/imalti0r/engage-pc-recomp",
+    "repositoryUrl": "https://github.com/imalti0r/Rengage",
     "license": "",
     "colors": [],
     "install": "download",
@@ -5659,7 +5659,7 @@
     "features": [
       "mods"
     ],
-    "repositoryUrl": "https://github.com/imalti0r/uo-pc-recomp",
+    "repositoryUrl": "https://github.com/imalti0r/ReunicornOverlord",
     "license": "",
     "colors": [],
     "install": "download",
