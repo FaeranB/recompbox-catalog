@@ -561,6 +561,52 @@
     "mods": []
   },
   {
+    "id": "dw4-pc",
+    "name": "Digimon World 4 PC",
+    "game": "Digimon World 4",
+    "shortName": "Digimon World 4",
+    "platform": "Nintendo GameCube",
+    "aliases": [],
+    "developer": "Dekirai",
+    "kind": "port",
+    "description": "Digimon World 4 ported to run natively on PC from the GameCube version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Dekirai/DW4_PC",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "DW4_PC-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "eternaldarknessboundsouls",
     "name": "EternalDarknessBoundSouls",
     "game": "Eternal Darkness: Sanity's Requiem",
@@ -2457,6 +2503,50 @@
     "mods": []
   },
   {
+    "id": "project-zero",
+    "name": "Project Zero",
+    "game": "F-Zero GX",
+    "shortName": "F-Zero GX",
+    "platform": "Nintendo GameCube",
+    "aliases": [
+      "F-Zero GX (Project Zero)"
+    ],
+    "developer": "FZGX-Project",
+    "kind": "port",
+    "description": "F-Zero GX ported to run natively on PC from the GameCube version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/FZGX-Project/Project-Zero",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ProjectZero-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "projectmysterymachine",
     "name": "Project: Mystery Machine",
     "game": "Scooby-Doo! Night of 100 Frights",
@@ -2807,6 +2897,50 @@
     "mods": []
   },
   {
+    "id": "ronin-iv",
+    "name": "Ronin IV",
+    "game": "Naruto: Gekitou Ninja Taisen! 4",
+    "shortName": "Naruto: Gekitou Ninja Taisen! 4",
+    "platform": "Nintendo GameCube",
+    "aliases": [
+      "Naruto: Gekitou Ninja Taisen! 4 (Ronin IV)"
+    ],
+    "developer": "reikoayanami",
+    "kind": "port",
+    "description": "Naruto: Gekitou Ninja Taisen! 4 ported to run natively on PC from the GameCube version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/reikoayanami/Ronin-IV",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ronin-iv-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "rpbb-static-recomp",
     "name": "Rocket Power Beach Bandits Static Recomp",
     "game": "Rocket Power: Beach Bandits",
@@ -2980,6 +3114,52 @@
     "mods": []
   },
   {
+    "id": "shrek-smash-n-crash-recomp",
+    "name": "Shrek Smash n' Crash Racing Recomp",
+    "game": "Shrek Smash n' Crash Racing",
+    "shortName": "Shrek Smash n' Crash Racing",
+    "platform": "Nintendo GameCube",
+    "aliases": [],
+    "developer": "steezyscout",
+    "kind": "port",
+    "description": "Shrek Smash n' Crash Racing ported to run natively on PC from the GameCube version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/steezyscout/Shrek-Smash-n-crash-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ShrekSnC_Patcher.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "silly-reencounter",
     "name": "Silly ReEncounter",
     "game": "Serious Sam: The Next Encounter",
@@ -3013,6 +3193,52 @@
     "assets": [
       {
         "pattern": "SillyReEncounter-Public.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "skies-eternal",
+    "name": "Skies of Arcadia Eternal",
+    "game": "Skies of Arcadia Legends",
+    "shortName": "Skies of Arcadia Legends",
+    "platform": "Nintendo GameCube",
+    "aliases": [],
+    "developer": "itsendymion",
+    "kind": "port",
+    "description": "Skies of Arcadia Legends ported to run natively on PC from the GameCube version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/itsendymion/skies-eternal",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "skies-eternal-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -3230,6 +3456,48 @@
     "assets": [
       {
         "pattern": "SA2BRecompiled-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "sonic-cd-decompilation",
+    "name": "Sonic CD Decompilation",
+    "game": "Sonic Gems Collection",
+    "shortName": "Sonic Gems Collection",
+    "platform": "Nintendo GameCube",
+    "aliases": [],
+    "developer": "Clownacy",
+    "kind": "port",
+    "description": "Sonic Gems Collection ported to run natively on PC from the GameCube version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Clownacy/Sonic-CD-Decompilation",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "sonic-cd-decompilation-port-*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -3916,6 +4184,50 @@
     "assets": [
       {
         "pattern": "WMXIX-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "wotw-pc-port",
+    "name": "PC recompilation",
+    "game": "Tom and Jerry in War of the Whiskers",
+    "shortName": "Tom and Jerry in War of the Whiskers",
+    "platform": "Nintendo GameCube",
+    "aliases": [
+      "Tom and Jerry in War of the Whiskers (PC recompilation)"
+    ],
+    "developer": "Ricky69Gameplays69Caballo",
+    "kind": "port",
+    "description": "Tom and Jerry in War of the Whiskers ported to run natively on PC from the GameCube version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Ricky69Gameplays69Caballo/wotw-pc-port",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "wotw-pc-port-*.zip",
         "os": "windows",
         "arch": "x64"
       }

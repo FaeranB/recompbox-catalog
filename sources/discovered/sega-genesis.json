@@ -44,6 +44,50 @@
     "mods": []
   },
   {
+    "id": "advanced-daisenryaku-recomp-zhtw",
+    "name": "Traditional Chinese recomp",
+    "game": "Advanced Daisenryaku: Deutsch Dengeki Sakusen",
+    "shortName": "Advanced Daisenryaku: Deutsch Dengeki Sakusen",
+    "platform": "Sega Genesis",
+    "aliases": [
+      "Advanced Daisenryaku: Deutsch Dengeki Sakusen (Traditional Chinese recomp)"
+    ],
+    "developer": "RubberSoul1126",
+    "kind": "port",
+    "description": "Advanced Daisenryaku: Deutsch Dengeki Sakusen ported to run natively on PC from the Genesis version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/RubberSoul1126/advanced-daisenryaku-recomp-zhtw",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "AdvancedDaisenryaku-ZHTW-*-Windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "alien-storm-decomp",
     "name": "Alien Storm",
     "game": "Alien Storm",
@@ -403,6 +447,95 @@
     "launchArgs": [
       "{rom}"
     ],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "comix-sharp",
+    "name": "Comix Sharp",
+    "game": "Comix Zone",
+    "shortName": "Comix Zone",
+    "platform": "Sega Genesis",
+    "aliases": [],
+    "developer": "Vetao22",
+    "kind": "port",
+    "description": "Comix Zone ported to run natively on PC from the Genesis version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Vetao22/Comix-Sharp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ComixSharp.*.Windows.x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "crusader-of-centy-recomp",
+    "name": "Crusader of Centy Recomp",
+    "game": "Crusader of Centy",
+    "shortName": "Crusader of Centy",
+    "platform": "Sega Genesis",
+    "aliases": [],
+    "developer": "OriginalSwayze",
+    "kind": "port",
+    "description": "Crusader of Centy ported to run natively on PC from the Genesis version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/OriginalSwayze/crusader-of-centy-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Crusader-of-Centy-Recomp-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
     "sourceFile": "",
     "parentSet": "",
     "tools": [],
@@ -1871,6 +2004,50 @@
     "assets": [
       {
         "pattern": "Sonic3KRecomp-windows-x64-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "sonicslopball-genesis",
+    "name": "SonicSlopball Genesis",
+    "game": "Sonic Spinball",
+    "shortName": "Sonic Spinball",
+    "platform": "Sega Genesis",
+    "aliases": [
+      "Sonic Spinball (SonicSlopball-Genesis-)"
+    ],
+    "developer": "SanicSlopball",
+    "kind": "port",
+    "description": "Sonic Spinball ported to run natively on PC from the Genesis version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/SanicSlopball/SonicSlopball-Genesis-",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SonicSpinball-Widescreen-win64.zip",
         "os": "windows",
         "arch": "x64"
       }

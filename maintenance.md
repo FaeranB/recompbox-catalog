@@ -1,35 +1,32 @@
 # Catalog upkeep
 
-Written by the catalog job. 3087 ports listed.
+Written by the catalog job. 3398 ports listed.
 
-## Moved (3)
+## Moved (1)
 
 GitHub reports these repositories moved. The catalog and our source files now use the new address.
 
-- `haloce-decompremix-vr-pc-android`: moistman42069/HaloCE-DecompRemix-VR-PC-Android → MeWhenINameMyself/HaloCE-DecompRemix-VR-PC-Android
-- `jakanddaxter-quest-vr`: moistman42069/JakAndDaxter-Quest-VR → MeWhenINameMyself/JakAndDaxter-Quest-VR
-- `ratchetandclank-quest-vr`: moistman42069/RatchetAndClank-Quest-VR → MeWhenINameMyself/RatchetAndClank-Quest-VR
+- `ntrnative`: somefosterkid/ntrnative → somefosterkid/Nitro-Native
 
-## Failing (14)
+## Failing (13)
 
 Stopped working recently. Still listed as last seen, in case it's temporary.
 
 - `a3mx` (sources/discovered/sony-psp.json): GitHub repository theweathervane/a3mx not found. Failing 1 days; still listed, removed after 7.
-- `bayo2-ps5-recomp` (sources/discovered/nintendo-switch.json): no release has an asset matching PS5Bayo2Builder-*-windows-x64.zip. Failing 3 days; still listed, removed after 7.
-- `bayo3-ps5-recomp` (sources/discovered/nintendo-switch.json): no release has an asset matching PS5Bayo3Builder-*-windows-x64.zip. Failing 3 days; still listed, removed after 7.
-- `doa4-online` (sources/discovered/microsoft-xbox-360.json): no release has an asset matching DOA4-alpha-*-win64.zip. Failing 3 days; still listed, removed after 7.
-- `eow-ps5-recomp` (sources/discovered/nintendo-switch.json): no release has an asset matching PS5EowBuilder-*-windows-x64.zip. Failing 3 days; still listed, removed after 7.
-- `fukami` (sources/discovered/sony-playstation-2.json): GitHub repository danisandoval/fukami not found. Failing 6 days; still listed, removed after 7.
-- `hp-ps-xbox-recomp` (sources/discovered/microsoft-xbox.json): no release has an asset matching hpps_v*_windows.zip. Failing 1 days; still listed, removed after 7.
-- `monster-madness-revenge-of-suburbia` (sources/discovered/microsoft-xbox-360.json): GitHub repository MaxDeadBear/Monster-Madness-revenge-of-suburbia not found. Failing 3 days; still listed, removed after 7.
-- `naughtybear-restuff-rexglue-ostentation` (sources/discovered/microsoft-xbox-360.json): GitHub repository MaxDeadBear/NaughtyBear_ReStuff_rexglue-ostentation not found. Failing 3 days; still listed, removed after 7.
+- `bayo2-ps5-recomp` (sources/discovered/nintendo-switch.json): no release has an asset matching PS5Bayo2Builder-*-windows-x64.zip. Failing 4 days; still listed, removed after 7.
+- `bayo3-ps5-recomp` (sources/discovered/nintendo-switch.json): no release has an asset matching PS5Bayo3Builder-*-windows-x64.zip. Failing 4 days; still listed, removed after 7.
+- `doa4-online` (sources/discovered/microsoft-xbox-360.json): no release has an asset matching DOA4-alpha-*-win64.zip. Failing 4 days; still listed, removed after 7.
+- `eow-ps5-recomp` (sources/discovered/nintendo-switch.json): no release has an asset matching PS5EowBuilder-*-windows-x64.zip. Failing 4 days; still listed, removed after 7.
+- `hp-ps-xbox-recomp` (sources/discovered/microsoft-xbox.json): no release has an asset matching hpps_v*_windows.zip. Failing 2 days; still listed, removed after 7.
+- `monster-madness-revenge-of-suburbia` (sources/discovered/microsoft-xbox-360.json): GitHub repository MaxDeadBear/Monster-Madness-revenge-of-suburbia not found. Failing 4 days; still listed, removed after 7.
+- `naughtybear-restuff-rexglue-ostentation` (sources/discovered/microsoft-xbox-360.json): GitHub repository MaxDeadBear/NaughtyBear_ReStuff_rexglue-ostentation not found. Failing 4 days; still listed, removed after 7.
 - `rabbitsgone` (sources/discovered/nintendo-wii.json): GitHub repository Zorba01/RabbitsGone not found. Failing 6 days; still listed, removed after 7.
-- `re-cherry` (sources/discovered/microsoft-xbox-360.json): GitHub repository MaxDeadBear/Re-Cherry not found. Failing 3 days; still listed, removed after 7.
-- `totk-ps5-recomp` (sources/discovered/nintendo-switch.json): no release has an asset matching PS5TotkBuilder-*-windows-x64.zip. Failing 3 days; still listed, removed after 7.
+- `re-cherry` (sources/discovered/microsoft-xbox-360.json): GitHub repository MaxDeadBear/Re-Cherry not found. Failing 4 days; still listed, removed after 7.
+- `totk-ps5-recomp` (sources/discovered/nintendo-switch.json): no release has an asset matching PS5TotkBuilder-*-windows-x64.zip. Failing 4 days; still listed, removed after 7.
 - `ucmr` (sources/discovered/sony-playstation-4.json): no release has an asset matching UCMR_windows.zip. Failing 6 days; still listed, removed after 7.
-- `wwe-smackdown-vs-raw-2007-recomp-rexglue` (sources/discovered/microsoft-xbox-360.json): GitHub repository chowder908/WWE-Smackdown-Vs-Raw-2007-Recomp--REXGLUE- not found. Failing 6 days; still listed, removed after 7.
+- `xsg-i-decomp` (sources/discovered/sony-playstation-2.json): GitHub repository designgears/xsg-i-decomp not found. Failing 0 days; still listed, removed after 7.
 
-## Removed (31)
+## Removed (33)
 
 Stopped working for too long and left out of the catalog. Their entries stay, so they return once they work again.
 
@@ -41,6 +38,7 @@ Stopped working for too long and left out of the catalog. Their entries stay, so
 - `dkcr-recomp` (sources/discovered/nintendo-switch.json): GitHub repository williamlavant7-dev/DKCR-Recomp not found. Failing since 2026-11-30; comes back on its own once it works.
 - `eragon-ps2-recomp` (sources/discovered/sony-playstation-2.json): no release has an asset matching Eragon-windows.zip. Failing since 2026-12-06; comes back on its own once it works.
 - `extinction` (sources/discovered/microsoft-xbox.json): GitHub repository StarlingK/extinction not found. Failing since 2026-12-03; comes back on its own once it works.
+- `fukami` (sources/discovered/sony-playstation-2.json): GitHub repository danisandoval/fukami not found. Failing since 2026-12-13; comes back on its own once it works.
 - `gracemeriarecomp` (sources/discovered/microsoft-xbox-360.json): GitHub repository Dipshet/GracemeriaRecomp not found. Failing since 2026-12-04; comes back on its own once it works.
 - `jojo-eoh-pc-poc` (sources/discovered/sony-playstation-4.json): GitHub repository Mevlock/jojo-eoh-pc-poc not found. Failing since 2026-12-05; comes back on its own once it works.
 - `mad-riders-recomp` (sources/discovered/microsoft-xbox-360.json): GitHub repository Gandalf4212/mad-riders-recomp not found. Failing since 2026-11-27; comes back on its own once it works.
@@ -63,10 +61,12 @@ Stopped working for too long and left out of the catalog. Their entries stay, so
 - `tekken6-native-online` (sources/discovered/microsoft-xbox-360.json): GitHub repository Ekspym/Tekken6-native-online not found. Failing since 2026-12-04; comes back on its own once it works.
 - `tekken6-recomp` (sources/discovered/microsoft-xbox-360.json): GitHub repository mahmoud-mess/tekken6-recomp not found. Failing since 2026-12-04; comes back on its own once it works.
 - `vagrant` (sources/discovered/sony-playstation.json): no release has an asset matching ProjectVagrant-*-windows-x64.zip. Failing since 2026-12-06; comes back on its own once it works.
+- `wwe-smackdown-vs-raw-2007-recomp-rexglue` (sources/discovered/microsoft-xbox-360.json): GitHub repository chowder908/WWE-Smackdown-Vs-Raw-2007-Recomp--REXGLUE- not found. Failing since 2026-12-13; comes back on its own once it works.
 - `zuma-recomp` (sources/discovered/microsoft-xbox-360.json): GitHub repository springah/zuma_recomp not found. Failing since 2026-11-29; comes back on its own once it works.
 
-## Rejected (1)
+## Rejected (2)
 
 Entries that never made it in. Fix or delete them.
 
 - `mlbts-native` (sources/discovered/nintendo-switch.json): duplicate of `fastball`
+- `ntrnative` (sources/discovered/nintendo-ds.json): duplicate of `nitro-native`

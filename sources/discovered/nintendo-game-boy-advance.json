@@ -2813,6 +2813,50 @@
     "mods": []
   },
   {
+    "id": "sonicadvtrilogysuper",
+    "name": "SonicAdvTrilogySuper",
+    "game": "Sonic Advance Trilogy",
+    "shortName": "Sonic Advance Trilogy",
+    "platform": "Nintendo Game Boy Advance",
+    "aliases": [
+      "Sonic Advance Trilogy (Super Widescreen Edition)"
+    ],
+    "developer": "SanicSlopball",
+    "kind": "port",
+    "description": "Sonic Advance Trilogy ported to run natively on PC from the Game Boy Advance version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/SanicSlopball/SonicAdvTrilogySuper",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SonicAdvanceTrilogyWide_win_v58.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "ss-advance-decomp",
     "name": "Ss Advance Decomp",
     "game": "Serious Sam Advance",
@@ -3120,6 +3164,50 @@
     "mods": []
   },
   {
+    "id": "thesims-bustinagain",
+    "name": "Bustin' Again",
+    "game": "The Sims: Bustin' Out",
+    "shortName": "The Sims: Bustin' Out",
+    "platform": "Nintendo Game Boy Advance",
+    "aliases": [
+      "The Sims: Bustin' Out (Bustin' Again)"
+    ],
+    "developer": "Knakvocht",
+    "kind": "port",
+    "description": "The Sims: Bustin' Out ported to run natively on PC from the Game Boy Advance version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Knakvocht/TheSims-BustinAgain",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "TheSimsBustinAgain-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "third-age-pc-recomp",
     "name": "Third Age Pc Recomp",
     "game": "The Lord of the Rings: The Third Age",
@@ -3257,6 +3345,50 @@
     "launchArgs": [
       "{rom}"
     ],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "vrallyr3comp",
+    "name": "VRallyR3comp",
+    "game": "V-Rally 3",
+    "shortName": "V-Rally 3",
+    "platform": "Nintendo Game Boy Advance",
+    "aliases": [
+      "V-Rally 3 (VRally3Recomp)"
+    ],
+    "developer": "Ivanprestef2",
+    "kind": "port",
+    "description": "V-Rally 3 ported to run natively on PC from the Game Boy Advance version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Ivanprestef2/VRallyR3comp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "VRally3Recomp-Windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
     "sourceFile": "",
     "parentSet": "",
     "tools": [],

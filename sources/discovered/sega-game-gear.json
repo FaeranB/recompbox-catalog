@@ -1,5 +1,49 @@
 [
   {
+    "id": "skypatrolwide",
+    "name": "SkyPatrolWide",
+    "game": "Tails' Sky Patrol",
+    "shortName": "Tails' Sky Patrol",
+    "platform": "Sega Game Gear",
+    "aliases": [
+      "Tails' Sky Patrol (SkyPatrolWide)"
+    ],
+    "developer": "SanicSlopball",
+    "kind": "port",
+    "description": "Tails' Sky Patrol ported to run natively on PC from the Game Gear version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/SanicSlopball/SkyPatrolWide",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "TailsSkyPatrol-Widescreen-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "sonicblastggrecomp",
     "name": "Sonic Blast",
     "game": "Sonic Blast",
@@ -20,6 +64,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -29,6 +77,100 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "sonicblastwide",
+    "name": "SonicBlastWide",
+    "game": "Sonic Blast",
+    "shortName": "Sonic Blast",
+    "platform": "Sega Game Gear",
+    "aliases": [
+      "Sonic Blast (SonicBlastWide)"
+    ],
+    "developer": "SanicSlopball",
+    "kind": "port",
+    "description": "Sonic Blast ported to run natively on PC from the Game Gear version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/SanicSlopball/SonicBlastWide",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SonicBlast-Widescreen-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "soniclabyrinthwide",
+    "name": "SonicLabyrinthWide",
+    "game": "Sonic Labyrinth",
+    "shortName": "Sonic Labyrinth",
+    "platform": "Sega Game Gear",
+    "aliases": [
+      "Sonic Labyrinth (SonicLabyrinthWide)"
+    ],
+    "developer": "SanicSlopball",
+    "kind": "port",
+    "description": "Sonic Labyrinth ported to run natively on PC from the Game Gear version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/SanicSlopball/SonicLabyrinthWide",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SonicLabyrinth-Widescreen-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   },
   {
@@ -52,6 +194,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -61,6 +207,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   }
 ]

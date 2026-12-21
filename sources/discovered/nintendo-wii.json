@@ -44,6 +44,50 @@
     "mods": []
   },
   {
+    "id": "animal-parade-remarched",
+    "name": "Animal Parade Remarched",
+    "game": "Harvest Moon: Animal Parade",
+    "shortName": "Harvest Moon: Animal Parade",
+    "platform": "Nintendo Wii",
+    "aliases": [
+      "Harvest Moon: Animal Parade (Animal Parade Remarched)"
+    ],
+    "developer": "appectedies",
+    "kind": "port",
+    "description": "Harvest Moon: Animal Parade ported to run natively on PC from the Wii version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/appectedies/animal-parade-remarched",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "AnimalParadeRemarched-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "blackknightrecomp",
     "name": "BlackKnightRecomp",
     "game": "Sonic and the Black Knight",
@@ -521,6 +565,94 @@
     "mods": []
   },
   {
+    "id": "faceship",
+    "name": "Faceship",
+    "game": "Super Mario Galaxy 2",
+    "shortName": "Super Mario Galaxy 2",
+    "platform": "Nintendo Wii",
+    "aliases": [],
+    "developer": "meandmydawgcoco-collab",
+    "kind": "port",
+    "description": "Super Mario Galaxy 2 ported to run natively on PC from the Wii version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/meandmydawgcoco-collab/Faceship",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Faceship.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "ff4tay-recomp",
+    "name": "Final Fantasy IV: The After Years",
+    "game": "Final Fantasy IV: The After Years",
+    "shortName": "Final Fantasy IV: The After Years",
+    "platform": "Nintendo Wii",
+    "aliases": [
+      "Final Fantasy IV: The After Years (FF4 TAY PC)"
+    ],
+    "developer": "ff4tay-pixel",
+    "kind": "recomp",
+    "description": "Final Fantasy IV: The After Years recompiled from the Wii version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/ff4tay-pixel/ff4tay-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "FF4-The-After-Years-PC.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "geometry-wars-wii-recomp",
     "name": "Geometry Wars Wii Recomp",
     "game": "Geometry Wars: Galaxies",
@@ -907,6 +1039,48 @@
     "mods": []
   },
   {
+    "id": "lightsaber-duels-pc-port",
+    "name": "Lightsaber Duels PC Port",
+    "game": "Star Wars: The Clone Wars - Lightsaber Duels",
+    "shortName": "Star Wars: The Clone Wars - Lightsaber Duels",
+    "platform": "Nintendo Wii",
+    "aliases": [],
+    "developer": "philippberk3l-ops",
+    "kind": "port",
+    "description": "Star Wars: The Clone Wars - Lightsaber Duels ported to run natively on PC from the Wii version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/philippberk3l-ops/lightsaber-duels-pc-port",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Lightsaber-Duels-PC-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "lost-in-shadow-recomp",
     "name": "Lost In Shadow Recomp",
     "game": "Lost in Shadow",
@@ -1107,6 +1281,48 @@
     "assets": [
       {
         "pattern": "MKW-3DS-Builder-*-Windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "mkwiirecomp",
+    "name": "MKWiiRecomp",
+    "game": "Mario Kart Wii",
+    "shortName": "Mario Kart Wii",
+    "platform": "Nintendo Wii",
+    "aliases": [],
+    "developer": "nhawkp",
+    "kind": "port",
+    "description": "Mario Kart Wii ported to run natively on PC from the Wii version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/nhawkp/MKWiiRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "MKWiiRecomp-win-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -1542,6 +1758,52 @@
     "assets": [
       {
         "pattern": "Windows-OceanTriRecomp.*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "opuc-1-2-recomp",
+    "name": "OPUC 1+2 Recomp",
+    "game": "One Piece Unlimited Cruise 1: The Treasure Beneath the Waves",
+    "shortName": "One Piece Unlimited Cruise 1: The Treasure Beneath the Waves",
+    "platform": "Nintendo Wii",
+    "aliases": [],
+    "developer": "DoriftoSan",
+    "kind": "port",
+    "description": "One Piece Unlimited Cruise 1: The Treasure Beneath the Waves ported to run natively on PC from the Wii version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/DoriftoSan/OPUC_1-2_Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "OPUC-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -2915,6 +3177,48 @@
     "mods": []
   },
   {
+    "id": "tangerineturtle1-faceship",
+    "name": "Starship",
+    "game": "Super Mario Galaxy 2",
+    "shortName": "Super Mario Galaxy 2",
+    "platform": "Nintendo Wii",
+    "aliases": [],
+    "developer": "tangerineturtle1",
+    "kind": "port",
+    "description": "Super Mario Galaxy 2 ported to run natively on PC from the Wii version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/tangerineturtle1/Faceship",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "FaceShip-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "tanksrebirth",
     "name": "Tanks Rebirth",
     "game": "Tanks Rebirth",
@@ -2999,6 +3303,94 @@
     "mods": []
   },
   {
+    "id": "tfu2-wii-pc-port",
+    "name": "TFU2 Wii PC Port",
+    "game": "Star Wars: The Force Unleashed II",
+    "shortName": "Star Wars: The Force Unleashed II",
+    "platform": "Nintendo Wii",
+    "aliases": [
+      "Star Wars: The Force Unleashed II (TFU2 Wii PC Port)"
+    ],
+    "developer": "philippberk3l-ops",
+    "kind": "port",
+    "description": "Star Wars: The Force Unleashed II ported to run natively on PC from the Wii version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/philippberk3l-ops/tfu2-wii-pc-port",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "TFU2-Wii-PC-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "the-last-story-recomp",
+    "name": "The Last Story Recomp",
+    "game": "The Last Story",
+    "shortName": "The Last Story",
+    "platform": "Nintendo Wii",
+    "aliases": [],
+    "developer": "mjuarbe23",
+    "kind": "port",
+    "description": "The Last Story ported to run natively on PC from the Wii version.",
+    "requirement": "",
+    "features": [
+      "high-fps"
+    ],
+    "repositoryUrl": "https://github.com/mjuarbe23/The-Last-Story-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "TLS_*_Extracted_Folder_Setup.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "traumacentersorecomp",
     "name": "Trauma Center Second Recompinion",
     "game": "Trauma Center: Second Opinion",
@@ -3029,6 +3421,50 @@
     "assets": [
       {
         "pattern": "TraumaCenterSO-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "tsgog-pc",
+    "name": "TSGOG PC",
+    "game": "The Simpsons Game",
+    "shortName": "The Simpsons Game",
+    "platform": "Nintendo Wii",
+    "aliases": [
+      "The Simpsons Game (TSGOG PC)"
+    ],
+    "developer": "NoiserMars",
+    "kind": "port",
+    "description": "The Simpsons Game ported to run natively on PC from the Wii version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/NoiserMars/TSGOG-PC",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "TSGOG-PC-Beta2-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -3088,6 +3524,51 @@
     "mods": []
   },
   {
+    "id": "wiifit-qilinrecomp",
+    "name": "WiiFit QilinRecomp",
+    "game": "WiiFit QilinRecomp",
+    "shortName": "WiiFit QilinRecomp",
+    "platform": "Nintendo Wii",
+    "aliases": [],
+    "developer": "Qilin1066",
+    "kind": "port",
+    "description": "WiiFit QilinRecomp ported to run natively on PC from the Wii version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Qilin1066/WiiFit--QilinRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "WiiFit--QilinRecomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "wiindowsplay",
     "name": "WiindowsPlay",
     "game": "Wii Play",
@@ -3118,6 +3599,51 @@
     "assets": [
       {
         "pattern": "WiindowsPlay-Windows-x64-runtime.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "wiiparty-qilinrecomp",
+    "name": "WiiParty QilinRecomp",
+    "game": "Wii Party",
+    "shortName": "Wii Party",
+    "platform": "Nintendo Wii",
+    "aliases": [],
+    "developer": "Qilin1066",
+    "kind": "port",
+    "description": "Wii Party ported to run natively on PC from the Wii version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Qilin1066/WiiParty--QilinRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "WiiParty--QilinRecomp-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -3386,6 +3912,48 @@
     "assets": [
       {
         "pattern": "ZackWiki-*-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "zebes",
+    "name": "Zebes",
+    "game": "Metroid Prime: Trilogy",
+    "shortName": "Metroid Prime: Trilogy",
+    "platform": "Nintendo Wii",
+    "aliases": [],
+    "developer": "Azrapha3l",
+    "kind": "port",
+    "description": "Metroid Prime: Trilogy ported to run natively on PC from the Wii version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Azrapha3l/zebes",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Zebes-x64-*-Windows.zip",
         "os": "windows",
         "arch": "x64"
       }

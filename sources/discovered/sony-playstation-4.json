@@ -699,6 +699,50 @@
     "mods": []
   },
   {
+    "id": "dmc-h120",
+    "name": "DmC H120 — DmC: Devil May Cry Definitive Edition · 高帧率 PC 移植",
+    "game": "DmC: Devil May Cry - Definitive Edition",
+    "shortName": "DmC: Devil May Cry - Definitive Edition",
+    "platform": "Sony Playstation 4",
+    "aliases": [],
+    "developer": "Baishantao",
+    "kind": "port",
+    "description": "DmC: Devil May Cry - Definitive Edition ported to run natively on PC from the PlayStation 4 version.",
+    "requirement": "",
+    "features": [
+      "high-fps"
+    ],
+    "repositoryUrl": "https://github.com/Baishantao/DmC-H120",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "DmC-H120-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "doax3-fortune-pc",
     "name": "DOAX3 Fortune PC",
     "game": "Dead or Alive Xtreme 3 Fortune",
@@ -1820,6 +1864,50 @@
     "assets": [
       {
         "pattern": "inFAMOUS-Second-Son-PC-Port-*-r2.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "infamoussecondson-pc",
+    "name": "InfamousSecondSon PC",
+    "game": "inFAMOUS Second Son",
+    "shortName": "inFAMOUS Second Son",
+    "platform": "Sony Playstation 4",
+    "aliases": [
+      "inFAMOUS Second Son (InfamousSecondSon-PC)"
+    ],
+    "developer": "driftciphrrr",
+    "kind": "port",
+    "description": "inFAMOUS Second Son ported to run natively on PC from the PlayStation 4 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/driftciphrrr/InfamousSecondSon-PC",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "InfamousSecondSon-PC-*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -3674,6 +3762,51 @@
     "assets": [
       {
         "pattern": "resogun-pc-*-2026-11-17.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "recasted",
+    "name": "ReCasted",
+    "game": "Ratchet & Clank",
+    "shortName": "Ratchet & Clank",
+    "platform": "Sony Playstation 4",
+    "aliases": [],
+    "developer": "All-ENN",
+    "kind": "port",
+    "description": "Ratchet & Clank ported to run natively on PC from the PlayStation 4 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/All-ENN/ReCasted",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "recasted-windows-x86_64.zip",
         "os": "windows",
         "arch": "x64"
       }

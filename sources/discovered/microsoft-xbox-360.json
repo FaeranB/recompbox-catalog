@@ -745,6 +745,50 @@
     "mods": []
   },
   {
+    "id": "backbreakerrecomp",
+    "name": "Backbreaker: Vengeance Recompilation",
+    "game": "Backbreaker Vengeance",
+    "shortName": "Backbreaker Vengeance",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "lionnnn1",
+    "kind": "port",
+    "description": "Backbreaker Vengeance ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/lionnnn1/BackbreakerRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "BackbreakerRecomp-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "bakuganbb-recomp",
     "name": "Bakugan Battle Brawlers (2009) — BakuganBB-recomp (RealAmethyst)",
     "game": "Bakugan: Battle Brawlers",
@@ -999,6 +1043,48 @@
     "mods": []
   },
   {
+    "id": "beautiful-katamari-pc",
+    "name": "Beautiful Katamari PC",
+    "game": "Beautiful Katamari",
+    "shortName": "Beautiful Katamari",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "AmPulaMica",
+    "kind": "port",
+    "description": "Beautiful Katamari ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/AmPulaMica/Beautiful-Katamari-PC",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Beautiful-Katamari-PC-*-win-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "beautiful-katamari-rex360-recomp",
     "name": "Beautiful Katamari REX360 Recomp",
     "game": "Beautiful Katamari",
@@ -1027,6 +1113,48 @@
     "assets": [
       {
         "pattern": "Beautiful.Katamari.REX360.Recomp.1.0.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "ben10-vilgax-attacks-recomp",
+    "name": "Ben 10: Alien Force - Vilgax Attacks Recomp",
+    "game": "Ben 10 Alien Force: Vilgax Attacks",
+    "shortName": "Ben 10 Alien Force: Vilgax Attacks",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "ErikBergamim",
+    "kind": "port",
+    "description": "Ben 10 Alien Force: Vilgax Attacks ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/ErikBergamim/ben10-vilgax-attacks-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Ben10-Vilgax-Attacks-DX12-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -1520,6 +1648,50 @@
     "mods": []
   },
   {
+    "id": "bully-pc",
+    "name": "Bully: Scholarship Edition (Xbox 360)",
+    "game": "Bully: Scholarship Edition",
+    "shortName": "Bully: Scholarship Edition",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "meandmydawgcoco-collab",
+    "kind": "port",
+    "description": "Bully: Scholarship Edition ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "high-fps"
+    ],
+    "repositoryUrl": "https://github.com/meandmydawgcoco-collab/bully-pc",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "BullyPC-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "call-of-duty-3-pc-editon",
     "name": "Project 1944",
     "game": "Call of Duty 3",
@@ -1590,6 +1762,50 @@
     "assets": [
       {
         "pattern": "CaptainAmerica-SuperSoldier-PC-*-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "castlecrashersxbla-recomp",
+    "name": "Castle ReCrashers",
+    "game": "Castle Crashers",
+    "shortName": "Castle Crashers",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "nvd123-YT",
+    "kind": "port",
+    "description": "Castle Crashers ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/nvd123-YT/CastleCrashersXBLA-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "castle-crashers-windows-x86_64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -2078,6 +2294,48 @@
     "mods": []
   },
   {
+    "id": "crackdown-the-agency-edition",
+    "name": "Crackdown The Agency Edition",
+    "game": "Crackdown",
+    "shortName": "Crackdown",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "linkssy2",
+    "kind": "port",
+    "description": "Crackdown ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/linkssy2/Crackdown-The-Agency-Edition",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Crackdown-The-Agency-Edition-*-Windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "crackdown-xbox360-recompiled",
     "name": "Crackdown Recompiled",
     "game": "Crackdown",
@@ -2475,6 +2733,50 @@
     "mods": []
   },
   {
+    "id": "dead-island-riptide-recompiled",
+    "name": "Dead Island: Riptide Recomp",
+    "game": "Dead Island: Riptide",
+    "shortName": "Dead Island: Riptide",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "PopeyeP1ay",
+    "kind": "port",
+    "description": "Dead Island: Riptide ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/PopeyeP1ay/Dead-Island-Riptide-Recompiled",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Release.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "dead-or-alive-xtreme-2-recompilation",
     "name": "DOAX2 Recomp",
     "game": "Dead or Alive Xtreme 2",
@@ -2609,6 +2911,97 @@
     "mods": []
   },
   {
+    "id": "dead-space-2-recomp",
+    "name": "Dead Space 2 Recomp",
+    "game": "Dead Space 2",
+    "shortName": "Dead Space 2",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "bifftannen1",
+    "kind": "port",
+    "description": "Dead Space 2 ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/bifftannen1/Dead-Space-2-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "DS2-TU2-Playtest-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "deadblockrecomp",
+    "name": "DeadBlock",
+    "game": "Dead Block",
+    "shortName": "Dead Block",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "DevBummer",
+    "kind": "port",
+    "description": "Dead Block ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/DevBummer/DeadBlockRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "DeadBlockRecomp-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "doa4-online",
     "name": "DOA4 Online",
     "game": "Dead or Alive 4",
@@ -2724,6 +3117,48 @@
     "assets": [
       {
         "pattern": "DoritosCrashCourse-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "doubledragon-pc",
+    "name": "DoubleDragon PC",
+    "game": "Double Dragon",
+    "shortName": "Double Dragon",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "NeroJin",
+    "kind": "port",
+    "description": "Double Dragon ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/NeroJin/DoubleDragon-PC",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "DoubleDragon-PC_*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -3513,6 +3948,50 @@
     "mods": []
   },
   {
+    "id": "fable2-pub-games-recomp",
+    "name": "Fable II Pub Games Recompiled",
+    "game": "Fable II Pub Games",
+    "shortName": "Fable II Pub Games",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [
+      "Fable II Pub Games (Fable II Pub Games Recompiled)"
+    ],
+    "developer": "Uplinkpro",
+    "kind": "port",
+    "description": "Fable II Pub Games ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Uplinkpro/fable2-pub-games-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "FablePubRecomp-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "fable2pubgames-recomp",
     "name": "Fable II Pub Games (MGRayd Recomp)",
     "game": "Fable II Pub Games",
@@ -3583,6 +4062,50 @@
     "assets": [
       {
         "pattern": "Fable3Recompiled-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "fairytale-fights-recomp",
+    "name": "FairyTale Fights Recomp.",
+    "game": "Fairytale Fights",
+    "shortName": "Fairytale Fights",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "DraftmanCorp",
+    "kind": "port",
+    "description": "Fairytale Fights ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "high-fps"
+    ],
+    "repositoryUrl": "https://github.com/DraftmanCorp/Fairytale-Fights-Recomp.",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "FairyTale.Fight.Recomp.Launcher.*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -4143,6 +4666,50 @@
     "assets": [
       {
         "pattern": "FivePocket-Builder-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "fm3-regpu",
+    "name": "FM3 ReGPU",
+    "game": "Forza Motorsport 3",
+    "shortName": "Forza Motorsport 3",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [
+      "Forza Motorsport 3 (FM3 ReGPU)"
+    ],
+    "developer": "braaap-stututu",
+    "kind": "port",
+    "description": "Forza Motorsport 3 ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/braaap-stututu/FM3-ReGPU",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "FM3-ReGPU-*-Windows-x64-portable.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -5275,6 +5842,52 @@
     "mods": []
   },
   {
+    "id": "ghostbusters-reconnected",
+    "name": "Ghostbusters Reconnected",
+    "game": "Ghostbusters: The Video Game",
+    "shortName": "Ghostbusters: The Video Game",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "mrnecromancer247",
+    "kind": "port",
+    "description": "Ghostbusters: The Video Game ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/mrnecromancer247/ghostbusters-reconnected",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "GBReconnected_*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "ghostr3tcon",
     "name": "GhostR3tcon",
     "game": "Tom Clancy's Ghost Recon Advanced Warfighter",
@@ -5476,6 +6089,48 @@
     "assets": [
       {
         "pattern": "GHWoRRecomp-*-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "giantsrecomp",
+    "name": "Giants Recomp",
+    "game": "Skylanders: Giants",
+    "shortName": "Skylanders: Giants",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "TheBiemGamer",
+    "kind": "port",
+    "description": "Skylanders: Giants ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/TheBiemGamer/GiantsRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "giantsrecomp-kit-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -6222,6 +6877,50 @@
     "mods": []
   },
   {
+    "id": "hdremixenhanced",
+    "name": "HD Remix Enhanced",
+    "game": "Super Street Fighter II Turbo HD Remix",
+    "shortName": "Super Street Fighter II Turbo HD Remix",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "BTr-RJ",
+    "kind": "port",
+    "description": "Super Street Fighter II Turbo HD Remix ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/BTr-RJ/HDRemixEnhanced",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "HDRemixEnhanced-*-windows-x64-bootstrap.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "hells-gate-recomp",
     "name": "Hell's Gate",
     "game": "Dante's Inferno",
@@ -6687,6 +7386,51 @@
     "assets": [
       {
         "pattern": "InfiniteUndiscoveryRecomp-v*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "iron-man-2-recompiled",
+    "name": "Iron Man 2 Recompiled",
+    "game": "Iron Man 2",
+    "shortName": "Iron Man 2",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "saulob",
+    "kind": "port",
+    "description": "Iron Man 2 ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/saulob/iron-man-2-recompiled",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "IronMan2Recompiled-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -8658,6 +9402,51 @@
     "mods": []
   },
   {
+    "id": "nacho-recomp",
+    "name": "Nacho Recomp",
+    "game": "Doritos Crash Course",
+    "shortName": "Doritos Crash Course",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "Otakinho-Radiscal",
+    "kind": "port",
+    "description": "Doritos Crash Course ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Otakinho-Radiscal/Nacho-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "nacho-recomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "naruto-rise-of-a-ninja-pc-port",
     "name": "Naruto Rise Of A Ninja PC Port",
     "game": "Naruto: Rise of a Ninja",
@@ -9075,6 +9864,51 @@
     "assets": [
       {
         "pattern": "restuff-win-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "naughtybearrecomp",
+    "name": "NaughtyBearRecomp",
+    "game": "Naughty Bear",
+    "shortName": "Naughty Bear",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "MegaCadeDev",
+    "kind": "port",
+    "description": "Naughty Bear ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/MegaCadeDev/NaughtyBearRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "NaughtyBear.Recomp.V1.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -9831,6 +10665,51 @@
     "mods": []
   },
   {
+    "id": "oneevortex",
+    "name": "OneeVorteX",
+    "game": "Onechanbara: Bikini Samurai Squad",
+    "shortName": "Onechanbara: Bikini Samurai Squad",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "d4rksp4rt4n",
+    "kind": "port",
+    "description": "Onechanbara: Bikini Samurai Squad ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/d4rksp4rt4n/OneeVorteX",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "OneeVorteXSetup_*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "open-horizon",
     "name": "Open Horizon",
     "game": "Ace Combat: Assault Horizon",
@@ -10165,6 +11044,50 @@
     "assets": [
       {
         "pattern": "Outrun-Online-Arcade-XBLA-PC-Recomp-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "pacificrecompiled",
+    "name": "PacificRecompiled",
+    "game": "Pacific Rim: The Video Game",
+    "shortName": "Pacific Rim: The Video Game",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [
+      "Pacific Rim: The Video Game (Pacific Recompiled)"
+    ],
+    "developer": "tokeneffortports",
+    "kind": "port",
+    "description": "Pacific Rim: The Video Game ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/tokeneffortports/PacificRecompiled",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "PacificRecompiled-windows-x64-*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -11225,6 +12148,50 @@
     "mods": []
   },
   {
+    "id": "project-gamma",
+    "name": "Project Gamma",
+    "game": "The Incredible Hulk",
+    "shortName": "The Incredible Hulk",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [
+      "The Incredible Hulk (Project Gamma)"
+    ],
+    "developer": "GenryTheFox0",
+    "kind": "port",
+    "description": "The Incredible Hulk ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/GenryTheFox0/Project-Gamma",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Project-Gamma-Beta-2-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "project-veronicax",
     "name": "Resident Evil - Code: Veronica X HD (camybiohazard)",
     "game": "Resident Evil - Code: Veronica X HD",
@@ -11854,6 +12821,50 @@
     "assets": [
       {
         "pattern": "RealSteel-Windows-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "reamped3",
+    "name": "ReAmped 3",
+    "game": "Amped 3",
+    "shortName": "Amped 3",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "malinkicat",
+    "kind": "port",
+    "description": "Amped 3 ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "high-fps"
+    ],
+    "repositoryUrl": "https://github.com/malinkicat/ReAmped3",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ReAmped3-*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -12517,6 +13528,51 @@
     "mods": []
   },
   {
+    "id": "sale2",
+    "name": "DiRT 2 Recomp",
+    "game": "Colin McRae: Dirt 2",
+    "shortName": "Colin McRae: Dirt 2",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "41437y",
+    "kind": "port",
+    "description": "Colin McRae: Dirt 2 ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods"
+    ],
+    "repositoryUrl": "https://github.com/41437y/SaLE2",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "DiRT2Recomp-Builder-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "saw2recomp",
     "name": "Saw II: Flesh & Blood",
     "game": "Saw II: Flesh & Blood",
@@ -12761,6 +13817,48 @@
     "assets": [
       {
         "pattern": "sst_rematch_windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "sf3-recomp",
+    "name": "Spectral Force 3 for PC : SF3",
+    "game": "Spectral Force 3",
+    "shortName": "Spectral Force 3",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "freeze-man-1",
+    "kind": "port",
+    "description": "Spectral Force 3 ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/freeze-man-1/sf3-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SF3Recomp-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -13294,6 +14392,50 @@
     "mods": []
   },
   {
+    "id": "slopband3",
+    "name": "slopband3",
+    "game": "Rock Band 3",
+    "shortName": "Rock Band 3",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [
+      "Rock Band 3 (slopband3)"
+    ],
+    "developer": "idio-sync",
+    "kind": "port",
+    "description": "Rock Band 3 ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/idio-sync/slopband3",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "slopband3-*-win-amd64-release.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "sonic-4-episode-1-definitive-edition-recompiled",
     "name": "Sonic 4 Episode 1 Definitive Edition Recompiled",
     "game": "Sonic the Hedgehog 4: Episode I",
@@ -13366,6 +14508,50 @@
     "assets": [
       {
         "pattern": "Sonic-the-Fighters-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "sonic-unleashed-recompiled-ios",
+    "name": "iOS build",
+    "game": "Sonic Unleashed",
+    "shortName": "Sonic Unleashed",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [
+      "Sonic Unleashed (iOS build)"
+    ],
+    "developer": "Ulises-Estrad",
+    "kind": "port",
+    "description": "Sonic Unleashed ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Ulises-Estrad/sonic-unleashed-recompiled-ios",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Unmodified-Windows-*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -13686,6 +14872,50 @@
     "mods": []
   },
   {
+    "id": "splitsecondrewrite",
+    "name": "SplitSecondRewrite",
+    "game": "Split/Second",
+    "shortName": "Split/Second",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [
+      "Split/Second (SplitSecondRewrite)"
+    ],
+    "developer": "GaetanVigner",
+    "kind": "port",
+    "description": "Split/Second ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/GaetanVigner/SplitSecondRewrite",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SplitSecondRewrite-*-windows-x64-standalone.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "splosionmanrecomp",
     "name": "Splosion Man Recomp",
     "game": "'Splosion Man",
@@ -13716,6 +14946,48 @@
     "assets": [
       {
         "pattern": "SplosionMan-Windows-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "spongebob-s-truth-or-square-recomp",
+    "name": "SpongeBob's Truth or Square - Windows Recompilation Setup",
+    "game": "SpongeBob's Truth or Square",
+    "shortName": "SpongeBob's Truth or Square",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "TheREALChosen8ball",
+    "kind": "port",
+    "description": "SpongeBob's Truth or Square ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/TheREALChosen8ball/Spongebob-s-Truth-or-Square-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Spongebob.s-Truth-or-Square-RECOMPILED-BETA-*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -13938,6 +15210,50 @@
     "assets": [
       {
         "pattern": "StrangleholdRecomp-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "streetfighter-x-tekken-recomp",
+    "name": "Street Fighter X Tekken — Xbox 360 Recomp",
+    "game": "Street Fighter X Tekken",
+    "shortName": "Street Fighter X Tekken",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "danny199012",
+    "kind": "port",
+    "description": "Street Fighter X Tekken ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "mods"
+    ],
+    "repositoryUrl": "https://github.com/danny199012/StreetFighter-X-Tekken-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Release.*-Release.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -14949,6 +16265,50 @@
     "mods": []
   },
   {
+    "id": "thedarknessreborn",
+    "name": "TheDarknessReborn",
+    "game": "The Darkness",
+    "shortName": "The Darkness",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [
+      "The Darkness (TheDarknessReborn)"
+    ],
+    "developer": "birabittoh",
+    "kind": "port",
+    "description": "The Darkness ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/birabittoh/TheDarknessReborn",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "thedarkness-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "thesimpsonsgamerecomp",
     "name": "The Simpsons Game Recomp",
     "game": "The Simpsons Game",
@@ -15432,6 +16792,95 @@
     "mods": []
   },
   {
+    "id": "transformers-dotm",
+    "name": "Transformers: Dark of the Moon — PC Port on ReXGlue",
+    "game": "Transformers: Dark of the Moon",
+    "shortName": "Transformers: Dark of the Moon",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "Soilwork2k4k",
+    "kind": "port",
+    "description": "Transformers: Dark of the Moon ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "high-fps"
+    ],
+    "repositoryUrl": "https://github.com/Soilwork2k4k/transformers-dotm",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "DOTM-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "trials-hd-recomp",
+    "name": "Trials HD for Windows (static recompilation)",
+    "game": "Trials HD",
+    "shortName": "Trials HD",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "jadekitten",
+    "kind": "port",
+    "description": "Trials HD ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/jadekitten/trials-hd-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "TrialsHD-Installer-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "trials-revolution-collection",
     "name": "Trials: ReVolution Collection",
     "game": "Trials HD, Trials Evolution, Trials Fusion",
@@ -15592,6 +17041,95 @@
     "assets": [
       {
         "pattern": "TableTennisRecomp-Windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "ttt2-recomp",
+    "name": "Tekken Tag Tournament 2",
+    "game": "Tekken Tag Tournament 2",
+    "shortName": "Tekken Tag Tournament 2",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "760hdz-creator",
+    "kind": "port",
+    "description": "Tekken Tag Tournament 2 ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/760hdz-creator/TTT2-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "TTT2-Recomp-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "twelvehourstime-wet-recomp",
+    "name": "Wet Recomp",
+    "game": "Wet",
+    "shortName": "Wet",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "twelvehourstime",
+    "kind": "port",
+    "description": "Wet ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "high-fps"
+    ],
+    "repositoryUrl": "https://github.com/twelvehourstime/wet-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "wet-recomp-*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -16110,6 +17648,50 @@
     "assets": [
       {
         "pattern": "WhoppingCollection-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "wos-native",
+    "name": "Spider-Man: Web of Shadows — Native PC (Xbox 360 recompilation)",
+    "game": "Spider-Man: Web of Shadows",
+    "shortName": "Spider-Man: Web of Shadows",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "osw4ldd",
+    "kind": "port",
+    "description": "Spider-Man: Web of Shadows ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "high-fps"
+    ],
+    "repositoryUrl": "https://github.com/osw4ldd/wos-native",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "WoS-Native.zip",
         "os": "windows",
         "arch": "x64"
       }

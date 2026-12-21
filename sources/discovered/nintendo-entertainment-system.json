@@ -583,6 +583,50 @@
     "mods": []
   },
   {
+    "id": "donkey-kong-nes-pc-port-by-edremix",
+    "name": "Donkey Kong NES PC Port",
+    "game": "Donkey Kong",
+    "shortName": "Donkey Kong",
+    "platform": "Nintendo Entertainment System",
+    "aliases": [
+      "Donkey Kong (Donkey Kong NES PC Port)"
+    ],
+    "developer": "edremix",
+    "kind": "port",
+    "description": "Donkey Kong ported to run natively on PC from the NES version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/edremix/Donkey-Kong-NES-PC-Port-by-edremix",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "DonkeyKongNES-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "double-dragon-iii-nes-static-recomp",
     "name": "Double Dragon III Recomp",
     "game": "Double Dragon III: The Sacred Stones",
@@ -846,6 +890,94 @@
     "mods": []
   },
   {
+    "id": "egg-island",
+    "name": "Egg Island",
+    "game": "Adventure Island II",
+    "shortName": "Adventure Island II",
+    "platform": "Nintendo Entertainment System",
+    "aliases": [
+      "Adventure Island II (Egg Island)"
+    ],
+    "developer": "DavLink",
+    "kind": "port",
+    "description": "Adventure Island II ported to run natively on PC from the NES version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/DavLink/egg-island",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "EggIsland-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "excitebike-recompiled",
+    "name": "Excitebike Recompiled",
+    "game": "Excitebike",
+    "shortName": "Excitebike",
+    "platform": "Nintendo Entertainment System",
+    "aliases": [],
+    "developer": "samerixx",
+    "kind": "port",
+    "description": "Excitebike ported to run natively on PC from the NES version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/samerixx/Excitebike-Recompiled",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Excitebike-Recompiled-*-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "faxanadurecomp",
     "name": "Faxanadu Recomp",
     "game": "Faxanadu",
@@ -960,6 +1092,50 @@
     "assets": [
       {
         "pattern": "FF-NES-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "friday13threcomp",
+    "name": "Friday the 13th",
+    "game": "Friday the 13th",
+    "shortName": "Friday the 13th",
+    "platform": "Nintendo Entertainment System",
+    "aliases": [],
+    "developer": "fredwurd",
+    "kind": "port",
+    "description": "Friday the 13th ported to run natively on PC from the NES version.",
+    "requirement": "",
+    "features": [
+      "high-fps"
+    ],
+    "repositoryUrl": "https://github.com/fredwurd/Friday13thRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Friday13thRecomp-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -1216,6 +1392,51 @@
     "assets": [
       {
         "pattern": "Jiangshi2-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "kirby-adventure-recomp",
+    "name": "Kirby's Adventure",
+    "game": "Kirby's Adventure",
+    "shortName": "Kirby's Adventure",
+    "platform": "Nintendo Entertainment System",
+    "aliases": [],
+    "developer": "baiconhair",
+    "kind": "port",
+    "description": "Kirby's Adventure ported to run natively on PC from the NES version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/baiconhair/kirby-adventure-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "KirbyAdventureRecomp-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -2005,6 +2226,51 @@
     "mods": []
   },
   {
+    "id": "mother1nesrecomp",
+    "name": "MotherEarth",
+    "game": "Mother",
+    "shortName": "Mother",
+    "platform": "Nintendo Entertainment System",
+    "aliases": [],
+    "developer": "pelcountryballs-ui",
+    "kind": "port",
+    "description": "Mother ported to run natively on PC from the NES version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/pelcountryballs-ui/Mother1NESRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Mother1NESRecomp-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "mushroomrecompiled",
     "name": "Mushroom Recompiled",
     "game": "Super Mario Bros. 3",
@@ -2050,6 +2316,48 @@
     "mods": []
   },
   {
+    "id": "n1njagaid3nnes",
+    "name": "N1NJAGaid3nNES",
+    "game": "Ninja Gaiden Trilogy Launcher",
+    "shortName": "Ninja Gaiden Trilogy Launcher",
+    "platform": "Nintendo Entertainment System",
+    "aliases": [],
+    "developer": "thepunisher9543-spec",
+    "kind": "port",
+    "description": "Ninja Gaiden Trilogy Launcher ported to run natively on PC from the NES version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/thepunisher9543-spec/N1NJAGaid3nNES",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Ninja.Gaiden.Trilogy.Launcher-windows.*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "nestris",
     "name": "NESTRIS",
     "game": "Tetris",
@@ -2080,6 +2388,50 @@
     "assets": [
       {
         "pattern": "NESTRIS.*.Windows64.7z",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "nightmareonelmstreetrecomp",
+    "name": "A Nightmare on Elm Street",
+    "game": "A Nightmare on Elm Street",
+    "shortName": "A Nightmare on Elm Street",
+    "platform": "Nintendo Entertainment System",
+    "aliases": [],
+    "developer": "fredwurd",
+    "kind": "port",
+    "description": "A Nightmare on Elm Street ported to run natively on PC from the NES version.",
+    "requirement": "",
+    "features": [
+      "high-fps"
+    ],
+    "repositoryUrl": "https://github.com/fredwurd/NightmareOnElmStreetRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "NightmareOnElmStreetRecomp-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -2312,6 +2664,50 @@
     "launchArgs": [
       "{rom}"
     ],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "rushnattackrecomp",
+    "name": "Rush'n Attack Recomp",
+    "game": "Rush'n Attack",
+    "shortName": "Rush'n Attack",
+    "platform": "Nintendo Entertainment System",
+    "aliases": [],
+    "developer": "geekcom",
+    "kind": "port",
+    "description": "Rush'n Attack ported to run natively on PC from the NES version.",
+    "requirement": "",
+    "features": [
+      "high-fps"
+    ],
+    "repositoryUrl": "https://github.com/geekcom/RushnAttackRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "RushnAttackRecomp-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
     "sourceFile": "",
     "parentSet": "",
     "tools": [],

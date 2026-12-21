@@ -86,6 +86,51 @@
     "mods": []
   },
   {
+    "id": "aionios-native",
+    "name": "Aionious Native",
+    "game": "Xenoblade Chronicles 3: Nintendo Switch 2 Edition",
+    "shortName": "Xenoblade Chronicles 3: Nintendo Switch 2 Edition",
+    "platform": "Nintendo Switch 2",
+    "aliases": [],
+    "developer": "Puddz",
+    "kind": "port",
+    "description": "Xenoblade Chronicles 3: Nintendo Switch 2 Edition ported to run natively on PC from the Switch 2 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods"
+    ],
+    "repositoryUrl": "https://github.com/Puddz/Aionios-Native",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Aionios-Native-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "crest",
     "name": "Crest",
     "game": "Fire Emblem: Fortune's Weave",
@@ -465,6 +510,50 @@
     "assets": [
       {
         "pattern": "FASTFusion-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "fefw-ps5-recomp",
+    "name": "Fefw Ps5 Recomp",
+    "game": "Fire Emblem: Fortune's Weave",
+    "shortName": "Fire Emblem: Fortune's Weave",
+    "platform": "Nintendo Switch 2",
+    "aliases": [
+      "Fire Emblem: Fortune's Weave (fefw-ps5-recomp)"
+    ],
+    "developer": "Cloudiny",
+    "kind": "port",
+    "description": "Fire Emblem: Fortune's Weave ported to run natively on PC from the Switch 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Cloudiny/fefw-ps5-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "PS5FefwBuilder-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -1002,6 +1091,50 @@
     "mods": []
   },
   {
+    "id": "morpheuscode117-xc3-ns2-recomp",
+    "name": "Xenoblade Chronicles 3 · Nintendo Switch 2 Edition",
+    "game": "Xenoblade Chronicles 3: Nintendo Switch 2 Edition",
+    "shortName": "Xenoblade Chronicles 3: Nintendo Switch 2 Edition",
+    "platform": "Nintendo Switch 2",
+    "aliases": [],
+    "developer": "MorpheusCode117",
+    "kind": "port",
+    "description": "Xenoblade Chronicles 3: Nintendo Switch 2 Edition ported to run natively on PC from the Switch 2 version.",
+    "requirement": "",
+    "features": [
+      "high-fps"
+    ],
+    "repositoryUrl": "https://github.com/MorpheusCode117/xc3-ns2-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "XC3-package-dist-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "mtf-recompiled",
     "name": "MTF Recomp",
     "game": "Mario Tennis Fever",
@@ -1525,6 +1658,51 @@
     "mods": []
   },
   {
+    "id": "rekarina",
+    "name": "Rekarina",
+    "game": "The Legend of Zelda: Ocarina of Time",
+    "shortName": "The Legend of Zelda: Ocarina of Time",
+    "platform": "Nintendo Switch 2",
+    "aliases": [],
+    "developer": "hooxielooxie",
+    "kind": "port",
+    "description": "The Legend of Zelda: Ocarina of Time ported to run natively on PC from the Switch 2 version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/hooxielooxie/Rekarina",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Rekarina-Setup-*-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "revolvers",
     "name": "Revolvers",
     "game": "Orbitals",
@@ -1824,6 +2002,50 @@
     "assets": [
       {
         "pattern": "WondershotBuilder-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "xc1de-ns2-recomp",
+    "name": "Xenoblade Chronicles: Definitive Edition · Nintendo Switch 2 Edition",
+    "game": "Xenoblade Chronicles: Definitive Edition",
+    "shortName": "Xenoblade Chronicles: Definitive Edition",
+    "platform": "Nintendo Switch 2",
+    "aliases": [],
+    "developer": "MorpheusCode117",
+    "kind": "port",
+    "description": "Xenoblade Chronicles: Definitive Edition ported to run natively on PC from the Switch 2 version.",
+    "requirement": "",
+    "features": [
+      "high-fps"
+    ],
+    "repositoryUrl": "https://github.com/MorpheusCode117/xc1de-ns2-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "XC1DE-package-dist-*.zip",
         "os": "windows",
         "arch": "x64"
       }

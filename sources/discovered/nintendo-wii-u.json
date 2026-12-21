@@ -563,6 +563,50 @@
     "mods": []
   },
   {
+    "id": "windfall",
+    "name": "Windfall",
+    "game": "The Legend of Zelda: The Wind Waker HD",
+    "shortName": "The Legend of Zelda: The Wind Waker HD",
+    "platform": "Nintendo Wii U",
+    "aliases": [],
+    "developer": "odinong",
+    "kind": "port",
+    "description": "The Legend of Zelda: The Wind Waker HD ported to run natively on PC from the Wii U version.",
+    "requirement": "",
+    "features": [
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/odinong/windfall",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Windfall-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "wwhd-recomp-mods",
     "name": "Wwhd Recomp Mods",
     "game": "The Legend of Zelda: The Wind Waker HD",

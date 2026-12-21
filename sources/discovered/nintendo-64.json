@@ -2036,6 +2036,51 @@
     "mods": []
   },
   {
+    "id": "diaulos",
+    "name": "Diaulos",
+    "game": "Pokémon Stadium 2",
+    "shortName": "Pokémon Stadium 2",
+    "platform": "Nintendo 64",
+    "aliases": [],
+    "developer": "team-hippodrome",
+    "kind": "port",
+    "description": "Pokémon Stadium 2 ported to run natively on PC from the 64 version.",
+    "requirement": "",
+    "features": [
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/team-hippodrome/diaulos",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "diaulos-windows-x64-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "dino-recomp",
     "name": "Dinosaur Planet Recomp",
     "game": "Dinosaur Planet",
@@ -2875,6 +2920,50 @@
     "mods": []
   },
   {
+    "id": "gex-media-dimension-pc-recomp",
+    "name": "Gex Media Dimnsions Collection",
+    "game": "Gex 64: Enter the Gecko",
+    "shortName": "Gex 64: Enter the Gecko",
+    "platform": "Nintendo 64",
+    "aliases": [],
+    "developer": "Vorlain",
+    "kind": "port",
+    "description": "Gex 64: Enter the Gecko ported to run natively on PC from the 64 version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Vorlain/Gex-Media-Dimension-PC-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Gex_Media_Dimension_PC_Recomp_Release_*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "ggarecomp",
     "name": "GGA Recompiled",
     "game": "Goemon's Great Adventure",
@@ -3427,6 +3516,50 @@
         "sizeBytes": 12582912
       }
     ],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "halberd",
+    "name": "HALBERD",
+    "game": "Kirby 64: The Crystal Shards",
+    "shortName": "Kirby 64: The Crystal Shards",
+    "platform": "Nintendo 64",
+    "aliases": [],
+    "developer": "JR3DFUL",
+    "kind": "port",
+    "description": "Kirby 64: The Crystal Shards ported to run natively on PC from the 64 version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/JR3DFUL/HALBERD",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "HALBERD-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
     "sourceTypes": [],
     "launchArgs": [],
     "sourceFile": "",
@@ -5157,6 +5290,50 @@
     "mods": []
   },
   {
+    "id": "monkeywars",
+    "name": "MonkeyWars",
+    "game": "Turok: Rage Wars",
+    "shortName": "Turok: Rage Wars",
+    "platform": "Nintendo 64",
+    "aliases": [
+      "Turok: Rage Wars (MonkeyWars)"
+    ],
+    "developer": "MoAttic",
+    "kind": "port",
+    "description": "Turok: Rage Wars ported to run natively on PC from the 64 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/MoAttic/MonkeyWars",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "MonkeyWars-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "mp2recomp",
     "name": "mp2Recomp",
     "game": "Mario Party 2",
@@ -5248,6 +5425,138 @@
     "assets": [
       {
         "pattern": "MagicalTetrisChallenge-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "n64-007-the-world-is-not-enough",
+    "name": "Golem PC Port",
+    "game": "007: The World Is Not Enough",
+    "shortName": "007: The World Is Not Enough",
+    "platform": "Nintendo 64",
+    "aliases": [
+      "007: The World Is Not Enough (Golem PC Port)"
+    ],
+    "developer": "golem-and-kiln",
+    "kind": "port",
+    "description": "007: The World Is Not Enough ported to run natively on PC from the 64 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/golem-and-kiln/N64-007-the-world-is-not-enough",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "N64-007-the-world-is-not-enough-*-win-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "n64-castlevania-legacy-of-darkness",
+    "name": "Golem PC Port",
+    "game": "Castlevania: Legacy of Darkness",
+    "shortName": "Castlevania: Legacy of Darkness",
+    "platform": "Nintendo 64",
+    "aliases": [
+      "Castlevania: Legacy of Darkness (Golem PC Port)"
+    ],
+    "developer": "golem-and-kiln",
+    "kind": "port",
+    "description": "Castlevania: Legacy of Darkness ported to run natively on PC from the 64 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/golem-and-kiln/N64-castlevania-legacy-of-darkness",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "N64-castlevania-legacy-of-darkness-*-win-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "n64-ijim-decomp",
+    "name": "N64 Ijim Decomp",
+    "game": "Indiana Jones and the Infernal Machine",
+    "shortName": "Indiana Jones and the Infernal Machine",
+    "platform": "Nintendo 64",
+    "aliases": [
+      "Indiana Jones and the Infernal Machine (n64-ijim-decomp)"
+    ],
+    "developer": "fzurita",
+    "kind": "port",
+    "description": "Indiana Jones and the Infernal Machine ported to run natively on PC from the 64 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/fzurita/n64-ijim-decomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Ziggurat64-*-win64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -6509,6 +6818,52 @@
     "mods": []
   },
   {
+    "id": "rayman264recomphd",
+    "name": "Rayman 2 N64 Recomp HD",
+    "game": "Rayman 2: The Great Escape",
+    "shortName": "Rayman 2: The Great Escape",
+    "platform": "Nintendo 64",
+    "aliases": [],
+    "developer": "spacefarergames",
+    "kind": "port",
+    "description": "Rayman 2: The Great Escape ported to run natively on PC from the 64 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/spacefarergames/Rayman264RecompHD",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Rayman264RecompHD-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "redshipblueship",
     "name": "redshipblueship",
     "game": "The Legend of Zelda: Ocarina of Time + Majora's Mask",
@@ -7542,6 +7897,50 @@
     "mods": []
   },
   {
+    "id": "south-park-recomp-brazil",
+    "name": "South Park: Recompiled Brazil",
+    "game": "South Park (Brazilian release)",
+    "shortName": "South Park (Brazilian release)",
+    "platform": "Nintendo 64",
+    "aliases": [
+      "South Park (Brazilian release) (South Park: Recompiled Brazil)"
+    ],
+    "developer": "ADHD-TISM",
+    "kind": "port",
+    "description": "South Park (Brazilian release) ported to run natively on PC from the 64 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/ADHD-TISM/South-Park-Recomp-Brazil",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SouthParkBrazilRecompiled-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "southparkrecomp",
     "name": "South Park (N64) / SouthParkRecomp (marikkaratist)",
     "game": "South Park",
@@ -7614,6 +8013,48 @@
     "assets": [
       {
         "pattern": "SpaceRanger-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "spyagentmp",
+    "name": "GoldeneyeMP",
+    "game": "GoldenEye 007",
+    "shortName": "GoldenEye 007",
+    "platform": "Nintendo 64",
+    "aliases": [],
+    "developer": "InfinityMP",
+    "kind": "port",
+    "description": "GoldenEye 007 ported to run natively on PC from the 64 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/InfinityMP/SpyAgentMP",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "GoldeneyeMP-windows-x86.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -7964,6 +8405,94 @@
     "assets": [
       {
         "pattern": "sb64-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "superman64unfortunately",
+    "name": "Superman 64",
+    "game": "Superman: The New Superman Adventures",
+    "shortName": "Superman: The New Superman Adventures",
+    "platform": "Nintendo 64",
+    "aliases": [],
+    "developer": "Mcm190",
+    "kind": "port",
+    "description": "Superman: The New Superman Adventures ported to run natively on PC from the 64 version.",
+    "requirement": "",
+    "features": [
+      "high-fps"
+    ],
+    "repositoryUrl": "https://github.com/Mcm190/Superman64Unfortunately",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Superman64Recompiled-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "thermic64-recomp",
+    "name": "Thermic64",
+    "game": "Pilotwings 64",
+    "shortName": "Pilotwings 64",
+    "platform": "Nintendo 64",
+    "aliases": [
+      "Pilotwings 64 (Thermic64)"
+    ],
+    "developer": "retrobyte-labs",
+    "kind": "port",
+    "description": "Pilotwings 64 ported to run natively on PC from the 64 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/retrobyte-labs/thermic64-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "thermic64-recomp-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -9353,6 +9882,48 @@
     "assets": [
       {
         "pattern": "SkylineDrop-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "yoshis-story-recomp",
+    "name": "Yoshi's Story / Yoshi's Story recomp (damobeanrod)",
+    "game": "Yoshi's Story",
+    "shortName": "Yoshi's Story",
+    "platform": "Nintendo 64",
+    "aliases": [],
+    "developer": "damobeanrod",
+    "kind": "port",
+    "description": "Yoshi's Story ported to run natively on PC from the 64 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/damobeanrod/yoshis-story-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "yoshis-story-recomp-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }

@@ -471,6 +471,51 @@
     "mods": []
   },
   {
+    "id": "tales-of-hearts-r-recomp",
+    "name": "Tales of Hearts R Recomp",
+    "game": "Tales of Hearts R",
+    "shortName": "Tales of Hearts R",
+    "platform": "Sony Playstation Vita",
+    "aliases": [],
+    "developer": "joao-rab",
+    "kind": "port",
+    "description": "Tales of Hearts R ported to run natively on PC from the PlayStation Vita version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods"
+    ],
+    "repositoryUrl": "https://github.com/joao-rab/tales-of-hearts-r-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "TalesOfHeartsR-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "utakata",
     "name": "utakata",
     "game": "Shinobido 2: Revenge of Zen",

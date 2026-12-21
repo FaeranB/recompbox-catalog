@@ -600,6 +600,50 @@
     "mods": []
   },
   {
+    "id": "breathoffiresnesrecomp",
+    "name": "BreathOfFireSNESRecomp",
+    "game": "Breath of Fire",
+    "shortName": "Breath of Fire",
+    "platform": "Super Nintendo Entertainment System",
+    "aliases": [
+      "Breath of Fire (Breath of Fire Recomp)"
+    ],
+    "developer": "rages4calm",
+    "kind": "port",
+    "description": "Breath of Fire ported to run natively on PC from the SNES version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/rages4calm/BreathOfFireSNESRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "breathoffire-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "bttsnesrecomp",
     "name": "Battletoads in Battlemaniacs Recomp",
     "game": "Battletoads in Battlemaniacs",
@@ -1929,6 +1973,50 @@
     "mods": []
   },
   {
+    "id": "freedan-reborn",
+    "name": "Freedan Reborn",
+    "game": "Illusion of Gaia",
+    "shortName": "Illusion of Gaia",
+    "platform": "Super Nintendo Entertainment System",
+    "aliases": [
+      "Illusion of Gaia (Freedan Reborn)"
+    ],
+    "developer": "freedan-reborn",
+    "kind": "port",
+    "description": "Illusion of Gaia ported to run natively on PC from the SNES version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/freedan-reborn/freedan-reborn",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "freedanreborn-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "fzerorecomp",
     "name": "F-Zero Recomp",
     "game": "F Zero",
@@ -2059,6 +2147,50 @@
     "assets": [
       {
         "pattern": "GoGoAckmanRecompiled-*-Windows-x86-64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "gradiusiiirecomp",
+    "name": "GradiusIIIRecomp",
+    "game": "Gradius III",
+    "shortName": "Gradius III",
+    "platform": "Super Nintendo Entertainment System",
+    "aliases": [
+      "Gradius III (GradiusIIIRecomp)"
+    ],
+    "developer": "Zaxaerith",
+    "kind": "port",
+    "description": "Gradius III ported to run natively on PC from the SNES version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Zaxaerith/GradiusIIIRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "GradiusIIIRecomp-windows-x64-*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -2258,6 +2390,51 @@
         "sizeBytes": 2097152
       }
     ],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "hyperzone-pc-recomp",
+    "name": "HyperZone Recomp",
+    "game": "HyperZone",
+    "shortName": "HyperZone",
+    "platform": "Super Nintendo Entertainment System",
+    "aliases": [],
+    "developer": "scandro1d",
+    "kind": "port",
+    "description": "HyperZone ported to run natively on PC from the SNES version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/scandro1d/HyperZone-PC-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "HyperZone-Recomp-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
     "sourceTypes": [],
     "launchArgs": [],
     "sourceFile": "",
@@ -3472,6 +3649,50 @@
     "mods": []
   },
   {
+    "id": "ogre-battle-native",
+    "name": "Ogre Battle Recomp",
+    "game": "Ogre Battle: The March of the Black Queen",
+    "shortName": "Ogre Battle: The March of the Black Queen",
+    "platform": "Super Nintendo Entertainment System",
+    "aliases": [],
+    "developer": "rue9x",
+    "kind": "port",
+    "description": "Ogre Battle: The March of the Black Queen ported to run natively on PC from the SNES version.",
+    "requirement": "",
+    "features": [
+      "mods"
+    ],
+    "repositoryUrl": "https://github.com/rue9x/ogre-battle-native",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ogre-*-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "ogre-battle-pc",
     "name": "Ogre Battle PC",
     "game": "Ogre Battle: The March of the Black Queen",
@@ -3591,6 +3812,50 @@
     "assets": [
       {
         "pattern": "Phase-Distorter-*-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "pilotwingsrecomp",
+    "name": "PilotwingsRecomp",
+    "game": "Pilotwings",
+    "shortName": "Pilotwings",
+    "platform": "Super Nintendo Entertainment System",
+    "aliases": [
+      "Pilotwings (PilotwingsRecomp)"
+    ],
+    "developer": "Zaxaerith",
+    "kind": "port",
+    "description": "Pilotwings ported to run natively on PC from the SNES version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Zaxaerith/PilotwingsRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "PilotwingsRecomp-windows-x64-*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -4488,6 +4753,50 @@
     "mods": []
   },
   {
+    "id": "strikeseriessnes-pc-recomp",
+    "name": "Strike Series SNES Collection",
+    "game": "Strike Series SNES Collection",
+    "shortName": "Strike Series SNES Collection",
+    "platform": "Super Nintendo Entertainment System",
+    "aliases": [],
+    "developer": "scandro1d",
+    "kind": "port",
+    "description": "Strike Series SNES Collection ported to run natively on PC from the SNES version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/scandro1d/StrikeSeriesSNES-PC-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "StrikeSeriesSNESCollection-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "stuntracefx",
     "name": "Stunt Race FX Remastered",
     "game": "Stunt Race FX",
@@ -5287,6 +5596,50 @@
     "mods": []
   },
   {
+    "id": "superstarwarstrilogy-pc-recomp",
+    "name": "Super Star Wars Trilogy",
+    "game": "Super Star Wars",
+    "shortName": "Super Star Wars",
+    "platform": "Super Nintendo Entertainment System",
+    "aliases": [],
+    "developer": "scandro1d",
+    "kind": "port",
+    "description": "Super Star Wars ported to run natively on PC from the SNES version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/scandro1d/SuperStarWarsTrilogy-PC-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SuperStarWarsTrilogy-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "thefiremenrecomp",
     "name": "TheFiremenRecomp",
     "game": "The Firemen",
@@ -5538,6 +5891,48 @@
     "assets": [
       {
         "pattern": "topgear-pc-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "topgear3000-decomp",
+    "name": "TopGear3000 Decomp",
+    "game": "Top Gear 3000",
+    "shortName": "Top Gear 3000",
+    "platform": "Super Nintendo Entertainment System",
+    "aliases": [],
+    "developer": "tmagri",
+    "kind": "port",
+    "description": "Top Gear 3000 ported to run natively on PC from the SNES version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/tmagri/TopGear3000_Decomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Tg3kPassword-*-win-x64.zip",
         "os": "windows",
         "arch": "x64"
       }

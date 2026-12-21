@@ -1,5 +1,49 @@
 [
   {
+    "id": "sonicslopball-ms-gg",
+    "name": "SonicSlopball MS GG",
+    "game": "Sonic Spinball",
+    "shortName": "Sonic Spinball",
+    "platform": "Sega Master System",
+    "aliases": [
+      "Sonic Spinball (SonicSlopball-MS-GG-)"
+    ],
+    "developer": "SanicSlopball",
+    "kind": "port",
+    "description": "Sonic Spinball ported to run natively on PC from the Master System version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/SanicSlopball/SonicSlopball-MS-GG-",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SonicSpinball-SMS-GG-Widescreen-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "sonicthehedgehogsmsrecomp",
     "name": "Sonic the Hedgehog (Master System)",
     "game": "Sonic the Hedgehog",
@@ -20,6 +64,10 @@
     "executable": "",
     "saves": "",
     "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
     "releases": [],
     "assets": [
       {
@@ -29,6 +77,12 @@
       }
     ],
     "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
     "mods": []
   }
 ]

@@ -231,6 +231,48 @@
     "mods": []
   },
   {
+    "id": "final-fantasy-adventure-recomp",
+    "name": "Final Fantasy Adventure / Seiken Densetsu Recomp",
+    "game": "Final Fantasy Adventure",
+    "shortName": "Final Fantasy Adventure",
+    "platform": "Nintendo Game Boy",
+    "aliases": [],
+    "developer": "omegakatana92",
+    "kind": "port",
+    "description": "Final Fantasy Adventure ported to run natively on PC from the Game Boy version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/omegakatana92/Final-Fantasy-Adventure-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "finalfantasyadventure.Recomp.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "gen1recomp",
     "name": "Pokemon Gen1 Recomp Project",
     "game": "Pokemon Gen1 Recomp Project",

@@ -1,5 +1,47 @@
 [
   {
+    "id": "dragon-warrior-i-ii-recomp",
+    "name": "Dragon Warrior I II Recomp",
+    "game": "Dragon Warrior I & II",
+    "shortName": "Dragon Warrior I & II",
+    "platform": "Nintendo Game Boy Color",
+    "aliases": [],
+    "developer": "omegakatana92",
+    "kind": "port",
+    "description": "Dragon Warrior I & II ported to run natively on PC from the Game Boy Color version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/omegakatana92/Dragon-Warrior-I-II-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "dragonwarrior1and2.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "epoch-equinox",
     "name": "Epoch Equinox",
     "game": "The Legend of Zelda: Oracle of Ages",
@@ -698,6 +740,48 @@
     "assets": [
       {
         "pattern": "the-oracles-project-*-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "wario-land-ii-recomp",
+    "name": "Wario Land II Recomp",
+    "game": "Wario Land II",
+    "shortName": "Wario Land II",
+    "platform": "Nintendo Game Boy Color",
+    "aliases": [],
+    "developer": "omegakatana92",
+    "kind": "port",
+    "description": "Wario Land II ported to run natively on PC from the Game Boy Color version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/omegakatana92/Wario-Land-II-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "wario2.zip",
         "os": "windows",
         "arch": "x64"
       }

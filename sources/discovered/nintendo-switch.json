@@ -177,6 +177,52 @@
     "mods": []
   },
   {
+    "id": "anotherletsgorecomp",
+    "name": "AnotherLetsGoRecomp",
+    "game": "Pokémon: Let's Go, Eevee!",
+    "shortName": "Pokémon: Let's Go, Eevee!",
+    "platform": "Nintendo Switch",
+    "aliases": [],
+    "developer": "WeslieDE",
+    "kind": "port",
+    "description": "Pokémon: Let's Go, Eevee! ported to run natively on PC from the Switch version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/WeslieDE/AnotherLetsGoRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "AnotherLetsGoRecomp-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "arms-rearmed",
     "name": "ARMS Rearmed",
     "game": "ARMS",
@@ -247,6 +293,50 @@
     "assets": [
       {
         "pattern": "arms-vr-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "art-of-balance-switch-pc-port-by-edremix",
+    "name": "Art of Balance Switch PC Port",
+    "game": "Art of Balance",
+    "shortName": "Art of Balance",
+    "platform": "Nintendo Switch",
+    "aliases": [],
+    "developer": "edremix",
+    "kind": "port",
+    "description": "Art of Balance ported to run natively on PC from the Switch version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/edremix/Art-of-Balance-Switch-PC-Port-by-edremix",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Art-of-Balance-PC-Port-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -683,6 +773,95 @@
     "assets": [
       {
         "pattern": "Cadence-Setup-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "captainrecomp",
+    "name": "CaptainRecomp",
+    "game": "Captain Toad: Treasure Tracker",
+    "shortName": "Captain Toad: Treasure Tracker",
+    "platform": "Nintendo Switch",
+    "aliases": [],
+    "developer": "CitrineEchoes",
+    "kind": "port",
+    "description": "Captain Toad: Treasure Tracker ported to run natively on PC from the Switch version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods"
+    ],
+    "repositoryUrl": "https://github.com/CitrineEchoes/CaptainRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "CaptainRecomp-*-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "captaintoad-qilinrecomp",
+    "name": "Captain Toad: Treasure Tracker — QilinRecomp",
+    "game": "Captain Toad: Treasure Tracker",
+    "shortName": "Captain Toad: Treasure Tracker",
+    "platform": "Nintendo Switch",
+    "aliases": [],
+    "developer": "Qilin1066",
+    "kind": "port",
+    "description": "Captain Toad: Treasure Tracker ported to run natively on PC from the Switch version.",
+    "requirement": "",
+    "features": [
+      "high-fps"
+    ],
+    "repositoryUrl": "https://github.com/Qilin1066/CaptainToad--QilinRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "CaptainToad--QilinRecomp-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -1692,6 +1871,50 @@
     "mods": []
   },
   {
+    "id": "horimist",
+    "name": "horimist",
+    "game": "The Legend of Zelda: Tears of the Kingdom",
+    "shortName": "The Legend of Zelda: Tears of the Kingdom",
+    "platform": "Nintendo Switch",
+    "aliases": [
+      "The Legend of Zelda: Tears of the Kingdom (Horimist)"
+    ],
+    "developer": "HorimiX",
+    "kind": "port",
+    "description": "The Legend of Zelda: Tears of the Kingdom ported to run natively on PC from the Switch version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/HorimiX/horimist",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Horimist-*-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "horizons",
     "name": "Project Horizons",
     "game": "Animal Crossing: New Horizons",
@@ -1816,6 +2039,52 @@
     "assets": [
       {
         "pattern": "HWDER-setup-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "kingdom-recomp",
+    "name": "Kingdom Recomp",
+    "game": "The Legend of Zelda: Tears of the Kingdom",
+    "shortName": "The Legend of Zelda: Tears of the Kingdom",
+    "platform": "Nintendo Switch",
+    "aliases": [],
+    "developer": "aismor",
+    "kind": "port",
+    "description": "The Legend of Zelda: Tears of the Kingdom ported to run natively on PC from the Switch version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/aismor/kingdom-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Kingdom-Setup-*-windows.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -2556,6 +2825,50 @@
     "assets": [
       {
         "pattern": "Windows-MHGURecomp.*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "mhgurecomp-ps5",
+    "name": "MHGURecomp PS5",
+    "game": "Monster Hunter Generations Ultimate",
+    "shortName": "Monster Hunter Generations Ultimate",
+    "platform": "Nintendo Switch",
+    "aliases": [
+      "Monster Hunter Generations Ultimate (MHGURecomp-PS5)"
+    ],
+    "developer": "Fiqiri-Arifi",
+    "kind": "port",
+    "description": "Monster Hunter Generations Ultimate ported to run natively on PC from the Switch version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Fiqiri-Arifi/MHGURecomp-PS5",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "MHGU-PS5-Helper-*-win-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -3706,6 +4019,52 @@
     "mods": []
   },
   {
+    "id": "pokela-victor",
+    "name": "PokeLA Victor",
+    "game": "Pokémon Legends: Arceus",
+    "shortName": "Pokémon Legends: Arceus",
+    "platform": "Nintendo Switch",
+    "aliases": [],
+    "developer": "retropcp",
+    "kind": "port",
+    "description": "Pokémon Legends: Arceus ported to run natively on PC from the Switch version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/retropcp/PokeLA-Victor",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "PokeLA-Victor-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "pokev-recomp",
     "name": "PokeV Recomp",
     "game": "Pokémon Violet",
@@ -3962,6 +4321,96 @@
     "assets": [
       {
         "pattern": "KartRecomp-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "reluxe",
+    "name": "Reluxe",
+    "game": "New Super Mario Bros. U Deluxe",
+    "shortName": "New Super Mario Bros. U Deluxe",
+    "platform": "Nintendo Switch",
+    "aliases": [],
+    "developer": "gminustwo",
+    "kind": "port",
+    "description": "New Super Mario Bros. U Deluxe ported to run natively on PC from the Switch version.",
+    "requirement": "",
+    "features": [
+      "mods"
+    ],
+    "repositoryUrl": "https://github.com/gminustwo/reluxe",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Reluxe-*-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "remeat",
+    "name": "ReMeat",
+    "game": "Super Meat Boy",
+    "shortName": "Super Meat Boy",
+    "platform": "Nintendo Switch",
+    "aliases": [],
+    "developer": "nvd123-YT",
+    "kind": "port",
+    "description": "Super Meat Boy ported to run natively on PC from the Switch version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/nvd123-YT/ReMeat",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ReMeat-windows.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -4323,6 +4772,48 @@
     "mods": []
   },
   {
+    "id": "smg2-pc-recomp",
+    "name": "Galaxy Recomp",
+    "game": "Super Mario Galaxy 2",
+    "shortName": "Super Mario Galaxy 2",
+    "platform": "Nintendo Switch",
+    "aliases": [],
+    "developer": "Lucas-blip-png",
+    "kind": "port",
+    "description": "Super Mario Galaxy 2 ported to run natively on PC from the Switch version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Lucas-blip-png/smg2-pc-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Galaxy-Setup-*+24bdda73-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "smm2-dx",
     "name": "SMM2Recomp DX",
     "game": "Super Mario Maker 2",
@@ -4531,6 +5022,94 @@
     "assets": [
       {
         "pattern": "sp2recomp-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "spaceship",
+    "name": "Spaceship",
+    "game": "Pikmin 1",
+    "shortName": "Pikmin 1",
+    "platform": "Nintendo Switch",
+    "aliases": [],
+    "developer": "gminustwo",
+    "kind": "port",
+    "description": "Pikmin 1 ported to run natively on PC from the Switch version.",
+    "requirement": "",
+    "features": [
+      "mods"
+    ],
+    "repositoryUrl": "https://github.com/gminustwo/spaceship",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Spaceship-*-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "spaceship3",
+    "name": "Spaceship 3",
+    "game": "Pikmin 3 Deluxe",
+    "shortName": "Pikmin 3 Deluxe",
+    "platform": "Nintendo Switch",
+    "aliases": [],
+    "developer": "gminustwo",
+    "kind": "port",
+    "description": "Pikmin 3 Deluxe ported to run natively on PC from the Switch version.",
+    "requirement": "",
+    "features": [
+      "mods"
+    ],
+    "repositoryUrl": "https://github.com/gminustwo/spaceship3",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Spaceship3-*-windows.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -4810,6 +5389,96 @@
     "mods": []
   },
   {
+    "id": "supernova1",
+    "name": "SuperNova1",
+    "game": "Super Mario Galaxy",
+    "shortName": "Super Mario Galaxy",
+    "platform": "Nintendo Switch",
+    "aliases": [],
+    "developer": "gminustwo",
+    "kind": "port",
+    "description": "Super Mario Galaxy ported to run natively on PC from the Switch version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods"
+    ],
+    "repositoryUrl": "https://github.com/gminustwo/SuperNova1",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SuperNova1-*-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "supernova2",
+    "name": "SuperNova2",
+    "game": "Super Mario Galaxy 2",
+    "shortName": "Super Mario Galaxy 2",
+    "platform": "Nintendo Switch",
+    "aliases": [],
+    "developer": "gminustwo",
+    "kind": "port",
+    "description": "Super Mario Galaxy 2 ported to run natively on PC from the Switch version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods"
+    ],
+    "repositoryUrl": "https://github.com/gminustwo/SuperNova2",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SuperNova2-*-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "superstarsrecomp",
     "name": "SuperstarsRecomp",
     "game": "Mario Party Superstars",
@@ -5019,6 +5688,48 @@
     "assets": [
       {
         "pattern": "SwShRecomp-*-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "tantei-recomp",
+    "name": "Famicom Detective Club",
+    "game": "Famicom Detective Club",
+    "shortName": "Famicom Detective Club",
+    "platform": "Nintendo Switch",
+    "aliases": [],
+    "developer": "bpwhelan",
+    "kind": "port",
+    "description": "Famicom Detective Club ported to run natively on PC from the Switch version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/bpwhelan/Tantei-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Tantei-Recomp-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -5930,6 +6641,51 @@
     "assets": [
       {
         "pattern": "XCX-Setup-*-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "xrabbids",
+    "name": "XRabbids",
+    "game": "Mario + Rabbids Kingdom Battle",
+    "shortName": "Mario + Rabbids Kingdom Battle",
+    "platform": "Nintendo Switch",
+    "aliases": [],
+    "developer": "MobiusRJ",
+    "kind": "port",
+    "description": "Mario + Rabbids Kingdom Battle ported to run natively on PC from the Switch version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods"
+    ],
+    "repositoryUrl": "https://github.com/MobiusRJ/XRabbids",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "XRabbids-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }

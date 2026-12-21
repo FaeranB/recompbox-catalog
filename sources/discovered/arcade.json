@@ -364,6 +364,51 @@
     "mods": []
   },
   {
+    "id": "arabian-fight-static-recompilation",
+    "name": "Arabian Fight",
+    "game": "Arabian Fight",
+    "shortName": "Arabian Fight",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "LUCKYnWILD",
+    "kind": "port",
+    "description": "Arabian Fight ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/LUCKYnWILD/Arabian-Fight-Static-Recompilation",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ArabianFight-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "arcade-gdx",
     "name": "Mario Kart GP DX - Ultimate",
     "game": "Mario Kart Arcade GP DX",
@@ -571,6 +616,48 @@
     "assets": [
       {
         "pattern": "Breakers-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "cab603",
+    "name": "Cab603",
+    "game": "Daytona USA 2: Power Edition",
+    "shortName": "Daytona USA 2: Power Edition",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "robotdevl1",
+    "kind": "port",
+    "description": "Daytona USA 2: Power Edition ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/robotdevl1/Cab603",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Cab603-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -867,6 +954,50 @@
     "assets": [
       {
         "pattern": "VC3Recomp-*-Windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "cobra-the-arcade-recomp",
+    "name": "Cobra The Arcade Recomp",
+    "game": "Cobra The Arcade",
+    "shortName": "Cobra The Arcade",
+    "platform": "Arcade",
+    "aliases": [
+      "Cobra The Arcade (Cobra The Arcade Recomp)"
+    ],
+    "developer": "davidptrssvea",
+    "kind": "port",
+    "description": "Cobra The Arcade ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/davidptrssvea/Cobra-The-Arcade-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Cobra-The-Arcade-RC3-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -2745,6 +2876,90 @@
     "mods": []
   },
   {
+    "id": "hotd-4-special-recomp",
+    "name": "HOTD4 Special Local Builder",
+    "game": "The House of the Dead 4 Special",
+    "shortName": "The House of the Dead 4 Special",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "davidptrssvea",
+    "kind": "port",
+    "description": "The House of the Dead 4 Special ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/davidptrssvea/HOTD-4-Special-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "HOTD4SP-Local-Builder-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "hotd-ex-recomp",
+    "name": "The House of the Dead EX Windows Local Builder",
+    "game": "The House of the Dead EX",
+    "shortName": "The House of the Dead EX",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "davidptrssvea",
+    "kind": "port",
+    "description": "The House of the Dead EX ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/davidptrssvea/HOTD-EX-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "HOTDEX-Local-Builder-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "hotd3-recomp",
     "name": "HOTD3 Recompiled",
     "game": "The House of the Dead III",
@@ -3301,6 +3516,48 @@
     "assets": [
       {
         "pattern": "KI1Recomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "klax-recomp",
+    "name": "Klax",
+    "game": "Klax",
+    "shortName": "Klax",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "andusro5-sketch",
+    "kind": "port",
+    "description": "Klax ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/andusro5-sketch/Klax-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Klax-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -4814,6 +5071,50 @@
     "mods": []
   },
   {
+    "id": "outrun2sp-pc-recomp",
+    "name": "OutRun2SP PC Recomp",
+    "game": "OutRun 2 SP SDX",
+    "shortName": "OutRun 2 SP SDX",
+    "platform": "Arcade",
+    "aliases": [
+      "OutRun 2 SP SDX (OutRun2SP PC Recomp)"
+    ],
+    "developer": "evilcorp-ai",
+    "kind": "port",
+    "description": "OutRun 2 SP SDX ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/evilcorp-ai/OutRun2SP-PC-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "OutRun2SP-Win64-Recomp-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "outrunners-port",
     "name": "OutRunners Port",
     "game": "OutRunners",
@@ -5017,6 +5318,50 @@
     "assets": [
       {
         "pattern": "ProjectRedDoor-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "puzzlerecomp",
+    "name": "Super Puzzle Fighter II Recomp",
+    "game": "Super Puzzle Fighter II Turbo",
+    "shortName": "Super Puzzle Fighter II Turbo",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "pierpa86",
+    "kind": "port",
+    "description": "Super Puzzle Fighter II Turbo ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/pierpa86/PuzzleRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "PuzzleRecomp-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -5407,6 +5752,138 @@
     "assets": [
       {
         "pattern": "ReplicantGaiden-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "replicantlayerzero",
+    "name": "ReplicantLayerZero",
+    "game": "RayForce",
+    "shortName": "RayForce",
+    "platform": "Arcade",
+    "aliases": [
+      "RayForce (ReplicantLayerZero)"
+    ],
+    "developer": "DanimanX",
+    "kind": "port",
+    "description": "RayForce ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/DanimanX/ReplicantLayerZero",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ReplicantLayerZero-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "rtype-collection-recomp",
+    "name": "R-Type Collection Recompiled",
+    "game": "R-Type Collection",
+    "shortName": "R-Type Collection",
+    "platform": "Arcade",
+    "aliases": [
+      "R-Type Collection (R-Type Collection Recompiled)"
+    ],
+    "developer": "jnoundu89",
+    "kind": "port",
+    "description": "R-Type Collection ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/jnoundu89/rtype-collection-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "R-Type-Collection-Recompiled-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "run-and-gun-2-recomp",
+    "name": "Run and Gun 2 Recomp",
+    "game": "Run and Gun 2",
+    "shortName": "Run and Gun 2",
+    "platform": "Arcade",
+    "aliases": [
+      "Run and Gun 2 (Run and Gun 2 Recomp)"
+    ],
+    "developer": "lovemakerz",
+    "kind": "port",
+    "description": "Run and Gun 2 ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/lovemakerz/Run-And-Gun-2-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "RunAndGun2-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -6864,6 +7341,50 @@
     "mods": []
   },
   {
+    "id": "tgm-decomp",
+    "name": "Tgm Decomp",
+    "game": "Tetris: The Grand Master",
+    "shortName": "Tetris: The Grand Master",
+    "platform": "Arcade",
+    "aliases": [
+      "Tetris: The Grand Master (tgm-decomp)"
+    ],
+    "developer": "retro-meister",
+    "kind": "port",
+    "description": "Tetris: The Grand Master ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/retro-meister/tgm-decomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "TGM-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "tgmrecomp",
     "name": "TGMRecomp",
     "game": "Tetris The Grand Master",
@@ -7458,6 +7979,50 @@
     "assets": [
       {
         "pattern": "UltraCombo-Windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "umk3-rust",
+    "name": "Umk3 Rust",
+    "game": "Ultimate Mortal Kombat 3",
+    "shortName": "Ultimate Mortal Kombat 3",
+    "platform": "Arcade",
+    "aliases": [
+      "Ultimate Mortal Kombat 3 (umk3-rust)"
+    ],
+    "developer": "DabDavis",
+    "kind": "port",
+    "description": "Ultimate Mortal Kombat 3 ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/DabDavis/umk3-rust",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "umk3-windows-x86_64.zip",
         "os": "windows",
         "arch": "x64"
       }

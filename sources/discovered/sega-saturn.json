@@ -131,6 +131,50 @@
     "mods": []
   },
   {
+    "id": "dfrecomp",
+    "name": "DFRecomp",
+    "game": "Deep Fear",
+    "shortName": "Deep Fear",
+    "platform": "Sega Saturn",
+    "aliases": [],
+    "developer": "desmou",
+    "kind": "port",
+    "description": "Deep Fear ported to run natively on PC from the Saturn version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/desmou/DFRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Deep-Fear-Recomp-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "fighters-megamix-recomp",
     "name": "Fighters Megamix Recomp",
     "game": "Fighters Megamix",
@@ -272,6 +316,50 @@
       "--disc",
       "{source}"
     ],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "hornet",
+    "name": "Hornet",
+    "game": "Daytona USA",
+    "shortName": "Daytona USA",
+    "platform": "Sega Saturn",
+    "aliases": [
+      "Daytona USA (Hornet)"
+    ],
+    "developer": "danisandoval",
+    "kind": "port",
+    "description": "Daytona USA ported to run natively on PC from the Saturn version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/danisandoval/Hornet",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Hornet-*-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
     "sourceFile": "",
     "parentSet": "",
     "tools": [],
@@ -713,6 +801,50 @@
     "mods": []
   },
   {
+    "id": "stratos",
+    "name": "Stratos",
+    "game": "Sega Rally Championship",
+    "shortName": "Sega Rally Championship",
+    "platform": "Sega Saturn",
+    "aliases": [],
+    "developer": "danisandoval",
+    "kind": "port",
+    "description": "Sega Rally Championship ported to run natively on PC from the Saturn version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/danisandoval/Stratos",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Stratos-*-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "thunderman",
     "name": "Ald3baran",
     "game": "Rayman",
@@ -786,6 +918,51 @@
     "assets": [
       {
         "pattern": "Virus-SaturnRecomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "voctrecomp",
+    "name": "VOCTRecomp",
+    "game": "Cyber Troopers Virtual-On",
+    "shortName": "Cyber Troopers Virtual-On",
+    "platform": "Sega Saturn",
+    "aliases": [],
+    "developer": "desmou",
+    "kind": "port",
+    "description": "Cyber Troopers Virtual-On ported to run natively on PC from the Saturn version.",
+    "requirement": "",
+    "features": [
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/desmou/VOCTRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Virtual-On-Cyber-Troopers-Recomp-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }

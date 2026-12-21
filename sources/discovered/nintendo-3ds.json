@@ -134,6 +134,95 @@
     "mods": []
   },
   {
+    "id": "acnl-recomp",
+    "name": "ACNL Recomp",
+    "game": "Animal Crossing: New Leaf",
+    "shortName": "Animal Crossing: New Leaf",
+    "platform": "Nintendo 3DS",
+    "aliases": [],
+    "developer": "Lucas4411",
+    "kind": "port",
+    "description": "Animal Crossing: New Leaf ported to run natively on PC from the 3DS version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Lucas4411/ACNL-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ACNL-Portable-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "acnlrecomp",
+    "name": "Animal Crossing: New Leaf Recomp: the program",
+    "game": "Animal Crossing: New Leaf",
+    "shortName": "Animal Crossing: New Leaf",
+    "platform": "Nintendo 3DS",
+    "aliases": [],
+    "developer": "VHBC",
+    "kind": "port",
+    "description": "Animal Crossing: New Leaf ported to run natively on PC from the 3DS version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/VHBC/ACNLRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ACNL-Recomp-2026-12-12.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "albs",
     "name": "A Link Between Screens",
     "game": "The Legend of Zelda: A Link Between Worlds",
@@ -180,6 +269,50 @@
     "mods": []
   },
   {
+    "id": "albw",
+    "name": "ALBW",
+    "game": "The Legend of Zelda: A Link Between Worlds",
+    "shortName": "The Legend of Zelda: A Link Between Worlds",
+    "platform": "Nintendo 3DS",
+    "aliases": [
+      "The Legend of Zelda: A Link Between Worlds (ALBW)"
+    ],
+    "developer": "Benjifilly",
+    "kind": "port",
+    "description": "The Legend of Zelda: A Link Between Worlds ported to run natively on PC from the 3DS version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Benjifilly/ALBW",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ALBW-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "albw-native",
     "name": "Albw Native",
     "game": "The Legend of Zelda: A Link Between Worlds",
@@ -210,6 +343,50 @@
     "assets": [
       {
         "pattern": "ALBW-windows-*-experimental.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "albw-pc-recomp",
+    "name": "ALBW PC",
+    "game": "The Legend of Zelda: A Link Between Worlds",
+    "shortName": "The Legend of Zelda: A Link Between Worlds",
+    "platform": "Nintendo 3DS",
+    "aliases": [],
+    "developer": "LinkFarore",
+    "kind": "port",
+    "description": "The Legend of Zelda: A Link Between Worlds ported to run natively on PC from the 3DS version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/LinkFarore/ALBW-PC-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ALBW-PC-Recomp-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -569,6 +746,51 @@
     "mods": []
   },
   {
+    "id": "extremefighters",
+    "name": "ExtremeFighters",
+    "game": "Dragon Ball Z: Extreme Butoden",
+    "shortName": "Dragon Ball Z: Extreme Butoden",
+    "platform": "Nintendo 3DS",
+    "aliases": [],
+    "developer": "kensaiken",
+    "kind": "port",
+    "description": "Dragon Ball Z: Extreme Butoden ported to run natively on PC from the 3DS version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/kensaiken/ExtremeFighters",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ExtremeFighters_Instalador.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "face-raiders-pc",
     "name": "Face Raiders PC",
     "game": "Face Raiders",
@@ -906,6 +1128,50 @@
     "assets": [
       {
         "pattern": "Lorule-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "masakado",
+    "name": "Masakado",
+    "game": "Shin Megami Tensei IV",
+    "shortName": "Shin Megami Tensei IV",
+    "platform": "Nintendo 3DS",
+    "aliases": [],
+    "developer": "K1ngst0m",
+    "kind": "port",
+    "description": "Shin Megami Tensei IV ported to run natively on PC from the 3DS version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/K1ngst0m/Masakado",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Masakado-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -1324,6 +1590,96 @@
     "mods": []
   },
   {
+    "id": "professor-layton-azran-legacy-recomp",
+    "name": "Professor Layton and the Azran Legacy Recomp",
+    "game": "Professor Layton and the Azran Legacy",
+    "shortName": "Professor Layton and the Azran Legacy",
+    "platform": "Nintendo 3DS",
+    "aliases": [],
+    "developer": "joao-rab",
+    "kind": "port",
+    "description": "Professor Layton and the Azran Legacy ported to run natively on PC from the 3DS version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods"
+    ],
+    "repositoryUrl": "https://github.com/joao-rab/professor-layton-azran-legacy-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "LaytonAzranLegacy-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "professor-layton-miracle-mask-recomp",
+    "name": "Professor Layton and the Miracle Mask Recomp",
+    "game": "Professor Layton and the Miracle Mask",
+    "shortName": "Professor Layton and the Miracle Mask",
+    "platform": "Nintendo 3DS",
+    "aliases": [],
+    "developer": "joao-rab",
+    "kind": "port",
+    "description": "Professor Layton and the Miracle Mask ported to run natively on PC from the 3DS version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods"
+    ],
+    "repositoryUrl": "https://github.com/joao-rab/professor-layton-miracle-mask-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "LaytonMiracleMask-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "project-glitterstar-recompiled",
     "name": "Project Glitterstar",
     "game": "Paper Mario: Sticker Star",
@@ -1498,6 +1854,97 @@
     "mods": []
   },
   {
+    "id": "recomp-force",
+    "name": "Recomp Force",
+    "game": "Metroid Prime: Federation Force",
+    "shortName": "Metroid Prime: Federation Force",
+    "platform": "Nintendo 3DS",
+    "aliases": [],
+    "developer": "gminustwo",
+    "kind": "port",
+    "description": "Metroid Prime: Federation Force ported to run natively on PC from the 3DS version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/gminustwo/recomp-force",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "recomp-force-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "restyle-3d",
+    "name": "ReStyle 3D",
+    "game": "FabStyle",
+    "shortName": "FabStyle",
+    "platform": "Nintendo 3DS",
+    "aliases": [],
+    "developer": "gomualbe",
+    "kind": "port",
+    "description": "FabStyle ported to run natively on PC from the 3DS version.",
+    "requirement": "",
+    "features": [
+      "mods"
+    ],
+    "repositoryUrl": "https://github.com/gomualbe/restyle-3d",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "FabStyle-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "shin-megami-tensei-iv-pc-recompiled",
     "name": "Mikado",
     "game": "Shin Megami Tensei IV",
@@ -1586,6 +2033,48 @@
     "mods": []
   },
   {
+    "id": "sonic-generations-pc",
+    "name": "Sonic Generations (3DS)",
+    "game": "Sonic Generations",
+    "shortName": "Sonic Generations",
+    "platform": "Nintendo 3DS",
+    "aliases": [],
+    "developer": "meandmydawgcoco-collab",
+    "kind": "port",
+    "description": "Sonic Generations ported to run natively on PC from the 3DS version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/meandmydawgcoco-collab/sonic-generations-pc",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SonicGenerationsPC-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "sticker-star-pc",
     "name": "Paper Mario Sticker Star PC Remastered",
     "game": "Paper Mario: Sticker Star",
@@ -1631,6 +2120,48 @@
     "mods": []
   },
   {
+    "id": "super-mario-land-recomp",
+    "name": "Contributing",
+    "game": "Super Mario Land",
+    "shortName": "Super Mario Land",
+    "platform": "Nintendo 3DS",
+    "aliases": [],
+    "developer": "omegakatana92",
+    "kind": "port",
+    "description": "Super Mario Land ported to run natively on PC from the 3DS version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/omegakatana92/Super-Mario-Land-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Super.Mario.Land.*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "supersmashbros3dsrecomp",
     "name": "Super Smash Bros. 3DS Recompiled",
     "game": "Super Smash Bros. for Nintendo 3DS",
@@ -1659,6 +2190,50 @@
     "assets": [
       {
         "pattern": "smash-3ds-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "superstar-saga-pc",
+    "name": "Mario & Luigi: Superstar Saga + Bowser's Minions PC (3DS)",
+    "game": "Mario & Luigi: Superstar Saga + Bowser's Minions",
+    "shortName": "Mario & Luigi: Superstar Saga + Bowser's Minions",
+    "platform": "Nintendo 3DS",
+    "aliases": [],
+    "developer": "meandmydawgcoco-collab",
+    "kind": "port",
+    "description": "Mario & Luigi: Superstar Saga + Bowser's Minions ported to run natively on PC from the 3DS version.",
+    "requirement": "",
+    "features": [
+      "high-fps"
+    ],
+    "repositoryUrl": "https://github.com/meandmydawgcoco-collab/superstar-saga-pc",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SuperstarSagaPC-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }

@@ -300,6 +300,90 @@
     "mods": []
   },
   {
+    "id": "battle-of-z-static-decompilation",
+    "name": "Battle of Z PC",
+    "game": "Dragon Ball Z: Battle of Z",
+    "shortName": "Dragon Ball Z: Battle of Z",
+    "platform": "Sony Playstation 3",
+    "aliases": [],
+    "developer": "SayaModding",
+    "kind": "port",
+    "description": "Dragon Ball Z: Battle of Z ported to run natively on PC from the PlayStation 3 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/SayaModding/battle-of-z-static-decompilation",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "battle-of-z-static-decompilation-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "battride-recomp",
+    "name": "Kamen Rider: Battride War — PC Native Recompilation (battride-Recomp)",
+    "game": "Kamen Rider: Battride War",
+    "shortName": "Kamen Rider: Battride War",
+    "platform": "Sony Playstation 3",
+    "aliases": [],
+    "developer": "CrimsonSZ-Q",
+    "kind": "port",
+    "description": "Kamen Rider: Battride War ported to run natively on PC from the PlayStation 3 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/CrimsonSZ-Q/battride-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Windows-BattrideRecomp-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "battride-war-recomp",
     "name": "Battride War Recomp",
     "game": "Kamen Rider: Battride War",
@@ -678,6 +762,50 @@
     "assets": [
       {
         "pattern": "DemonsSoulsRecomp-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "digimon-asr-pc-port",
+    "name": "Digimon ASR PC Port",
+    "game": "Digimon All-Star Rumble",
+    "shortName": "Digimon All-Star Rumble",
+    "platform": "Sony Playstation 3",
+    "aliases": [
+      "Digimon All-Star Rumble (Digimon ASR PC Port)"
+    ],
+    "developer": "abdellahberrada28-source",
+    "kind": "port",
+    "description": "Digimon All-Star Rumble ported to run natively on PC from the PlayStation 3 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/abdellahberrada28-source/digimon-asr-pc-port",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Digimon-ASR-PC-Port-Windows.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -1346,6 +1474,50 @@
     "mods": []
   },
   {
+    "id": "hdfury-recomp",
+    "name": "Hdfury Recomp",
+    "game": "Wipeout HD / Fury",
+    "shortName": "Wipeout HD / Fury",
+    "platform": "Sony Playstation 3",
+    "aliases": [
+      "Wipeout HD / Fury (hdfury-recomp)"
+    ],
+    "developer": "iKadmium",
+    "kind": "port",
+    "description": "Wipeout HD / Fury ported to run natively on PC from the PlayStation 3 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/iKadmium/hdfury-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "hdfury-recomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "hot-shots-golf-ps3-recomp",
     "name": "Everybody's Golf 6",
     "game": "Hot Shots Golf: World Invitational",
@@ -1562,6 +1734,50 @@
     "mods": []
   },
   {
+    "id": "initiald-ps3recomp",
+    "name": "InitialD",
+    "game": "Initial D Extreme Stage",
+    "shortName": "Initial D Extreme Stage",
+    "platform": "Sony Playstation 3",
+    "aliases": [
+      "Initial D Extreme Stage (InitialD port)"
+    ],
+    "developer": "riverzhou",
+    "kind": "port",
+    "description": "Initial D Extreme Stage ported to run natively on PC from the PlayStation 3 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/riverzhou/InitialD-ps3recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "InitialD-Port-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "jetpackjoyride-pc-recomp",
     "name": "Jetpack Joyride Deluxe (PS3) / JetpackJoyride-PC-recomp (scandro1d)",
     "game": "Jetpack Joyride Deluxe",
@@ -1634,6 +1850,178 @@
     "assets": [
       {
         "pattern": "jsp-*-portable.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "k2xpc",
+    "name": "K2XPC",
+    "game": "Killzone 2",
+    "shortName": "Killzone 2",
+    "platform": "Sony Playstation 3",
+    "aliases": [],
+    "developer": "dodoflump",
+    "kind": "port",
+    "description": "Killzone 2 ported to run natively on PC from the PlayStation 3 version.",
+    "requirement": "",
+    "features": [
+      "high-fps"
+    ],
+    "repositoryUrl": "https://github.com/dodoflump/K2XPC",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "K2XPC-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "littlebigplanethub",
+    "name": "LittleBigPlanet Collection",
+    "game": "LittleBigPlanet",
+    "shortName": "LittleBigPlanet",
+    "platform": "Sony Playstation 3",
+    "aliases": [],
+    "developer": "MrPinguimBr",
+    "kind": "port",
+    "description": "LittleBigPlanet ported to run natively on PC from the PlayStation 3 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/MrPinguimBr/LittleBigPlanetHub",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "LittleBigPlanetCollection-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "littlebigrecomp",
+    "name": "LittleBigRecomp",
+    "game": "LittleBigPlanet",
+    "shortName": "LittleBigPlanet",
+    "platform": "Sony Playstation 3",
+    "aliases": [],
+    "developer": "meandmydawgcoco-collab",
+    "kind": "port",
+    "description": "LittleBigPlanet ported to run natively on PC from the PlayStation 3 version.",
+    "requirement": "",
+    "features": [
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/meandmydawgcoco-collab/LittleBigRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "LittleBigPlanet-OneClick-Windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "macross30-releases",
+    "name": "Macross 30: Voices across the Galaxy",
+    "game": "Macross 30: Voices across the Galaxy",
+    "shortName": "Macross 30: Voices across the Galaxy",
+    "platform": "Sony Playstation 3",
+    "aliases": [],
+    "developer": "saintiron82",
+    "kind": "port",
+    "description": "Macross 30: Voices across the Galaxy ported to run natively on PC from the PlayStation 3 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/saintiron82/macross30-releases",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Macross30-program-*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -1735,6 +2123,96 @@
     "mods": []
   },
   {
+    "id": "mlb-15-recomp",
+    "name": "MLB 15",
+    "game": "MLB 15: The Show",
+    "shortName": "MLB 15: The Show",
+    "platform": "Sony Playstation 3",
+    "aliases": [],
+    "developer": "kelvin-quida",
+    "kind": "port",
+    "description": "MLB 15: The Show ported to run natively on PC from the PlayStation 3 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/kelvin-quida/mlb-15-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "MLB15Recomp-*-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "mlb-16-recomp",
+    "name": "MLB 16",
+    "game": "MLB The Show 16",
+    "shortName": "MLB The Show 16",
+    "platform": "Sony Playstation 3",
+    "aliases": [],
+    "developer": "kelvin-quida",
+    "kind": "port",
+    "description": "MLB The Show 16 ported to run natively on PC from the PlayStation 3 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/kelvin-quida/mlb-16-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "MLB16Recomp-*-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "mnr-pc-public",
     "name": "ModNation Racers PC (public edition)",
     "game": "ModNation Racers",
@@ -1812,6 +2290,50 @@
     "assets": [
       {
         "pattern": "MotorStormPR-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "ncaafootball14-ps3recomp",
+    "name": "NCAA Football 14 — PS3 static recompilation",
+    "game": "NCAA Football 14",
+    "shortName": "NCAA Football 14",
+    "platform": "Sony Playstation 3",
+    "aliases": [],
+    "developer": "LtCheeseburger",
+    "kind": "port",
+    "description": "NCAA Football 14 ported to run natively on PC from the PlayStation 3 version.",
+    "requirement": "",
+    "features": [
+      "high-fps"
+    ],
+    "repositoryUrl": "https://github.com/LtCheeseburger/NCAAFootball14-PS3Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "NCAAFootball14-PS3Recomp-*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -2159,6 +2681,98 @@
     "assets": [
       {
         "pattern": "project-vekta-*-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "ps3nhl14recomp",
+    "name": "NHL 14 Native",
+    "game": "NHL 14",
+    "shortName": "NHL 14",
+    "platform": "Sony Playstation 3",
+    "aliases": [],
+    "developer": "csrpfivem",
+    "kind": "port",
+    "description": "NHL 14 ported to run natively on PC from the PlayStation 3 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/csrpfivem/PS3NHL14Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "NHL-14-Native_*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "ps3nhl15recomp",
+    "name": "NHL 15 Native",
+    "game": "NHL 15",
+    "shortName": "NHL 15",
+    "platform": "Sony Playstation 3",
+    "aliases": [],
+    "developer": "csrpfivem",
+    "kind": "port",
+    "description": "NHL 15 ported to run natively on PC from the PlayStation 3 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/csrpfivem/PS3NHL15Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "NHL-15-Native_*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -2723,6 +3337,48 @@
     "assets": [
       {
         "pattern": "RidgeRacer7--QilinRecomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "simpsons-recomp",
+    "name": "Simpsons Recomp",
+    "game": "The Simpsons Game",
+    "shortName": "The Simpsons Game",
+    "platform": "Sony Playstation 3",
+    "aliases": [],
+    "developer": "Jous99",
+    "kind": "port",
+    "description": "The Simpsons Game ported to run natively on PC from the PlayStation 3 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Jous99/simpsons-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "simpsons-recomp-*-windows-x64-tools.zip",
         "os": "windows",
         "arch": "x64"
       }

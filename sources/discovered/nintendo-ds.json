@@ -174,6 +174,48 @@
     "mods": []
   },
   {
+    "id": "cpor-nds-recomp",
+    "name": "Cpor Nds Recomp",
+    "game": "Castlevania: Portrait of Ruin",
+    "shortName": "Castlevania: Portrait of Ruin",
+    "platform": "Nintendo DS",
+    "aliases": [],
+    "developer": "Neguchads",
+    "kind": "port",
+    "description": "Castlevania: Portrait of Ruin ported to run natively on PC from the DS version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Neguchads/cpor-nds-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "CPOR-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "digimon-super-xros-wars-recomp",
     "name": "Digimon Super Xros Wars Recomp",
     "game": "Digimon Story: Super Xros Wars Red",
@@ -396,6 +438,52 @@
     "mods": []
   },
   {
+    "id": "dragon-ball-z-attack-of-the-saiyans-enhanced",
+    "name": "Dragon Ball Z: Attack of the Saiyans Enhanced",
+    "game": "Dragon Ball Z: Attack of the Saiyans",
+    "shortName": "Dragon Ball Z: Attack of the Saiyans",
+    "platform": "Nintendo DS",
+    "aliases": [],
+    "developer": "mogelpeter",
+    "kind": "port",
+    "description": "Dragon Ball Z: Attack of the Saiyans ported to run natively on PC from the DS version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/mogelpeter/Dragon-Ball-Z-Attack-of-the-Saiyans-Enhanced",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "release-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "dragon-quest-ix-modern",
     "name": "Dragon Quest IX Modern",
     "game": "Dragon Quest IX: Sentinels of the Starry Skies",
@@ -569,6 +657,50 @@
     "mods": []
   },
   {
+    "id": "egg-of-time-vita",
+    "name": "Egg of Time Vita",
+    "game": "Chrono Trigger",
+    "shortName": "Chrono Trigger",
+    "platform": "Nintendo DS",
+    "aliases": [
+      "Chrono Trigger (Egg of Time Vita)"
+    ],
+    "developer": "HctrRB",
+    "kind": "port",
+    "description": "Chrono Trigger ported to run natively on PC from the DS version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/HctrRB/egg-of-time-vita",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "EggOfTime-Vita-Builder-*-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "eidos",
     "name": "Eidos",
     "game": "Pokemon Black / Pokemon White",
@@ -645,6 +777,51 @@
     "assets": [
       {
         "pattern": "FFCCEOT-Recomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "fsae-recomp",
+    "name": "Four Swords Anniversary Recomp",
+    "game": "The Legend of Zelda: Four Swords - Anniversary Edition",
+    "shortName": "The Legend of Zelda: Four Swords - Anniversary Edition",
+    "platform": "Nintendo DS",
+    "aliases": [],
+    "developer": "Shabbypenguin",
+    "kind": "port",
+    "description": "The Legend of Zelda: Four Swords - Anniversary Edition ported to run natively on PC from the DS version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/Shabbypenguin/FSAE-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "FourSwordsRecomp-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -1407,6 +1584,94 @@
     "mods": []
   },
   {
+    "id": "nitro-native",
+    "name": "NTR Native",
+    "game": "Pokémon Black Version",
+    "shortName": "Pokémon Black Version",
+    "platform": "Nintendo DS",
+    "aliases": [],
+    "developer": "somefosterkid",
+    "kind": "port",
+    "description": "Pokémon Black Version ported to run natively on PC from the DS version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/somefosterkid/Nitro-Native",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ntrnative-windows-x64-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "noratimestudiorecomp",
+    "name": "NoraRecomp",
+    "game": "Nora to Toki no Koubou: Kiri no Mori no Majo",
+    "shortName": "Nora to Toki no Koubou: Kiri no Mori no Majo",
+    "platform": "Nintendo DS",
+    "aliases": [],
+    "developer": "Lorentz114514",
+    "kind": "port",
+    "description": "Nora to Toki no Koubou: Kiri no Mori no Majo ported to run natively on PC from the DS version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Lorentz114514/NoraTimeStudioRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "NoraRecomp-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "nsmb-ds-vanillaplus-releases",
     "name": "NSMB DS Vanilla+",
     "game": "New Super Mario Bros.",
@@ -1509,7 +1774,7 @@
     "description": "Pokemon Black, White, Black 2, White 2, Platinum, HeartGold and SoulSilver ported to run natively on PC from the DS version.",
     "requirement": "",
     "features": [],
-    "repositoryUrl": "https://github.com/somefosterkid/ntrnative",
+    "repositoryUrl": "https://github.com/somefosterkid/Nitro-Native",
     "license": "",
     "colors": [],
     "install": "download",
@@ -2192,6 +2457,50 @@
     "mods": []
   },
   {
+    "id": "radiant-historia-recomp",
+    "name": "Radiant Historia recomp",
+    "game": "Radiant Historia",
+    "shortName": "Radiant Historia",
+    "platform": "Nintendo DS",
+    "aliases": [
+      "Radiant Historia (Radiant Historia recomp)"
+    ],
+    "developer": "billymonks",
+    "kind": "port",
+    "description": "Radiant Historia ported to run natively on PC from the DS version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/billymonks/radiant-historia-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "rh_pc.7z",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "rush05-recomp",
     "name": "Rush05 Recomp",
     "game": "Sonic Rush",
@@ -2322,6 +2631,139 @@
     "mods": []
   },
   {
+    "id": "sonicchroniclespc",
+    "name": "SonicChroniclesWide",
+    "game": "Sonic Chronicles: The Dark Brotherhood",
+    "shortName": "Sonic Chronicles: The Dark Brotherhood",
+    "platform": "Nintendo DS",
+    "aliases": [],
+    "developer": "SanicSlopball",
+    "kind": "port",
+    "description": "Sonic Chronicles: The Dark Brotherhood ported to run natively on PC from the DS version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/SanicSlopball/SonicChroniclesPC",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SonicChroniclesWide_win_c012.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "sonicrushtrilogy",
+    "name": "SonicRushWide: Rush Super Widescreen Trilogy Edition",
+    "game": "Sonic Rush",
+    "shortName": "Sonic Rush",
+    "platform": "Nintendo DS",
+    "aliases": [],
+    "developer": "SanicSlopball",
+    "kind": "port",
+    "description": "Sonic Rush ported to run natively on PC from the DS version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/SanicSlopball/SonicRushTrilogy",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SonicRushWide_win_m314.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "st-pc-recomp",
+    "name": "ST PC Recomp",
+    "game": "The Legend of Zelda: Spirit Tracks",
+    "shortName": "The Legend of Zelda: Spirit Tracks",
+    "platform": "Nintendo DS",
+    "aliases": [
+      "The Legend of Zelda: Spirit Tracks (ST-PC-Recomp)"
+    ],
+    "developer": "LinkFarore",
+    "kind": "port",
+    "description": "The Legend of Zelda: Spirit Tracks ported to run natively on PC from the DS version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/LinkFarore/ST-PC-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Spirit-Tracks-PC-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "starfox-command-native",
     "name": "Star Fox Command Native",
     "game": "Star Fox Command",
@@ -2436,6 +2878,51 @@
     "assets": [
       {
         "pattern": "SuperMario64DSRecomp-windows-x64-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "wild-world-recomped",
+    "name": "Wild World Recomped",
+    "game": "Animal Crossing: Wild World",
+    "shortName": "Animal Crossing: Wild World",
+    "platform": "Nintendo DS",
+    "aliases": [],
+    "developer": "iAMstasiak",
+    "kind": "port",
+    "description": "Animal Crossing: Wild World ported to run natively on PC from the DS version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/iAMstasiak/Wild-World-Recomped",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Wild.World.Recomped.*.zip",
         "os": "windows",
         "arch": "x64"
       }

@@ -86,6 +86,92 @@
     "mods": []
   },
   {
+    "id": "aljibaxc-recomp",
+    "name": "AljibaXC",
+    "game": "Castlevania: The Dracula X Chronicles",
+    "shortName": "Castlevania: The Dracula X Chronicles",
+    "platform": "Sony PSP",
+    "aliases": [
+      "Castlevania: The Dracula X Chronicles (AljibaXC)"
+    ],
+    "developer": "GreenStrangerJr",
+    "kind": "port",
+    "description": "Castlevania: The Dracula X Chronicles ported to run natively on PC from the Sony PSP version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/GreenStrangerJr/AljibaXC-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "AljibaXC-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "astonishia",
+    "name": "Astonishia Story",
+    "game": "Astonishia Story",
+    "shortName": "Astonishia Story",
+    "platform": "Sony PSP",
+    "aliases": [],
+    "developer": "NeonLightning",
+    "kind": "port",
+    "description": "Astonishia Story ported to run natively on PC from the Sony PSP version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/NeonLightning/astonishia",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Astonishia-Story-Windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "badman-recompiled",
     "name": "Badman Recompiled",
     "game": "Holy Invasion of Privacy, Badman! What Did I Do to Deserve This?",
@@ -114,6 +200,51 @@
     "assets": [
       {
         "pattern": "Badman_Recompiled_Windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "ben10-afva-port",
+    "name": "Ben 10: Alien Force — Vilgax Attacks (PC Port)",
+    "game": "Ben 10: Alien Force - Vilgax Attacks",
+    "shortName": "Ben 10: Alien Force - Vilgax Attacks",
+    "platform": "Sony PSP",
+    "aliases": [],
+    "developer": "Semiror78",
+    "kind": "port",
+    "description": "Ben 10: Alien Force - Vilgax Attacks ported to run natively on PC from the Sony PSP version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Semiror78/Ben10-AFVA-port",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Ben10-AFVA-port-*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -243,6 +374,134 @@
     "assets": [
       {
         "pattern": "CarnageHeartEXA-*-windows-x86.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "cod-rtv-pc",
+    "name": "Cod Rtv Pc",
+    "game": "Call of Duty: Roads to Victory",
+    "shortName": "Call of Duty: Roads to Victory",
+    "platform": "Sony PSP",
+    "aliases": [
+      "Call of Duty: Roads to Victory (cod-rtv-pc)"
+    ],
+    "developer": "ThatFrostyy",
+    "kind": "port",
+    "description": "Call of Duty: Roads to Victory ported to run natively on PC from the Sony PSP version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/ThatFrostyy/cod-rtv-pc",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "RTV-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "crash-psp-recomp",
+    "name": "Crash Bandicoot PSP Recompilation",
+    "game": "Crash Bandicoot PSP Recompilation",
+    "shortName": "Crash Bandicoot PSP Recompilation",
+    "platform": "Sony PSP",
+    "aliases": [],
+    "developer": "koksikELO",
+    "kind": "port",
+    "description": "Crash Bandicoot PSP Recompilation ported to run natively on PC from the Sony PSP version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/koksikELO/crash-psp-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "idgaf.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "crimsongem",
+    "name": "Crimson Gem Saga",
+    "game": "Crimson Gem Saga",
+    "shortName": "Crimson Gem Saga",
+    "platform": "Sony PSP",
+    "aliases": [],
+    "developer": "NeonLightning",
+    "kind": "port",
+    "description": "Crimson Gem Saga ported to run natively on PC from the Sony PSP version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/NeonLightning/crimsongem",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "CrimsonGemSaga-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -420,6 +679,50 @@
     "assets": [
       {
         "pattern": "DIVARECOMPSP-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "emotionalsense-metro",
+    "name": "EmotionalSense Metro",
+    "game": "DJMAX Portable Clazziquai Edition",
+    "shortName": "DJMAX Portable Clazziquai Edition",
+    "platform": "Sony PSP",
+    "aliases": [],
+    "developer": "burnermanx",
+    "kind": "port",
+    "description": "DJMAX Portable Clazziquai Edition ported to run natively on PC from the Sony PSP version.",
+    "requirement": "",
+    "features": [
+      "high-fps"
+    ],
+    "repositoryUrl": "https://github.com/burnermanx/emotionalsense-metro",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "EmotionalSense-Metro-*-windows-x86_64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -696,6 +999,48 @@
     "mods": []
   },
   {
+    "id": "hez-gta-re3",
+    "name": "Hez Gta Re3",
+    "game": "Grand Theft Auto III",
+    "shortName": "Grand Theft Auto III",
+    "platform": "Sony PSP",
+    "aliases": [],
+    "developer": "Hezkore",
+    "kind": "port",
+    "description": "Grand Theft Auto III ported to run natively on PC from the Sony PSP version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Hezkore/hez-gta-re3",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "re3-windows-amd64-d3d9.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "initialdpsponpc",
     "name": "Initial D Street Stage PSP PC",
     "game": "Initial D Street Stage",
@@ -830,6 +1175,50 @@
     "mods": []
   },
   {
+    "id": "lethal-alliance-pc-port",
+    "name": "Lethal Alliance PC Port",
+    "game": "Star Wars: Lethal Alliance",
+    "shortName": "Star Wars: Lethal Alliance",
+    "platform": "Sony PSP",
+    "aliases": [
+      "Star Wars: Lethal Alliance (Lethal Alliance PC Port)"
+    ],
+    "developer": "philippberk3l-ops",
+    "kind": "port",
+    "description": "Star Wars: Lethal Alliance ported to run natively on PC from the Sony PSP version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/philippberk3l-ops/lethal-alliance-pc-port",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Lethal-Alliance-PC-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "liinkpk-dissidia012-pc",
     "name": "Dissidia012 PC",
     "game": "Dissidia 012 Final Fantasy",
@@ -905,6 +1294,50 @@
     "assets": [
       {
         "pattern": "Lord-of-Apocalypse-Recompiled-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "lumines2-port",
+    "name": "Lumines2 Port",
+    "game": "Lumines II",
+    "shortName": "Lumines II",
+    "platform": "Sony PSP",
+    "aliases": [
+      "Lumines II (Lumines2-Port)"
+    ],
+    "developer": "AliGothenburg",
+    "kind": "port",
+    "description": "Lumines II ported to run natively on PC from the Sony PSP version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/AliGothenburg/Lumines2-Port",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Lumines2-Port-*-win64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -1435,6 +1868,50 @@
     "mods": []
   },
   {
+    "id": "popn-music-portable-2-recomp",
+    "name": "Pop'n Music Portable 2 Recomp (ULJM05959)",
+    "game": "Pop'n Music Portable 2",
+    "shortName": "Pop'n Music Portable 2",
+    "platform": "Sony PSP",
+    "aliases": [],
+    "developer": "rising-flow",
+    "kind": "port",
+    "description": "Pop'n Music Portable 2 ported to run natively on PC from the Sony PSP version.",
+    "requirement": "",
+    "features": [
+      "high-fps"
+    ],
+    "repositoryUrl": "https://github.com/rising-flow/popn-music-portable-2-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "popn2-recomp-*-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "portable-ops-native",
     "name": "Portable Ops Native",
     "game": "Metal Gear Solid: Portable Ops",
@@ -1727,6 +2204,51 @@
     "assets": [
       {
         "pattern": "Red-Wings-*-windows-x64-portable.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "rengoku",
+    "name": "Rengoku: The Tower of Purgatory",
+    "game": "Rengoku: The Tower of Purgatory",
+    "shortName": "Rengoku: The Tower of Purgatory",
+    "platform": "Sony PSP",
+    "aliases": [],
+    "developer": "NeonLightning",
+    "kind": "port",
+    "description": "Rengoku: The Tower of Purgatory ported to run natively on PC from the Sony PSP version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/NeonLightning/rengoku",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "rengoku-*-windows-x86_64.zip",
         "os": "windows",
         "arch": "x64"
       }

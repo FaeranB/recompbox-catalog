@@ -42,6 +42,52 @@
     "mods": []
   },
   {
+    "id": "alien-front-recomp",
+    "name": "Alien Front Online",
+    "game": "Alien Front Online",
+    "shortName": "Alien Front Online",
+    "platform": "Sega Dreamcast",
+    "aliases": [],
+    "developer": "artem03r",
+    "kind": "port",
+    "description": "Alien Front Online ported to run natively on PC from the Dreamcast version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/artem03r/alien-front-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "alien-front-recomp-*-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "army-men-sarges-heroes-recomp",
     "name": "Army Men: Sarge's Heroes — Recompiled",
     "game": "Army Men: Sarge's Heroes",
@@ -74,6 +120,51 @@
     "assets": [
       {
         "pattern": "army-men-sarges-heroes-recomp-v*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "berserk-recomp",
+    "name": "Sword of the Berserk - Guts' Rage",
+    "game": "Sword of the Berserk: Guts' Rage",
+    "shortName": "Sword of the Berserk: Guts' Rage",
+    "platform": "Sega Dreamcast",
+    "aliases": [],
+    "developer": "artem03r",
+    "kind": "port",
+    "description": "Sword of the Berserk: Guts' Rage ported to run natively on PC from the Dreamcast version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/artem03r/berserk-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "berserk-recomp-*-win64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -435,6 +526,50 @@
     "mods": []
   },
   {
+    "id": "floigan-bros-recomp",
+    "name": "Floigan Bros Recomp",
+    "game": "Floigan Bros.",
+    "shortName": "Floigan Bros.",
+    "platform": "Sega Dreamcast",
+    "aliases": [],
+    "developer": "ch1ppyone",
+    "kind": "port",
+    "description": "Floigan Bros. ported to run natively on PC from the Dreamcast version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/ch1ppyone/floigan-bros-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Floigan-Bros-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "hail-to-the-king-pc",
     "name": "Hail to the King PC",
     "game": "Evil Dead: Hail to the King",
@@ -739,6 +874,50 @@
     "mods": []
   },
   {
+    "id": "openmkgold",
+    "name": "OpenMKGold",
+    "game": "Mortal Kombat Gold",
+    "shortName": "Mortal Kombat Gold",
+    "platform": "Sega Dreamcast",
+    "aliases": [
+      "Mortal Kombat Gold (OpenMKGold)"
+    ],
+    "developer": "CodaLilitari",
+    "kind": "port",
+    "description": "Mortal Kombat Gold ported to run natively on PC from the Dreamcast version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/CodaLilitari/OpenMKGold",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "openmkgold-*-windows-x64-full.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "rayman2-dc-port",
     "name": "Rayman2 Dc",
     "game": "Rayman 2: The Great Escape",
@@ -809,6 +988,50 @@
     "assets": [
       {
         "pattern": "Rush2049-Windows-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "sbf-pc",
+    "name": "Sbf Pc",
+    "game": "Sega Bass Fishing",
+    "shortName": "Sega Bass Fishing",
+    "platform": "Sega Dreamcast",
+    "aliases": [
+      "Sega Bass Fishing (SBF-PC)"
+    ],
+    "developer": "zaabiman-jpg",
+    "kind": "port",
+    "description": "Sega Bass Fishing ported to run natively on PC from the Dreamcast version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/zaabiman-jpg/sbf-pc",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SBF-PC-Setup.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -993,6 +1216,51 @@
     "mods": []
   },
   {
+    "id": "spawn-demon-recomp",
+    "name": "Spawn: In The Demon's Hand",
+    "game": "Spawn: In the Demon's Hand",
+    "shortName": "Spawn: In the Demon's Hand",
+    "platform": "Sega Dreamcast",
+    "aliases": [],
+    "developer": "artem03r",
+    "kind": "port",
+    "description": "Spawn: In the Demon's Hand ported to run natively on PC from the Dreamcast version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/artem03r/spawn-demon-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "spawn-recomp-*-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "stillbleed",
     "name": "STILLBLEED",
     "game": "Illbleed",
@@ -1081,6 +1349,50 @@
     "mods": []
   },
   {
+    "id": "toycommander-dc-nativeport",
+    "name": "ToyCommander DC NativePort",
+    "game": "Toy Commander",
+    "shortName": "Toy Commander",
+    "platform": "Sega Dreamcast",
+    "aliases": [
+      "Toy Commander (ToyCommander DC NativePort)"
+    ],
+    "developer": "Phangrade-Ports",
+    "kind": "port",
+    "description": "Toy Commander ported to run natively on PC from the Dreamcast version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Phangrade-Ports/ToyCommander_DC_NativePort",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ToyCommander-port-win32-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "toycommander-qilinrecomp",
     "name": "ToyCommander QilinRecomp",
     "game": "Toy Commander",
@@ -1109,6 +1421,52 @@
     "assets": [
       {
         "pattern": "ToyRacer--QilinRecomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "unreal-tournament-dc-recomp",
+    "name": "Unreal Tournament DC Recomp",
+    "game": "Unreal Tournament",
+    "shortName": "Unreal Tournament",
+    "platform": "Sega Dreamcast",
+    "aliases": [],
+    "developer": "djultra64",
+    "kind": "port",
+    "description": "Unreal Tournament ported to run natively on PC from the Dreamcast version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/djultra64/Unreal-Tournament-DC-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Unreal-Tournament-DC-Recomp-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -1154,6 +1512,50 @@
     "assets": [
       {
         "pattern": "Voldorium-*-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "yuki-no-hi",
+    "name": "Yuki no Hi",
+    "game": "D2",
+    "shortName": "D2",
+    "platform": "Sega Dreamcast",
+    "aliases": [],
+    "developer": "Recompost",
+    "kind": "port",
+    "description": "D2 ported to run natively on PC from the Dreamcast version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Recompost/Yuki-no-Hi",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Yuki-no-Hi-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
