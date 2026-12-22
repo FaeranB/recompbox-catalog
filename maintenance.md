@@ -2,25 +2,29 @@
 
 Written by the catalog job. 3396 ports listed.
 
-## Moved (0)
+## Moved (1)
 
-None.
+GitHub reports these repositories moved. The catalog and our source files now use the new address.
 
-## Failing (11)
+- `sonic-unleashed-recompiled-ios`: Ulises-Estrad/sonic-unleashed-recompiled-ios → Ulises-Estrad/World-iOS
+
+## Failing (13)
 
 Stopped working recently. Still listed as last seen, in case it's temporary.
 
-- `a3mx` (sources/discovered/sony-psp.json): GitHub repository theweathervane/a3mx not found. Failing 2 days; still listed, removed after 7.
-- `bayo2-ps5-recomp` (sources/discovered/nintendo-switch.json): no release has an asset matching PS5Bayo2Builder-*-windows-x64.zip. Failing 5 days; still listed, removed after 7.
-- `bayo3-ps5-recomp` (sources/discovered/nintendo-switch.json): no release has an asset matching PS5Bayo3Builder-*-windows-x64.zip. Failing 5 days; still listed, removed after 7.
-- `doa4-online` (sources/discovered/microsoft-xbox-360.json): no release has an asset matching DOA4-alpha-*-win64.zip. Failing 5 days; still listed, removed after 7.
-- `eow-ps5-recomp` (sources/discovered/nintendo-switch.json): no release has an asset matching PS5EowBuilder-*-windows-x64.zip. Failing 5 days; still listed, removed after 7.
+- `a3mx` (sources/discovered/sony-psp.json): GitHub repository theweathervane/a3mx not found. Failing 3 days; still listed, removed after 7.
+- `bayo2-ps5-recomp` (sources/discovered/nintendo-switch.json): no release has an asset matching PS5Bayo2Builder-*-windows-x64.zip. Failing 6 days; still listed, removed after 7.
+- `bayo3-ps5-recomp` (sources/discovered/nintendo-switch.json): no release has an asset matching PS5Bayo3Builder-*-windows-x64.zip. Failing 6 days; still listed, removed after 7.
+- `cod-rtv-pc` (sources/discovered/sony-psp.json): no release has an asset matching RTV-Windows-x64.zip. Failing 0 days; still listed, removed after 7.
+- `doa4-online` (sources/discovered/microsoft-xbox-360.json): no release has an asset matching DOA4-alpha-*-win64.zip. Failing 6 days; still listed, removed after 7.
+- `eow-ps5-recomp` (sources/discovered/nintendo-switch.json): no release has an asset matching PS5EowBuilder-*-windows-x64.zip. Failing 6 days; still listed, removed after 7.
 - `hp-ps-xbox-recomp` (sources/discovered/microsoft-xbox.json): no release has an asset matching hpps_v*_windows.zip. Failing 3 days; still listed, removed after 7.
-- `monster-madness-revenge-of-suburbia` (sources/discovered/microsoft-xbox-360.json): GitHub repository MaxDeadBear/Monster-Madness-revenge-of-suburbia not found. Failing 5 days; still listed, removed after 7.
-- `naughtybear-restuff-rexglue-ostentation` (sources/discovered/microsoft-xbox-360.json): GitHub repository MaxDeadBear/NaughtyBear_ReStuff_rexglue-ostentation not found. Failing 5 days; still listed, removed after 7.
-- `re-cherry` (sources/discovered/microsoft-xbox-360.json): GitHub repository MaxDeadBear/Re-Cherry not found. Failing 5 days; still listed, removed after 7.
-- `totk-ps5-recomp` (sources/discovered/nintendo-switch.json): no release has an asset matching PS5TotkBuilder-*-windows-x64.zip. Failing 5 days; still listed, removed after 7.
-- `xsg-i-decomp` (sources/discovered/sony-playstation-2.json): GitHub repository designgears/xsg-i-decomp not found. Failing 0 days; still listed, removed after 7.
+- `monster-madness-revenge-of-suburbia` (sources/discovered/microsoft-xbox-360.json): GitHub repository MaxDeadBear/Monster-Madness-revenge-of-suburbia not found. Failing 6 days; still listed, removed after 7.
+- `naughtybear-restuff-rexglue-ostentation` (sources/discovered/microsoft-xbox-360.json): GitHub repository MaxDeadBear/NaughtyBear_ReStuff_rexglue-ostentation not found. Failing 6 days; still listed, removed after 7.
+- `re-cherry` (sources/discovered/microsoft-xbox-360.json): GitHub repository MaxDeadBear/Re-Cherry not found. Failing 6 days; still listed, removed after 7.
+- `shield-recomp` (sources/discovered/sony-playstation-2.json): GitHub repository creamyisatranny-cpu/shield-recomp not found. Failing 0 days; still listed, removed after 7.
+- `totk-ps5-recomp` (sources/discovered/nintendo-switch.json): no release has an asset matching PS5TotkBuilder-*-windows-x64.zip. Failing 6 days; still listed, removed after 7.
+- `xsg-i-decomp` (sources/discovered/sony-playstation-2.json): GitHub repository designgears/xsg-i-decomp not found. Failing 1 days; still listed, removed after 7.
 
 ## Removed (35)
 

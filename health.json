@@ -27,6 +27,10 @@
     "firstFailed": "2026-12-09T04:28:11.2377463+00:00",
     "lastError": "no release has an asset matching Biohazard-Outbreak-*-Windows-x64.zip"
   },
+  "cod-rtv-pc": {
+    "firstFailed": "2026-12-22T04:21:56.7727574+00:00",
+    "lastError": "no release has an asset matching RTV-Windows-x64.zip"
+  },
   "cogbox": {
     "firstFailed": "2026-12-10T04:28:47.1538545+00:00",
     "lastError": "GitHub repository Shagg88/COGBox not found"
@@ -134,6 +138,10 @@
   "saturntaisen": {
     "firstFailed": "2026-12-04T17:10:30.7949497+00:00",
     "lastError": "GitHub repository MatyMeatBoy/SaturnTaisen not found"
+  },
+  "shield-recomp": {
+    "firstFailed": "2026-12-22T04:21:56.7727574+00:00",
+    "lastError": "GitHub repository creamyisatranny-cpu/shield-recomp not found"
   },
   "skullburglar": {
     "firstFailed": "2026-11-29T04:23:48.5086357+00:00",
