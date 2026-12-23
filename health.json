@@ -35,6 +35,14 @@
     "firstFailed": "2026-12-10T04:28:47.1538545+00:00",
     "lastError": "GitHub repository Shagg88/COGBox not found"
   },
+  "dead-nation-ps4-recomp": {
+    "firstFailed": "2026-12-23T04:22:46.7386201+00:00",
+    "lastError": "GitHub repository rcostanza/dead-nation-ps4-recomp not found"
+  },
+  "deception-iv-nightmareprincess-recomp": {
+    "firstFailed": "2026-12-23T04:22:46.7386201+00:00",
+    "lastError": "GitHub repository rcostanza/Deception-IV-NightmarePrincess-recomp not found"
+  },
   "dkcr-recomp": {
     "firstFailed": "2026-11-30T03:47:45.8415659+00:00",
     "lastError": "GitHub repository williamlavant7-dev/DKCR-Recomp not found"
@@ -123,6 +131,10 @@
     "firstFailed": "2026-12-04T17:10:30.7949497+00:00",
     "lastError": "GitHub repository khasinski/rage-racer-pc not found"
   },
+  "rcostanza-resogun-recomp": {
+    "firstFailed": "2026-12-23T04:22:46.7386201+00:00",
+    "lastError": "GitHub repository rcostanza/resogun-recomp not found"
+  },
   "re-cherry": {
     "firstFailed": "2026-12-16T04:21:46.2076227+00:00",
     "lastError": "GitHub repository MaxDeadBear/Re-Cherry not found"
@@ -154,6 +166,10 @@
   "smashrecomp": {
     "firstFailed": "2026-12-11T04:27:53.2367072+00:00",
     "lastError": "GitHub repository ShadowHedgehog76/SmashRecomp not found"
+  },
+  "super-stardust-ultra-vr-pc": {
+    "firstFailed": "2026-12-23T04:22:46.7386201+00:00",
+    "lastError": "GitHub repository rcostanza/Super-Stardust-Ultra-VR-PC not found"
   },
   "supermetroiddecomp": {
     "firstFailed": "2026-12-11T04:27:53.2367072+00:00",
