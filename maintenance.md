@@ -2,23 +2,28 @@
 
 Written by the catalog job. 3388 ports listed.
 
-## Moved (0)
+## Moved (2)
 
-None.
+GitHub reports these repositories moved. The catalog and our source files now use the new address.
 
-## Failing (9)
+- `ace-combat-infinity-recomp`: The-OPERATIONS-Team/Ace-combat-infinity-recomp → The-OPERATIONS-Team/Operation-eternal-liberation-recomp
+- `geometry-wars-retro-evolved-2-online`: rauwman/geometry-wars-retro-evolved-2-online → rauwman/vector-evolved
+
+## Failing (11)
 
 Stopped working recently. Still listed as last seen, in case it's temporary.
 
-- `a3mx` (sources/discovered/sony-psp.json): GitHub repository theweathervane/a3mx not found. Failing 4 days; still listed, removed after 7.
-- `cod-rtv-pc` (sources/discovered/sony-psp.json): no release has an asset matching RTV-Windows-x64.zip. Failing 1 days; still listed, removed after 7.
+- `a3mx` (sources/discovered/sony-psp.json): GitHub repository theweathervane/a3mx not found. Failing 5 days; still listed, removed after 7.
+- `cod-rtv-pc` (sources/discovered/sony-psp.json): no release has an asset matching RTV-Windows-x64.zip. Failing 2 days; still listed, removed after 7.
 - `dead-nation-ps4-recomp` (sources/discovered/sony-playstation-4.json): GitHub repository rcostanza/dead-nation-ps4-recomp not found. Failing 0 days; still listed, removed after 7.
 - `deception-iv-nightmareprincess-recomp` (sources/discovered/sony-playstation-4.json): GitHub repository rcostanza/Deception-IV-NightmarePrincess-recomp not found. Failing 0 days; still listed, removed after 7.
-- `hp-ps-xbox-recomp` (sources/discovered/microsoft-xbox.json): no release has an asset matching hpps_v*_windows.zip. Failing 5 days; still listed, removed after 7.
+- `fistful-of-boomstick-pc` (sources/discovered/microsoft-xbox.json): GitHub repository killersheaven/fistful-of-boomstick-pc not found. Failing 0 days; still listed, removed after 7.
+- `hp-ps-xbox-recomp` (sources/discovered/microsoft-xbox.json): no release has an asset matching hpps_v*_windows.zip. Failing 6 days; still listed, removed after 7.
 - `rcostanza-resogun-recomp` (sources/discovered/sony-playstation-4.json): GitHub repository rcostanza/resogun-recomp not found. Failing 0 days; still listed, removed after 7.
-- `shield-recomp` (sources/discovered/sony-playstation-2.json): GitHub repository creamyisatranny-cpu/shield-recomp not found. Failing 1 days; still listed, removed after 7.
+- `recomparch` (sources/discovered/nintendo-wii.json): no release has an asset matching RecompArch-*-windows-x64.zip. Failing 0 days; still listed, removed after 7.
+- `shield-recomp` (sources/discovered/sony-playstation-2.json): GitHub repository creamyisatranny-cpu/shield-recomp not found. Failing 2 days; still listed, removed after 7.
 - `super-stardust-ultra-vr-pc` (sources/discovered/sony-playstation-4.json): GitHub repository rcostanza/Super-Stardust-Ultra-VR-PC not found. Failing 0 days; still listed, removed after 7.
-- `xsg-i-decomp` (sources/discovered/sony-playstation-2.json): GitHub repository designgears/xsg-i-decomp not found. Failing 2 days; still listed, removed after 7.
+- `xsg-i-decomp` (sources/discovered/sony-playstation-2.json): GitHub repository designgears/xsg-i-decomp not found. Failing 3 days; still listed, removed after 7.
 
 ## Removed (43)
 

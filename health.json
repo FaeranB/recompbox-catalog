@@ -63,6 +63,10 @@
     "firstFailed": "2026-12-03T04:30:11.2608111+00:00",
     "lastError": "GitHub repository StarlingK/extinction not found"
   },
+  "fistful-of-boomstick-pc": {
+    "firstFailed": "2026-12-24T04:22:33.8922579+00:00",
+    "lastError": "GitHub repository killersheaven/fistful-of-boomstick-pc not found"
+  },
   "fukami": {
     "firstFailed": "2026-12-13T04:27:23.9726746+00:00",
     "lastError": "GitHub repository danisandoval/fukami not found"
@@ -138,6 +142,10 @@
   "re-cherry": {
     "firstFailed": "2026-12-16T04:21:46.2076227+00:00",
     "lastError": "GitHub repository MaxDeadBear/Re-Cherry not found"
+  },
+  "recomparch": {
+    "firstFailed": "2026-12-24T04:22:33.8922579+00:00",
+    "lastError": "no release has an asset matching RecompArch-*-windows-x64.zip"
   },
   "ridge-racer-type-4-pc": {
     "firstFailed": "2026-12-04T17:10:30.7949497+00:00",
