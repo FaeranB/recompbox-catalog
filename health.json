@@ -143,10 +143,6 @@
     "firstFailed": "2026-12-16T04:21:46.2076227+00:00",
     "lastError": "GitHub repository MaxDeadBear/Re-Cherry not found"
   },
-  "recomparch": {
-    "firstFailed": "2026-12-24T04:22:33.8922579+00:00",
-    "lastError": "no release has an asset matching RecompArch-*-windows-x64.zip"
-  },
   "ridge-racer-type-4-pc": {
     "firstFailed": "2026-12-04T17:10:30.7949497+00:00",
     "lastError": "GitHub repository khasinski/ridge-racer-type-4-pc not found"
@@ -174,6 +170,10 @@
   "smashrecomp": {
     "firstFailed": "2026-12-11T04:27:53.2367072+00:00",
     "lastError": "GitHub repository ShadowHedgehog76/SmashRecomp not found"
+  },
+  "sonic-unleashed-recompiled-ios": {
+    "firstFailed": "2026-12-25T04:22:59.1395605+00:00",
+    "lastError": "no release has an asset matching Unmodified-Windows-*.zip"
   },
   "super-stardust-ultra-vr-pc": {
     "firstFailed": "2026-12-23T04:22:46.7386201+00:00",
@@ -203,13 +203,17 @@
     "firstFailed": "2026-12-06T04:22:37.7878329+00:00",
     "lastError": "no release has an asset matching ProjectVagrant-*-windows-x64.zip"
   },
+  "wild-world-recomped": {
+    "firstFailed": "2026-12-25T04:22:59.1395605+00:00",
+    "lastError": "GitHub repository iAMstasiak/Wild-World-Recomped not found"
+  },
   "wwe-smackdown-vs-raw-2007-recomp-rexglue": {
     "firstFailed": "2026-12-13T04:27:23.9726746+00:00",
     "lastError": "GitHub repository chowder908/WWE-Smackdown-Vs-Raw-2007-Recomp--REXGLUE- not found"
   },
-  "xsg-i-decomp": {
-    "firstFailed": "2026-12-21T03:48:42.9991941+00:00",
-    "lastError": "GitHub repository designgears/xsg-i-decomp not found"
+  "zelda-companion": {
+    "firstFailed": "2026-12-25T04:22:59.1395605+00:00",
+    "lastError": "GitHub repository rages4calm/zelda-companion not found"
   },
   "zuma-recomp": {
     "firstFailed": "2026-11-29T04:23:48.5086357+00:00",
