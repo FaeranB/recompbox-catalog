@@ -103,6 +103,10 @@
     "firstFailed": "2026-12-06T04:22:37.7878329+00:00",
     "lastError": "no release has an asset matching MK3D-Online-*-windows.zip"
   },
+  "moderngekko": {
+    "firstFailed": "2026-12-26T04:21:45.8710432+00:00",
+    "lastError": "no release has an asset matching KirbyWiiRecomp-Windows-x86_64.zip"
+  },
   "monster-madness-revenge-of-suburbia": {
     "firstFailed": "2026-12-16T04:21:46.2076227+00:00",
     "lastError": "GitHub repository MaxDeadBear/Monster-Madness-revenge-of-suburbia not found"
@@ -110,6 +114,10 @@
   "naughtybear-restuff-rexglue-ostentation": {
     "firstFailed": "2026-12-16T04:21:46.2076227+00:00",
     "lastError": "GitHub repository MaxDeadBear/NaughtyBear_ReStuff_rexglue-ostentation not found"
+  },
+  "openoutbreak": {
+    "firstFailed": "2026-12-26T04:21:45.8710432+00:00",
+    "lastError": "no release has an asset matching OpenOutbreak-*-test1-Windows-x64.zip"
   },
   "pcesplatterhouse-recomp": {
     "firstFailed": "2026-12-04T17:10:30.7949497+00:00",

@@ -1,20 +1,24 @@
 # Catalog upkeep
 
-Written by the catalog job. 3387 ports listed.
+Written by the catalog job. 3386 ports listed.
 
-## Moved (0)
+## Moved (2)
 
-None.
+GitHub reports these repositories moved. The catalog and our source files now use the new address.
 
-## Failing (11)
+- `rugrats-search-for-reptar-recomp`: wbalmung/Rugrats-Search-for-Reptar-Recomp → wbalmung/Babygames-Rugrats-Recomps
+- `spyagentmp`: InfinityMP/SpyAgentMP → anarqz/SpyAgentMP
+
+## Failing (12)
 
 Stopped working recently. Still listed as last seen, in case it's temporary.
 
-- `a3mx` (sources/discovered/sony-psp.json): GitHub repository theweathervane/a3mx not found. Failing 6 days; still listed, removed after 7.
 - `cod-rtv-pc` (sources/discovered/sony-psp.json): no release has an asset matching RTV-Windows-x64.zip. Failing 3 days; still listed, removed after 7.
 - `dead-nation-ps4-recomp` (sources/discovered/sony-playstation-4.json): GitHub repository rcostanza/dead-nation-ps4-recomp not found. Failing 2 days; still listed, removed after 7.
 - `deception-iv-nightmareprincess-recomp` (sources/discovered/sony-playstation-4.json): GitHub repository rcostanza/Deception-IV-NightmarePrincess-recomp not found. Failing 2 days; still listed, removed after 7.
 - `fistful-of-boomstick-pc` (sources/discovered/microsoft-xbox.json): GitHub repository killersheaven/fistful-of-boomstick-pc not found. Failing 1 days; still listed, removed after 7.
+- `moderngekko` (sources/discovered/nintendo-wii.json): no release has an asset matching KirbyWiiRecomp-Windows-x86_64.zip. Failing 0 days; still listed, removed after 7.
+- `openoutbreak` (sources/discovered/sony-playstation-2.json): no release has an asset matching OpenOutbreak-*-test1-Windows-x64.zip. Failing 0 days; still listed, removed after 7.
 - `rcostanza-resogun-recomp` (sources/discovered/sony-playstation-4.json): GitHub repository rcostanza/resogun-recomp not found. Failing 2 days; still listed, removed after 7.
 - `shield-recomp` (sources/discovered/sony-playstation-2.json): GitHub repository creamyisatranny-cpu/shield-recomp not found. Failing 3 days; still listed, removed after 7.
 - `sonic-unleashed-recompiled-ios` (sources/discovered/microsoft-xbox-360.json): no release has an asset matching Unmodified-Windows-*.zip. Failing 0 days; still listed, removed after 7.
@@ -22,11 +26,12 @@ Stopped working recently. Still listed as last seen, in case it's temporary.
 - `wild-world-recomped` (sources/discovered/nintendo-ds.json): GitHub repository iAMstasiak/Wild-World-Recomped not found. Failing 0 days; still listed, removed after 7.
 - `zelda-companion` (sources/discovered/super-nintendo-entertainment-system.json): GitHub repository rages4calm/zelda-companion not found. Failing 0 days; still listed, removed after 7.
 
-## Removed (44)
+## Removed (45)
 
 Stopped working for too long and left out of the catalog. Their entries stay, so they return once they work again.
 
 - `720-degrees-pc-port` (sources/discovered/arcade.json): GitHub repository PlasticCog/720_Degrees-PC_Port not found. Failing since 2026-12-06; comes back on its own once it works.
+- `a3mx` (sources/discovered/sony-psp.json): GitHub repository theweathervane/a3mx not found. Failing since 2026-12-19; comes back on its own once it works.
 - `adam` (sources/discovered/nintendo-64.json): GitHub repository evaa-01/adam not found. Failing since 2026-11-26; comes back on its own once it works.
 - `athelas` (sources/discovered/microsoft-xbox.json): GitHub repository Shagg88/Athelas not found. Failing since 2026-12-10; comes back on its own once it works.
 - `bayo2-ps5-recomp` (sources/discovered/nintendo-switch.json): no release has an asset matching PS5Bayo2Builder-*-windows-x64.zip. Failing since 2026-12-16; comes back on its own once it works.
