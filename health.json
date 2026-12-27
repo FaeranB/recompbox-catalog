@@ -67,6 +67,10 @@
     "firstFailed": "2026-12-24T04:22:33.8922579+00:00",
     "lastError": "GitHub repository killersheaven/fistful-of-boomstick-pc not found"
   },
+  "frank-war2": {
+    "firstFailed": "2026-12-27T04:22:19.6766235+00:00",
+    "lastError": "GitHub repository rh1tech/frank-war2 not found"
+  },
   "fukami": {
     "firstFailed": "2026-12-13T04:27:23.9726746+00:00",
     "lastError": "GitHub repository danisandoval/fukami not found"
@@ -74,6 +78,10 @@
   "gracemeriarecomp": {
     "firstFailed": "2026-12-04T17:10:30.7949497+00:00",
     "lastError": "GitHub repository Dipshet/GracemeriaRecomp not found"
+  },
+  "hctp-recomp": {
+    "firstFailed": "2026-12-27T04:22:19.6766235+00:00",
+    "lastError": "no release has an asset matching HCTP-Recompiled-Windows.zip"
   },
   "hp-ps-xbox-recomp": {
     "firstFailed": "2026-12-18T04:22:00.0431528+00:00",
@@ -166,6 +174,10 @@
   "shield-recomp": {
     "firstFailed": "2026-12-22T04:21:56.7727574+00:00",
     "lastError": "GitHub repository creamyisatranny-cpu/shield-recomp not found"
+  },
+  "silenthill-bookofmemories-pc": {
+    "firstFailed": "2026-12-27T04:22:19.6766235+00:00",
+    "lastError": "no release has an asset matching SilentHillBoM-PC-*.zip"
   },
   "skullburglar": {
     "firstFailed": "2026-11-29T04:23:48.5086357+00:00",

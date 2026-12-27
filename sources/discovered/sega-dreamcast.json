@@ -581,7 +581,7 @@
     "description": "Evil Dead: Hail to the King ported to run natively on PC from the Dreamcast version.",
     "requirement": "",
     "features": [],
-    "repositoryUrl": "https://github.com/killersheaven/hail-to-the-king-pc",
+    "repositoryUrl": "https://github.com/killersheaven/hail-to-the-king-recomp",
     "license": "",
     "colors": [],
     "install": "download",

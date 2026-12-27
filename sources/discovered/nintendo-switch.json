@@ -3988,7 +3988,7 @@
       "high-fps",
       "widescreen"
     ],
-    "repositoryUrl": "https://github.com/fabioschmidt01/PokeL-ARecomp",
+    "repositoryUrl": "https://github.com/Dittobyte/Ceus",
     "license": "",
     "colors": [],
     "install": "download",
@@ -6540,7 +6540,7 @@
     "description": "Xenoblade Chronicles 2 ported to run natively on PC from the Switch version.",
     "requirement": "",
     "features": [],
-    "repositoryUrl": "https://github.com/nyx2sw/XC2Recomp",
+    "repositoryUrl": "https://github.com/nyx2sw/XenobladeTrilogyRE",
     "license": "",
     "colors": [],
     "install": "download",
