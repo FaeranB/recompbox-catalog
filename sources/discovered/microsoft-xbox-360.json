@@ -223,6 +223,51 @@
     "mods": []
   },
   {
+    "id": "acfa-recomp",
+    "name": "Armored Core for Answer (Xbox 360, fromsoftserve)",
+    "game": "Armored Core: For Answer",
+    "shortName": "Armored Core: For Answer",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [
+      "Armored Core: For Answer (ACFA-Recomp)",
+      "Armored Core for Answer"
+    ],
+    "developer": "fromsoftserve",
+    "kind": "recomp",
+    "description": "Armored Core: For Answer recompiled from the Xbox 360 version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/fromsoftserve/ACFA-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ACFA-Recomp-*-win-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "adventure-pants-recomp",
     "name": "Adventure Pants Recomp",
     "game": "The Fancy Pants Adventures",
@@ -396,6 +441,50 @@
     "mods": []
   },
   {
+    "id": "alpines2k8recomp",
+    "name": "All-Pro Football 2K8",
+    "game": "All-Pro Football 2K8",
+    "shortName": "All-Pro Football 2K8",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [
+      "All-Pro Football 2K8 (Alpines2k8Recomp)"
+    ],
+    "developer": "AlpineStatic",
+    "kind": "recomp",
+    "description": "All-Pro Football 2K8 recompiled from the Xbox 360 version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/AlpineStatic/Alpines2k8Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Alpines2k8Recomp-Windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "anarchy-reigns-supreme",
     "name": "Anarchy Reigns Supreme",
     "game": "Anarchy Reigns",
@@ -471,6 +560,51 @@
     "assets": [
       {
         "pattern": "AngryBirdsCollection-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "arkeyan-launcher",
+    "name": "Arkeyan Launcher",
+    "game": "Skylanders: Spyro's Adventure",
+    "shortName": "Skylanders: Spyro's Adventure",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "mflr0",
+    "kind": "port",
+    "description": "Skylanders: Spyro's Adventure ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/mflr0/Arkeyan-Launcher",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ArkeyanLauncher-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -775,6 +909,50 @@
     "assets": [
       {
         "pattern": "BackbreakerRecomp-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "bakugan-battle-brawlers-recompiled",
+    "name": "Bakugan Battle Brawlers Recompiled",
+    "game": "Bakugan Battle Brawlers",
+    "shortName": "Bakugan Battle Brawlers",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [
+      "Bakugan Battle Brawlers (Bakugan Battle Brawlers Recompiled)"
+    ],
+    "developer": "realcool228",
+    "kind": "port",
+    "description": "Bakugan Battle Brawlers ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/realcool228/Bakugan-Battle-Brawlers-Recompiled",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "BB-Arena-*-win64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -1213,6 +1391,52 @@
     "mods": []
   },
   {
+    "id": "bionick",
+    "name": "Bio Nick",
+    "game": "Bionic Commando Rearmed",
+    "shortName": "Bionic Commando Rearmed",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "RaddSpencer",
+    "kind": "port",
+    "description": "Bionic Commando Rearmed ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/RaddSpencer/BioNick",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "BioNick-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "bionick2",
     "name": "Bio Nick 2",
     "game": "Bionic Commando Rearmed 2",
@@ -1477,6 +1701,92 @@
     "mods": []
   },
   {
+    "id": "bodycount-more-bodies-edition",
+    "name": "Bodycount: More Bodies Edition",
+    "game": "Bodycount",
+    "shortName": "Bodycount",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "linkssy2",
+    "kind": "port",
+    "description": "Bodycount ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/linkssy2/Bodycount-More-Bodies-Edition",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Bodycount-More-Bodies-Edition-Windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "bodycountrecomp",
+    "name": "Bodycount",
+    "game": "Bodycount",
+    "shortName": "Bodycount",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [
+      "Bodycount (BodycountRecomp)"
+    ],
+    "developer": "nikolaygorb",
+    "kind": "recomp",
+    "description": "Bodycount recompiled from the Xbox 360 version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/nikolaygorb/BodycountRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Bodycount-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "boom-boom-rocket-xbla-pc-recomp",
     "name": "Boom Boom Rocket XBLA PC Recomp",
     "game": "Boom Boom Rocket",
@@ -1678,6 +1988,50 @@
     "assets": [
       {
         "pattern": "BullyPC-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "burnoutparadiserewrite",
+    "name": "Burnout Paradise",
+    "game": "Burnout Paradise: The Ultimate Box",
+    "shortName": "Burnout Paradise: The Ultimate Box",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [
+      "Burnout Paradise"
+    ],
+    "developer": "GaetanVigner",
+    "kind": "recomp",
+    "description": "Burnout Paradise: The Ultimate Box recompiled from the Xbox 360 version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/GaetanVigner/BurnoutParadiseRewrite",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "BurnoutParadiseRewrite-*-windows-x64-standalone.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -3002,6 +3356,51 @@
     "mods": []
   },
   {
+    "id": "devasjoy",
+    "name": "Deva's Joy",
+    "game": "Asura's Wrath",
+    "shortName": "Asura's Wrath",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "RaddSpencer",
+    "kind": "port",
+    "description": "Asura's Wrath ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods"
+    ],
+    "repositoryUrl": "https://github.com/RaddSpencer/DevasJoy",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "AsurasWrathRecomp-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "doa4-online",
     "name": "DOA4 Online",
     "game": "Dead or Alive 4",
@@ -3248,6 +3647,51 @@
     "assets": [
       {
         "pattern": "DPRecomp-*-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "dragon-age-origins-recomp",
+    "name": "Dragon Age: Origins Recompiled",
+    "game": "Dragon Age: Origins",
+    "shortName": "Dragon Age: Origins",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "96dot",
+    "kind": "recomp",
+    "description": "Dragon Age: Origins recompiled from the Xbox 360 version into a native PC game.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods"
+    ],
+    "repositoryUrl": "https://github.com/96dot/Dragon-Age-Origins-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "DAORecomp-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -4850,6 +5294,51 @@
     "mods": []
   },
   {
+    "id": "fncrebornonline",
+    "name": "Fight Night Champion",
+    "game": "Fight Night Champion",
+    "shortName": "Fight Night Champion",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "isothetwink",
+    "kind": "port",
+    "description": "Fight Night Champion ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/isothetwink/FNCRebornOnline",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "FNCRebornOnline-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "forgottensandsrecomp",
     "name": "Prince of Persia: The Forgotten Sands (Xbox 360) / Forgotten Sands Recompiled",
     "game": "Prince of Persia: The Forgotten Sands",
@@ -5224,6 +5713,50 @@
     "assets": [
       {
         "pattern": "Frogger-Hyper-Arcade-HD-Edition-*-Windows-x64-Without-ROM.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "full-auto-xbox-360-recompilation",
+    "name": "Full Auto (Xbox 360) Recompilation",
+    "game": "Full Auto",
+    "shortName": "Full Auto",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "BlashtedPC",
+    "kind": "port",
+    "description": "Full Auto ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/BlashtedPC/Full-Auto-Xbox-360-Recompilation",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "FullAuto-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -6489,6 +7022,52 @@
     "mods": []
   },
   {
+    "id": "gtiu-2026",
+    "name": "GTIU 2026",
+    "game": "Golf: Tee it Up!",
+    "shortName": "Golf: Tee it Up!",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "tazzkiller",
+    "kind": "port",
+    "description": "Golf: Tee it Up! ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/tazzkiller/GTIU_2026",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "GTIU_*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "guardian-heroes-recomp-public",
     "name": "Guardian Heroes Recomp",
     "game": "Guardian Heroes",
@@ -6907,6 +7486,51 @@
     "assets": [
       {
         "pattern": "HDRemixEnhanced-*-windows-x64-bootstrap.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "hellboy-the-science-of-evil-bprd-edition",
+    "name": "Hellboy: The Science of Evil — B.P.R.D. Edition",
+    "game": "Hellboy: The Science of Evil",
+    "shortName": "Hellboy: The Science of Evil",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "linkssy2",
+    "kind": "recomp",
+    "description": "Hellboy: The Science of Evil recompiled from the Xbox 360 version into a native PC game.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/linkssy2/Hellboy-The-Science-of-Evil-BPRD-Edition",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Hellboy-BPRD-Windows-x86_64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -7909,6 +8533,50 @@
     "assets": [
       {
         "pattern": "LanternRecomp-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "larecomp",
+    "name": "Midnight Club: Los Angeles (mzzvxm)",
+    "game": "Midnight Club: Los Angeles",
+    "shortName": "Midnight Club: Los Angeles",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [
+      "Midnight Club: Los Angeles (Complete Edition)"
+    ],
+    "developer": "mzzvxm",
+    "kind": "recomp",
+    "description": "Midnight Club: Los Angeles recompiled from the Xbox 360 version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/mzzvxm/LARecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "LARecomp-Servers-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -10485,6 +11153,50 @@
     "mods": []
   },
   {
+    "id": "ninety-nine-nights-recomp",
+    "name": "Ninety-Nine Nights Recomp",
+    "game": "N3: Ninety-Nine Nights",
+    "shortName": "N3: Ninety-Nine Nights",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [
+      "Ninety-Nine Nights"
+    ],
+    "developer": "djultra64",
+    "kind": "recomp",
+    "description": "N3: Ninety-Nine Nights recompiled from the Xbox 360 version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/djultra64/Ninety-Nine-Nights-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Ninety-Nine-Nights-Recomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "ninja-blade-enhanced-edition-recomp",
     "name": "Ninja Blade Enhanced Edition Recomp",
     "game": "Ninja Blade",
@@ -12223,6 +12935,50 @@
     "assets": [
       {
         "pattern": "VeronicaX-*-*-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "project-vestroia",
+    "name": "Project Vestroia",
+    "game": "Bakugan: Battle Brawlers",
+    "shortName": "Bakugan: Battle Brawlers",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [
+      "Bakugan: Battle Brawlers (Project Vestroia)"
+    ],
+    "developer": "Higor046",
+    "kind": "port",
+    "description": "Bakugan: Battle Brawlers ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Higor046/project-vestroia",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ProjectVestroia-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -15442,6 +16198,51 @@
     "mods": []
   },
   {
+    "id": "sw-snowboarding-recomp",
+    "name": "Shaun White Snowboarding (Retail + Target Edition)",
+    "game": "Shaun White Snowboarding",
+    "shortName": "Shaun White Snowboarding",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "ihideandseek",
+    "kind": "port",
+    "description": "Shaun White Snowboarding ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/ihideandseek/SW-Snowboarding-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SW-Snowboarding-Recomp-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "swos-hd-edition",
     "name": "Sensible World of Soccer HD Edition PC Port",
     "game": "Sensible World of Soccer",
@@ -17560,6 +18361,48 @@
     "assets": [
       {
         "pattern": "wet-recomp-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "wet-wetter-edition",
+    "name": "Wet: Wetter Edition",
+    "game": "Wet",
+    "shortName": "Wet",
+    "platform": "Microsoft Xbox 360",
+    "aliases": [],
+    "developer": "linkssy2",
+    "kind": "port",
+    "description": "Wet ported to run natively on PC from the Xbox 360 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/linkssy2/Wet-Wetter-Edition",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Wet-Wetter-Edition-*.zip",
         "os": "windows",
         "arch": "x64"
       }

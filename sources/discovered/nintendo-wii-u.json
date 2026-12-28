@@ -45,6 +45,50 @@
     "mods": []
   },
   {
+    "id": "captaintoadrecompvr",
+    "name": "Treasure Tracker VR",
+    "game": "Captain Toad: Treasure Tracker",
+    "shortName": "Captain Toad: Treasure Tracker",
+    "platform": "Nintendo Wii U",
+    "aliases": [],
+    "developer": "CorrieDivitt",
+    "kind": "port",
+    "description": "Captain Toad: Treasure Tracker ported to run natively on PC from the Wii U version.",
+    "requirement": "",
+    "features": [
+      "high-fps"
+    ],
+    "repositoryUrl": "https://github.com/CorrieDivitt/CaptainToadRecompVR",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "TreasureTrackerVR-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "cha-cha",
     "name": "Monster Hunter 3 Ultimate",
     "game": "Monster Hunter 3 Ultimate",
@@ -245,6 +289,184 @@
     "assets": [
       {
         "pattern": "NSMBU-*-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "paintsplash",
+    "name": "paintsplash",
+    "game": "Paper Mario: Color Splash",
+    "shortName": "Paper Mario: Color Splash",
+    "platform": "Nintendo Wii U",
+    "aliases": [
+      "Paper Mario: Color Splash (Paint Splash)"
+    ],
+    "developer": "SomeComputerGuy",
+    "kind": "port",
+    "description": "Paper Mario: Color Splash ported to run natively on PC from the Wii U version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/SomeComputerGuy/paintsplash",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "paintsplash-windows-x86_64-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "project-boom-boom-boom-recompiled",
+    "name": "Sonic Boom: Rise of Lyric (Project Boom Boom Boom)",
+    "game": "Sonic Boom: Rise of Lyric",
+    "shortName": "Sonic Boom: Rise of Lyric",
+    "platform": "Nintendo Wii U",
+    "aliases": [
+      "Sonic Boom: Rise of Lyric (Project Boom Boom Boom Recompiled)"
+    ],
+    "developer": "Kaito-Shirakumo",
+    "kind": "recomp",
+    "description": "Sonic Boom: Rise of Lyric recompiled from the Wii U version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Kaito-Shirakumo/Project-Boom-Boom-Boom-Recompiled",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Sonic-Boom-Rise-of-Lyric-Recompiled-*-Windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "project-lumen-etherion",
+    "name": "Project Lumen Etherion",
+    "game": "Paper Mario: Color Splash",
+    "shortName": "Paper Mario: Color Splash",
+    "platform": "Nintendo Wii U",
+    "aliases": [],
+    "developer": "Kaito-Shirakumo",
+    "kind": "recomp",
+    "description": "Paper Mario: Color Splash recompiled from the Wii U version into a native PC game.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Kaito-Shirakumo/Project-Lumen-Etherion",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Paper-Mario-Color-Splash-Recompiled-*-Windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "sheikah-recomp",
+    "name": "Sheikah Recomp",
+    "game": "The Legend of Zelda: Breath of the Wild",
+    "shortName": "The Legend of Zelda: Breath of the Wild",
+    "platform": "Nintendo Wii U",
+    "aliases": [],
+    "developer": "fudwtf",
+    "kind": "port",
+    "description": "The Legend of Zelda: Breath of the Wild ported to run natively on PC from the Wii U version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/fudwtf/Sheikah-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SheikahRecomp-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }

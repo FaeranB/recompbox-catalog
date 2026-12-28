@@ -347,6 +347,50 @@
     "mods": []
   },
   {
+    "id": "citrowaker",
+    "name": "CitroWaker",
+    "game": "The Legend of Zelda: The Wind Waker",
+    "shortName": "The Legend of Zelda: The Wind Waker",
+    "platform": "Nintendo GameCube",
+    "aliases": [
+      "The Legend of Zelda: The Wind Waker (CitroWaker)"
+    ],
+    "developer": "AureoLightz",
+    "kind": "port",
+    "description": "The Legend of Zelda: The Wind Waker ported to run natively on PC from the GameCube version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/AureoLightz/CitroWaker",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "CitroWaker-Installer-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "clashofninja-recomp",
     "name": "Naruto: Clash of Ninja Collection",
     "game": "Naruto: Clash of Ninja",
@@ -375,6 +419,50 @@
     "assets": [
       {
         "pattern": "NarutoLauncher-Windows-x64-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "competingworlds-recomp",
+    "name": "Tales of Symphonia (Competing Worlds)",
+    "game": "Tales of Symphonia",
+    "shortName": "Tales of Symphonia",
+    "platform": "Nintendo GameCube",
+    "aliases": [
+      "Tales of Symphonia (Competing Worlds)"
+    ],
+    "developer": "MolotovMan1263",
+    "kind": "recomp",
+    "description": "Tales of Symphonia recompiled from the GameCube version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/MolotovMan1263/competingworlds-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "CompetingWorlds-*-windows.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -682,6 +770,50 @@
     "assets": [
       {
         "pattern": "EternalDarkness-windows-x64-202610200024-1cb3fe6.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "fe9-port",
+    "name": "Fire Emblem: Path of Radiance (Cenzo239)",
+    "game": "Fire Emblem: Path of Radiance",
+    "shortName": "Fire Emblem: Path of Radiance",
+    "platform": "Nintendo GameCube",
+    "aliases": [
+      "Fire Emblem: Path of Radiance (fe9-port)"
+    ],
+    "developer": "Cenzo239",
+    "kind": "decomp",
+    "description": "Fire Emblem: Path of Radiance running natively on PC, built from the decompiled GameCube game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Cenzo239/fe9-port",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "fepor-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -1672,6 +1804,50 @@
     "mods": []
   },
   {
+    "id": "moh-frontline-pc",
+    "name": "Moh Frontline Pc",
+    "game": "Medal of Honor: Frontline",
+    "shortName": "Medal of Honor: Frontline",
+    "platform": "Nintendo GameCube",
+    "aliases": [
+      "Medal of Honor: Frontline (moh-frontline-pc)"
+    ],
+    "developer": "kyleckroeger",
+    "kind": "port",
+    "description": "Medal of Honor: Frontline ported to run natively on PC from the GameCube version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/kyleckroeger/moh-frontline-pc",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "moh-frontline-*-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "mohfrontline-recomp",
     "name": "Medal of Honor: Frontline (Recompiled)",
     "game": "Medal of Honor: Frontline",
@@ -2412,6 +2588,51 @@
     "mods": []
   },
   {
+    "id": "pkmnchannelrecomp",
+    "name": "Pokémon Channel",
+    "game": "Pokemon Channel",
+    "shortName": "Pokemon Channel",
+    "platform": "Nintendo GameCube",
+    "aliases": [
+      "Pokemon Channel (PkmnChannelRecomp)",
+      "Pokémon Channel"
+    ],
+    "developer": "GameRecomp",
+    "kind": "recomp",
+    "description": "Pokemon Channel recompiled from the GameCube version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/GameRecomp/PkmnChannelRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "PkmnChannelRecomp-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "pn03-winport",
     "name": "PN03 WinPort",
     "game": "P.N.03",
@@ -2836,6 +3057,51 @@
     "assets": [
       {
         "pattern": "Nightjar-Native-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "rickubik-twinsnakes-pc",
+    "name": "MGSTT PC",
+    "game": "Metal Gear Solid: The Twin Snakes",
+    "shortName": "Metal Gear Solid: The Twin Snakes",
+    "platform": "Nintendo GameCube",
+    "aliases": [],
+    "developer": "Rickubik",
+    "kind": "recomp",
+    "description": "Metal Gear Solid: The Twin Snakes recompiled from the GameCube version into a native PC game.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods"
+    ],
+    "repositoryUrl": "https://github.com/Rickubik/Rickubik-TwinSnakes-PC",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "MGSTT-*-RecompLauncher.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -3328,6 +3594,53 @@
     "assets": [
       {
         "pattern": "SMB2_PC_x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "sms-pc-port",
+    "name": "Super Mario Sunshine Revamped",
+    "game": "Super Mario Sunshine",
+    "shortName": "Super Mario Sunshine",
+    "platform": "Nintendo GameCube",
+    "aliases": [],
+    "developer": "SomeoneIsWorking",
+    "kind": "port",
+    "description": "Super Mario Sunshine ported to run natively on PC from the GameCube version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/SomeoneIsWorking/sms-pc-port",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Super-Mario-Sunshine-Revamped-*-windows-x86_64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -4270,6 +4583,48 @@
     "assets": [
       {
         "pattern": "WrestleManiaX8Recomp-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "xd-recomp",
+    "name": "Xd Recomp",
+    "game": "Pokémon XD: Gale of Darkness",
+    "shortName": "Pokémon XD: Gale of Darkness",
+    "platform": "Nintendo GameCube",
+    "aliases": [],
+    "developer": "DonovanMontoya",
+    "kind": "port",
+    "description": "Pokémon XD: Gale of Darkness ported to run natively on PC from the GameCube version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/DonovanMontoya/xd-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Galeforce-*-windows-x86_64.zip",
         "os": "windows",
         "arch": "x64"
       }

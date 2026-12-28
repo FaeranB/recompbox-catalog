@@ -88,6 +88,48 @@
     "mods": []
   },
   {
+    "id": "ben-10-protector-of-earth-pc-port",
+    "name": "Ben 10: Protector of Earth",
+    "game": "Ben 10: Protector of Earth",
+    "shortName": "Ben 10: Protector of Earth",
+    "platform": "Nintendo Wii",
+    "aliases": [],
+    "developer": "brandonrubio",
+    "kind": "recomp",
+    "description": "Ben 10: Protector of Earth recompiled from the Wii version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/brandonrubio/ben-10-protector-of-earth-pc-port",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Ben10PC-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "blackknightrecomp",
     "name": "BlackKnightRecomp",
     "game": "Sonic and the Black Knight",
@@ -353,6 +395,50 @@
     "mods": []
   },
   {
+    "id": "code-lyoko-qfi-recomp",
+    "name": "Code Lyoko: Quest for Infinity",
+    "game": "Code Lyoko: Quest for Infinity",
+    "shortName": "Code Lyoko: Quest for Infinity",
+    "platform": "Nintendo Wii",
+    "aliases": [],
+    "developer": "AISlopEnjoyerGit",
+    "kind": "port",
+    "description": "Code Lyoko: Quest for Infinity ported to run natively on PC from the Wii version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/AISlopEnjoyerGit/code-lyoko-qfi-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "CodeLyokoQFI-*-win-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "contra-rebirth-recomp",
     "name": "Contra ReBirth - native recompilation",
     "game": "Contra ReBirth",
@@ -523,6 +609,48 @@
     "mods": []
   },
   {
+    "id": "dreambound",
+    "name": "Dreambound (Kirby's Return to Dream Land)",
+    "game": "Kirby's Return to Dream Land",
+    "shortName": "Kirby's Return to Dream Land",
+    "platform": "Nintendo Wii",
+    "aliases": [],
+    "developer": "ExpansionPak",
+    "kind": "port",
+    "description": "Kirby's Return to Dream Land ported to run natively on PC from the Wii version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/ExpansionPak/Dreambound",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Dreambound-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "driftdroid",
     "name": "DriftDroid",
     "game": "Mario Kart Wii",
@@ -595,6 +723,48 @@
     "assets": [
       {
         "pattern": "Faceship.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "fe10dc-port",
+    "name": "Fe10dc Port",
+    "game": "Fire Emblem: Radiant Dawn",
+    "shortName": "Fire Emblem: Radiant Dawn",
+    "platform": "Nintendo Wii",
+    "aliases": [],
+    "developer": "Cenzo239",
+    "kind": "port",
+    "description": "Fire Emblem: Radiant Dawn ported to run natively on PC from the Wii version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Cenzo239/fe10dc-port",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ferd-windows-x86_64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -1081,6 +1251,48 @@
     "mods": []
   },
   {
+    "id": "lo12-recomp",
+    "name": "Mario & Sonic at the London 2012 Olympic Games Recompiled",
+    "game": "Mario & Sonic at the London 2012 Olympic Games",
+    "shortName": "Mario & Sonic at the London 2012 Olympic Games",
+    "platform": "Nintendo Wii",
+    "aliases": [],
+    "developer": "adriadam10",
+    "kind": "recomp",
+    "description": "Mario & Sonic at the London 2012 Olympic Games recompiled from the Wii version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/adriadam10/lo12-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "lo12-recomp-*-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "lost-in-shadow-recomp",
     "name": "Lost In Shadow Recomp",
     "game": "Lost in Shadow",
@@ -1540,6 +1752,52 @@
     "assets": [
       {
         "pattern": "MyLifeAsAKing-*-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "nebula",
+    "name": "Nebula",
+    "game": "Super Mario Galaxy",
+    "shortName": "Super Mario Galaxy",
+    "platform": "Nintendo Wii",
+    "aliases": [],
+    "developer": "keepvaibin",
+    "kind": "recomp",
+    "description": "Super Mario Galaxy recompiled from the Wii version into a native PC game.",
+    "requirement": "",
+    "features": [
+      "gyro",
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/keepvaibin/nebula",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "nebula-nrd-win64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -2561,6 +2819,50 @@
     "mods": []
   },
   {
+    "id": "revolution-recomp-launcher",
+    "name": "Revolution Launcher",
+    "game": "Pokémon Battle Revolution",
+    "shortName": "Pokémon Battle Revolution",
+    "platform": "Nintendo Wii",
+    "aliases": [
+      "Pokémon Battle Revolution (Revolution Launcher)"
+    ],
+    "developer": "CharmiUwU",
+    "kind": "port",
+    "description": "Pokémon Battle Revolution ported to run natively on PC from the Wii version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/CharmiUwU/revolution-recomp-launcher",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Revolution-Launcher-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "rhythmheavenfever-qilinrecomp",
     "name": "RhythmHeavenFever QilinRecomp",
     "game": "Rhythm Heaven Fever",
@@ -2766,6 +3068,50 @@
     "assets": [
       {
         "pattern": "Saltos-Recomps-Launcher-*-win.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "shatteredmemories",
+    "name": "Quiet Shattered Hills: Memories (Silent Hill)",
+    "game": "Silent Hill: Shattered Memories",
+    "shortName": "Silent Hill: Shattered Memories",
+    "platform": "Nintendo Wii",
+    "aliases": [],
+    "developer": "VictorMarcinschi",
+    "kind": "port",
+    "description": "Silent Hill: Shattered Memories ported to run natively on PC from the Wii version.",
+    "requirement": "",
+    "features": [
+      "high-fps"
+    ],
+    "repositoryUrl": "https://github.com/VictorMarcinschi/ShatteredMemories",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ShatteredMemories-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -3347,6 +3693,50 @@
     "mods": []
   },
   {
+    "id": "the-conduit-recomp",
+    "name": "The Conduit PC",
+    "game": "The Conduit",
+    "shortName": "The Conduit",
+    "platform": "Nintendo Wii",
+    "aliases": [],
+    "developer": "VictorMarcinschi",
+    "kind": "port",
+    "description": "The Conduit ported to run natively on PC from the Wii version.",
+    "requirement": "",
+    "features": [
+      "high-fps"
+    ],
+    "repositoryUrl": "https://github.com/VictorMarcinschi/the-conduit-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "TheConduitRecomp-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "the-last-story-recomp",
     "name": "The Last Story Recomp",
     "game": "The Last Story",
@@ -3465,6 +3855,53 @@
     "assets": [
       {
         "pattern": "TSGOG-PC-Beta2-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "wario-land-shake-it-native-pc",
+    "name": "Shake It! Native PC",
+    "game": "Wario Land: Shake It!",
+    "shortName": "Wario Land: Shake It!",
+    "platform": "Nintendo Wii",
+    "aliases": [],
+    "developer": "santiagovalencia109",
+    "kind": "recomp",
+    "description": "Wario Land: Shake It! recompiled from the Wii version into a native PC game.",
+    "requirement": "",
+    "features": [
+      "gyro",
+      "hd-textures",
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/santiagovalencia109/Wario-Land-Shake-It-Native-PC",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "WarioRecomp-*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -3912,6 +4349,51 @@
     "assets": [
       {
         "pattern": "ZackWiki-*-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "zangeki-no-reginleiv-reslashed",
+    "name": "Zangeki no Reginleiv: ReSlashed",
+    "game": "Zangeki no Reginleiv",
+    "shortName": "Zangeki no Reginleiv",
+    "platform": "Nintendo Wii",
+    "aliases": [],
+    "developer": "LUCKYnWILD",
+    "kind": "recomp",
+    "description": "Zangeki no Reginleiv recompiled from the Wii version into a native PC game.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/LUCKYnWILD/Zangeki-no-Reginleiv-ReSlashed",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Zangeki-no-Reginleiv-ReSlashed-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }

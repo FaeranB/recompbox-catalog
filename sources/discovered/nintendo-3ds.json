@@ -527,6 +527,55 @@
     "mods": []
   },
   {
+    "id": "blueorb",
+    "name": "BlueOrb — Native 3DS Pokémon PC Port (All 8 Games)",
+    "game": "Pokémon Alpha Sapphire",
+    "shortName": "Pokémon Alpha Sapphire",
+    "platform": "Nintendo 3DS",
+    "aliases": [
+      "Pokémon Alpha Sapphire (BlueOrb)"
+    ],
+    "developer": "Louka2b",
+    "kind": "port",
+    "description": "Pokémon Alpha Sapphire ported to run natively on PC from the 3DS version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Louka2b/BlueOrb",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "BlueOrb-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "canopus-protocol",
     "name": "Canopus Protocol",
     "game": "Shin Megami Tensei: Devil Survivor 2 Record Breaker",
@@ -659,6 +708,95 @@
     "mods": []
   },
   {
+    "id": "dbfusions-recomp",
+    "name": "Dragon Ball Fusions Recompilation",
+    "game": "Dragon Ball Fusions",
+    "shortName": "Dragon Ball Fusions",
+    "platform": "Nintendo 3DS",
+    "aliases": [],
+    "developer": "SloppyTheClown",
+    "kind": "recomp",
+    "description": "Dragon Ball Fusions recompiled from the 3DS version into a native PC game.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/SloppyTheClown/DBFusions-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "DragonBallFusions-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "demonica",
+    "name": "Demonica (Shin Megami Tensei: Strange Journey OG/Redux)",
+    "game": "Shin Megami Tensei: Strange Journey Redux",
+    "shortName": "Shin Megami Tensei: Strange Journey Redux",
+    "platform": "Nintendo 3DS",
+    "aliases": [],
+    "developer": "K1ngst0m",
+    "kind": "port",
+    "description": "Shin Megami Tensei: Strange Journey Redux ported to run natively on PC from the 3DS version.",
+    "requirement": "",
+    "features": [
+      "mods"
+    ],
+    "repositoryUrl": "https://github.com/K1ngst0m/Demonica",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Demonica-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "dr-mario-miracle-cure-3ds-hd-pc-port-by-edremix",
     "name": "Dr. Mario Miracle Cure HD PC Port",
     "game": "Dr. Mario: Miracle Cure",
@@ -687,6 +825,51 @@
     "assets": [
       {
         "pattern": "DrMario-HD-PC-Port-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "dragon-quest-8-recomp",
+    "name": "Dragon Quest VIII 3DS Recomp",
+    "game": "Dragon Quest VIII: Journey of the Cursed King",
+    "shortName": "Dragon Quest VIII: Journey of the Cursed King",
+    "platform": "Nintendo 3DS",
+    "aliases": [],
+    "developer": "joao-rab",
+    "kind": "port",
+    "description": "Dragon Quest VIII: Journey of the Cursed King ported to run natively on PC from the 3DS version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods"
+    ],
+    "repositoryUrl": "https://github.com/joao-rab/dragon-quest-8-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "DragonQuestVIII-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -1056,6 +1239,94 @@
     "mods": []
   },
   {
+    "id": "key-3ds-recomp",
+    "name": "Kirby's Extra Epic Yarn",
+    "game": "Kirby's Extra Epic Yarn",
+    "shortName": "Kirby's Extra Epic Yarn",
+    "platform": "Nintendo 3DS",
+    "aliases": [
+      "Kirby's Extra Epic Yarn (KEY-3DS-Recomp)"
+    ],
+    "developer": "celeron633",
+    "kind": "recomp",
+    "description": "Kirby's Extra Epic Yarn recompiled from the 3DS version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/celeron633/KEY-3DS-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "KEY-3DS-Setup-d1e42-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "layton-recomp",
+    "name": "Professor Layton vs. Phoenix Wright Recompiled",
+    "game": "Professor Layton vs. Phoenix Wright: Ace Attorney",
+    "shortName": "Professor Layton vs. Phoenix Wright: Ace Attorney",
+    "platform": "Nintendo 3DS",
+    "aliases": [],
+    "developer": "adriadam10",
+    "kind": "port",
+    "description": "Professor Layton vs. Phoenix Wright: Ace Attorney ported to run natively on PC from the 3DS version.",
+    "requirement": "",
+    "features": [
+      "mods"
+    ],
+    "repositoryUrl": "https://github.com/adriadam10/layton-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "layton-recomp-*-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "legocityundercover-thechasebegins-pc-port",
     "name": "LegoCityUndercover TheChaseBegins PC Port",
     "game": "LEGO City Undercover: The Chase Begins",
@@ -1128,6 +1399,51 @@
     "assets": [
       {
         "pattern": "Lorule-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "mario-luigi-paper-jam-recomp",
+    "name": "Mario & Luigi Paper Jam Recomp",
+    "game": "Mario & Luigi: Paper Jam",
+    "shortName": "Mario & Luigi: Paper Jam",
+    "platform": "Nintendo 3DS",
+    "aliases": [],
+    "developer": "joao-rab",
+    "kind": "port",
+    "description": "Mario & Luigi: Paper Jam ported to run natively on PC from the 3DS version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods"
+    ],
+    "repositoryUrl": "https://github.com/joao-rab/mario-luigi-paper-jam-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "MarioLuigiPaperJam-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -1590,6 +1906,50 @@
     "mods": []
   },
   {
+    "id": "porting-kirby-planet-robobot",
+    "name": "PlanetPort",
+    "game": "Kirby: Planet Robobot",
+    "shortName": "Kirby: Planet Robobot",
+    "platform": "Nintendo 3DS",
+    "aliases": [
+      "Kirby: Planet Robobot (PlanetPort)"
+    ],
+    "developer": "Xaicon-coder",
+    "kind": "port",
+    "description": "Kirby: Planet Robobot ported to run natively on PC from the 3DS version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Xaicon-coder/Porting-Kirby-Planet-Robobot",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "PlanetPort-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "professor-layton-azran-legacy-recomp",
     "name": "Professor Layton and the Azran Legacy Recomp",
     "game": "Professor Layton and the Azran Legacy",
@@ -1931,6 +2291,52 @@
     "assets": [
       {
         "pattern": "FabStyle-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "rust-recomp-rem3d",
+    "name": "Resident Evil: The Mercenaries 3D",
+    "game": "Resident Evil: The Mercenaries 3D",
+    "shortName": "Resident Evil: The Mercenaries 3D",
+    "platform": "Nintendo 3DS",
+    "aliases": [],
+    "developer": "albertoha94",
+    "kind": "port",
+    "description": "Resident Evil: The Mercenaries 3D ported to run natively on PC from the 3DS version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/albertoha94/Rust.Recomp.REM3D",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Rust.Recomp.REM3D-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -2593,6 +2999,52 @@
     "assets": [
       {
         "pattern": "MHXX-PC-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "zelda3d-revamped",
+    "name": "Zelda 3D: Revamped",
+    "game": "Zelda 3D: Revamped",
+    "shortName": "Zelda 3D: Revamped",
+    "platform": "Nintendo 3DS",
+    "aliases": [],
+    "developer": "SomeoneIsWorking",
+    "kind": "port",
+    "description": "Zelda 3D: Revamped ported to run natively on PC from the 3DS version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/SomeoneIsWorking/zelda3d-revamped",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "zelda3d-revamped-windows-x86_64.zip",
         "os": "windows",
         "arch": "x64"
       }

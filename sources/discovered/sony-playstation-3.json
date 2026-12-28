@@ -692,6 +692,48 @@
     "mods": []
   },
   {
+    "id": "dead-space-extraction-recomp",
+    "name": "Dead Space: Extraction PS3toPC",
+    "game": "Dead Space: Extraction",
+    "shortName": "Dead Space: Extraction",
+    "platform": "Sony Playstation 3",
+    "aliases": [],
+    "developer": "VictorMarcinschi",
+    "kind": "port",
+    "description": "Dead Space: Extraction ported to run natively on PC from the PlayStation 3 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/VictorMarcinschi/Dead-Space-Extraction-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "DeadSpaceExtraction-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "demons-souls-pc",
     "name": "Demon's Souls — DemonsSoulsPC (Leonardorobertomotalvao) (Leonardorobertomotalvao)",
     "game": "Demon's Souls",
@@ -848,6 +890,50 @@
     "assets": [
       {
         "pattern": "DisgaeaD2Launcher-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "disgaea3-absence-of-justice-recomp",
+    "name": "Disgaea 3: Absence of Justice",
+    "game": "Disgaea 3: Absence of Justice",
+    "shortName": "Disgaea 3: Absence of Justice",
+    "platform": "Sony Playstation 3",
+    "aliases": [
+      "Disgaea 3: Absence of Justice (PC port)"
+    ],
+    "developer": "LUUKASR1",
+    "kind": "recomp",
+    "description": "Disgaea 3: Absence of Justice recompiled from the PlayStation 3 version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/LUUKASR1/disgaea3-absence-of-justice-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Disgaea3-PC-*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -1154,6 +1240,50 @@
     "assets": [
       {
         "pattern": "Folklore-Owner-Build-Kit-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "friendsofduty",
+    "name": "Call of Duty Classic (Friends of Duty)",
+    "game": "Call of Duty Classic",
+    "shortName": "Call of Duty Classic",
+    "platform": "Sony Playstation 3",
+    "aliases": [
+      "Call of Duty Classic (Friends of Duty)"
+    ],
+    "developer": "anarqz",
+    "kind": "recomp",
+    "description": "Call of Duty Classic recompiled from the PlayStation 3 version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/anarqz/FriendsOfDuty",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "friends-of-duty-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -1562,6 +1692,95 @@
     "mods": []
   },
   {
+    "id": "hyperdimension-neptunia-re-comp",
+    "name": "Hyperdimension Neptunia Recompiled",
+    "game": "Hyperdimension Neptunia",
+    "shortName": "Hyperdimension Neptunia",
+    "platform": "Sony Playstation 3",
+    "aliases": [
+      "Hyperdimension Neptunia (Hyperdimension Neptunia Recompiled)"
+    ],
+    "developer": "Nep-goo",
+    "kind": "port",
+    "description": "Hyperdimension Neptunia ported to run natively on PC from the PlayStation 3 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Nep-goo/Hyperdimension-Neptunia-Re-Comp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Neptunia-Recompiled-*-experimental-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "infamous-festival-of-blood-port",
+    "name": "inFAMOUS: Festival of Blood Port",
+    "game": "Infamous: Festival of Blood",
+    "shortName": "Infamous: Festival of Blood",
+    "platform": "Sony Playstation 3",
+    "aliases": [],
+    "developer": "Kenny72",
+    "kind": "recomp",
+    "description": "Infamous: Festival of Blood recompiled from the PlayStation 3 version into a native PC game.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Kenny72/infamous-festival-of-blood-port",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "FestivalOfBlood-port-*.0-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "infamous1-recomp",
     "name": "inFAMOUS 1 Recomp",
     "game": "inFAMOUS",
@@ -1894,6 +2113,51 @@
     "assets": [
       {
         "pattern": "K2XPC-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "killzone-hd-pc-recomp",
+    "name": "Killzone HD",
+    "game": "Killzone HD",
+    "shortName": "Killzone HD",
+    "platform": "Sony Playstation 3",
+    "aliases": [],
+    "developer": "Simon3Sarkis",
+    "kind": "port",
+    "description": "Killzone HD ported to run natively on PC from the PlayStation 3 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Simon3Sarkis/killzone-hd-pc-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Killzone-HD-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -2392,6 +2656,50 @@
     "mods": []
   },
   {
+    "id": "origins-r",
+    "name": "Origins R",
+    "game": "Origins R",
+    "shortName": "Origins R",
+    "platform": "Sony Playstation 3",
+    "aliases": [],
+    "developer": "rigaz29",
+    "kind": "port",
+    "description": "Origins R ported to run natively on PC from the PlayStation 3 version.",
+    "requirement": "",
+    "features": [
+      "mods"
+    ],
+    "repositoryUrl": "https://github.com/rigaz29/Origins-R",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Origins-R-*-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "overedv",
     "name": "OveredV",
     "game": "Armored Core V",
@@ -2829,6 +3137,48 @@
     "mods": []
   },
   {
+    "id": "puppeteer-recompiled",
+    "name": "Puppeteer Recomp",
+    "game": "Puppeteer",
+    "shortName": "Puppeteer",
+    "platform": "Sony Playstation 3",
+    "aliases": [],
+    "developer": "MrBrentSke",
+    "kind": "port",
+    "description": "Puppeteer ported to run natively on PC from the PlayStation 3 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/MrBrentSke/Puppeteer-Recompiled",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Puppeteer-Recompiled-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "qwarks-awakening",
     "name": "Qwark's Awakening",
     "game": "Ratchet & Clank",
@@ -3138,6 +3488,53 @@
     "mods": []
   },
   {
+    "id": "recompiled-at-dawn",
+    "name": "Recompiled At Dawn",
+    "game": "God of War: Origins Collection",
+    "shortName": "God of War: Origins Collection",
+    "platform": "Sony Playstation 3",
+    "aliases": [
+      "God of War: Origins Collection (Recompiled At Dawn)",
+      "God of War: Chains of Olympus"
+    ],
+    "developer": "FrankHardman",
+    "kind": "recomp",
+    "description": "God of War: Origins Collection recompiled from the PlayStation 3 version into a native PC game.",
+    "requirement": "",
+    "features": [
+      "high-fps"
+    ],
+    "repositoryUrl": "https://github.com/FrankHardman/Recompiled-At-Dawn",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Recompiled-At-Dawn-*-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "resistance-fall-of-man-recomp",
     "name": "Resistance: Fall of Man Recomp",
     "game": "Resistance: Fall of Man",
@@ -3309,6 +3706,51 @@
     "mods": []
   },
   {
+    "id": "restrike",
+    "name": "Restrike: Infamous Recomp",
+    "game": "Infamous",
+    "shortName": "Infamous",
+    "platform": "Sony Playstation 3",
+    "aliases": [],
+    "developer": "Drakfix",
+    "kind": "port",
+    "description": "Infamous ported to run natively on PC from the PlayStation 3 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods"
+    ],
+    "repositoryUrl": "https://github.com/Drakfix/Restrike",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Restrike-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "ridgeracer7-qilinrecomp",
     "name": "RidgeRacer7 QilinRecomp",
     "game": "Ridge Racer 7",
@@ -3337,6 +3779,52 @@
     "assets": [
       {
         "pattern": "RidgeRacer7--QilinRecomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "scrapyardengine",
+    "name": "Scrapyard Engine (Twisted Metal)",
+    "game": "Twisted Metal",
+    "shortName": "Twisted Metal",
+    "platform": "Sony Playstation 3",
+    "aliases": [],
+    "developer": "AdeebMark",
+    "kind": "port",
+    "description": "Twisted Metal ported to run natively on PC from the PlayStation 3 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/AdeebMark/ScrapyardEngine",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ScrapyardEngine-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -3662,6 +4150,51 @@
     "mods": []
   },
   {
+    "id": "twisted-metal-2012-pc-recomp",
+    "name": "Twisted Metal (2012)",
+    "game": "Twisted Metal",
+    "shortName": "Twisted Metal",
+    "platform": "Sony Playstation 3",
+    "aliases": [],
+    "developer": "Simon3Sarkis",
+    "kind": "port",
+    "description": "Twisted Metal ported to run natively on PC from the PlayStation 3 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Simon3Sarkis/twisted-metal-2012-pc-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "TwistedMetal2012-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "vajra",
     "name": "Vajra",
     "game": "Asura's Wrath",
@@ -3692,6 +4225,50 @@
     "assets": [
       {
         "pattern": "Vajra-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "venide",
+    "name": "venide",
+    "game": "Armored Core V and Verdict Day",
+    "shortName": "Armored Core V and Verdict Day",
+    "platform": "Sony Playstation 3",
+    "aliases": [
+      "Armored Core V and Verdict Day (Venide)"
+    ],
+    "developer": "Zexyen",
+    "kind": "port",
+    "description": "Armored Core V and Verdict Day ported to run natively on PC from the PlayStation 3 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Zexyen/venide",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Venide-PC-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }

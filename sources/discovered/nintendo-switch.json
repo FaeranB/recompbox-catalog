@@ -393,6 +393,50 @@
     "mods": []
   },
   {
+    "id": "atlas-recomp",
+    "name": "Atlas Recomp",
+    "game": "Super Mario Odyssey",
+    "shortName": "Super Mario Odyssey",
+    "platform": "Nintendo Switch",
+    "aliases": [
+      "Super Mario Odyssey (Atlas Recomp)"
+    ],
+    "developer": "HerobrineTV",
+    "kind": "port",
+    "description": "Super Mario Odyssey ported to run natively on PC from the Switch version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/HerobrineTV/atlas-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "AtlasRecomp-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "b2recomp",
     "name": "B2 Recomp",
     "game": "Bayonetta 2",
@@ -964,6 +1008,50 @@
     "mods": []
   },
   {
+    "id": "craftedrecomp",
+    "name": "Yoshi's Crafted World (CraftedRecomp)",
+    "game": "Yoshi's Crafted World",
+    "shortName": "Yoshi's Crafted World",
+    "platform": "Nintendo Switch",
+    "aliases": [
+      "Yoshi's Crafted World (CraftedRecomp)"
+    ],
+    "developer": "kirianL",
+    "kind": "recomp",
+    "description": "Yoshi's Crafted World recompiled from the Switch version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/kirianL/CraftedRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "CraftedRecomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "cruisn-blast-recomp",
     "name": "Cruis'n Blast Recomp",
     "game": "Cruis'n Blast",
@@ -1216,6 +1304,51 @@
     "assets": [
       {
         "pattern": "DreamstarRecomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "echo-recomp",
+    "name": "Echo Recomp",
+    "game": "Final Fantasy Resonance",
+    "shortName": "Final Fantasy Resonance",
+    "platform": "Nintendo Switch",
+    "aliases": [],
+    "developer": "patrickksmdev",
+    "kind": "port",
+    "description": "Final Fantasy Resonance ported to run natively on PC from the Switch version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods"
+    ],
+    "repositoryUrl": "https://github.com/patrickksmdev/echo-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "EchoRecomp-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -3710,6 +3843,50 @@
     "mods": []
   },
   {
+    "id": "overcooked-recomp",
+    "name": "Overcooked: All You Can Eat",
+    "game": "Overcooked! All You Can Eat",
+    "shortName": "Overcooked! All You Can Eat",
+    "platform": "Nintendo Switch",
+    "aliases": [],
+    "developer": "PedroCavalcanti-coder",
+    "kind": "port",
+    "description": "Overcooked! All You Can Eat ported to run natively on PC from the Switch version.",
+    "requirement": "",
+    "features": [
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/PedroCavalcanti-coder/Overcooked_Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "OvercookedPort-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "papercutrecomp",
     "name": "PaperCutRecomp",
     "game": "Snipperclips",
@@ -4991,6 +5168,48 @@
     "mods": []
   },
   {
+    "id": "sonicsuperstarspcrecomp",
+    "name": "Sonic Superstars Recomp",
+    "game": "Sonic Superstars",
+    "shortName": "Sonic Superstars",
+    "platform": "Nintendo Switch",
+    "aliases": [],
+    "developer": "emo-dev-lab",
+    "kind": "port",
+    "description": "Sonic Superstars ported to run natively on PC from the Switch version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/emo-dev-lab/SonicSuperstarsPCRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SonicSuperstarsRecomp-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "sp2recomp",
     "name": "Sploon2recomp",
     "game": "Splatoon 2",
@@ -5022,6 +5241,50 @@
     "assets": [
       {
         "pattern": "sp2recomp-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "spacegirlprime4",
+    "name": "SpaceGirlPrime4",
+    "game": "Metroid Prime 4: Beyond",
+    "shortName": "Metroid Prime 4: Beyond",
+    "platform": "Nintendo Switch",
+    "aliases": [
+      "Metroid Prime 4: Beyond (MP4ReCOMP)"
+    ],
+    "developer": "ShyGuy77",
+    "kind": "port",
+    "description": "Metroid Prime 4: Beyond ported to run natively on PC from the Switch version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/ShyGuy77/SpaceGirlPrime4",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "MP4ReCOMP-win-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -5124,6 +5387,92 @@
     "mods": []
   },
   {
+    "id": "sparks-of-hope-revamped",
+    "name": "Sparks of Hope: Revamped",
+    "game": "Mario + Rabbids Sparks of Hope",
+    "shortName": "Mario + Rabbids Sparks of Hope",
+    "platform": "Nintendo Switch",
+    "aliases": [],
+    "developer": "SomeoneIsWorking",
+    "kind": "port",
+    "description": "Mario + Rabbids Sparks of Hope ported to run natively on PC from the Switch version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/SomeoneIsWorking/sparks-of-hope-revamped",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Sparks_of_Hope_Revamped-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "splat2nrecomp",
+    "name": "Splat2nRecomp",
+    "game": "Splatoon 2",
+    "shortName": "Splatoon 2",
+    "platform": "Nintendo Switch",
+    "aliases": [],
+    "developer": "PintoBeanV",
+    "kind": "port",
+    "description": "Splatoon 2 ported to run natively on PC from the Switch version.",
+    "requirement": "",
+    "features": [
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/PintoBeanV/Splat2nRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Splat2nRecomp-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "ssbu-recomp",
     "name": "SSBU Recomp",
     "game": "Super Smash Bros. Ultimate",
@@ -5152,6 +5501,48 @@
     "assets": [
       {
         "pattern": "ssbu-*053.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "sshd-recompiled",
+    "name": "The Legend of Zelda - Skyward Sword HD Recomp",
+    "game": "The Legend of Zelda: Skyward Sword HD",
+    "shortName": "The Legend of Zelda: Skyward Sword HD",
+    "platform": "Nintendo Switch",
+    "aliases": [],
+    "developer": "shadowRebuild",
+    "kind": "port",
+    "description": "The Legend of Zelda: Skyward Sword HD ported to run natively on PC from the Switch version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/shadowRebuild/sshd-recompiled",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SSHDRecomp-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -5688,6 +6079,50 @@
     "assets": [
       {
         "pattern": "SwShRecomp-*-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "tacticbunnies",
+    "name": "TacticBunnies",
+    "game": "Mario + Rabbids Kingdom Battle",
+    "shortName": "Mario + Rabbids Kingdom Battle",
+    "platform": "Nintendo Switch",
+    "aliases": [
+      "Mario + Rabbids Kingdom Battle (TacticBunnies)"
+    ],
+    "developer": "red-Geck0",
+    "kind": "port",
+    "description": "Mario + Rabbids Kingdom Battle ported to run natively on PC from the Switch version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/red-Geck0/TacticBunnies",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "TacticBunnies-*-windows.zip",
         "os": "windows",
         "arch": "x64"
       }

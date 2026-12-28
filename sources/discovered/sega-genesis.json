@@ -223,6 +223,52 @@
     "mods": []
   },
   {
+    "id": "battletech",
+    "name": "BattleTech 64bit",
+    "game": "MechWarrior 3050",
+    "shortName": "MechWarrior 3050",
+    "platform": "Sega Genesis",
+    "aliases": [
+      "BattleTech: A Game of Armored Combat"
+    ],
+    "developer": "Buyukcaglar",
+    "kind": "recomp",
+    "description": "MechWarrior 3050 recompiled from the Genesis version into a native PC game.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Buyukcaglar/battletech",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "BattleTech-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "beyond-oasis-recomp",
     "name": "Beyond Oasis Recomp",
     "game": "Beyond Oasis",
@@ -529,6 +575,50 @@
     "assets": [
       {
         "pattern": "Crusader-of-Centy-Recomp-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "desert-strike",
+    "name": "Desert Strike 64bit",
+    "game": "Desert Strike: Return to the Gulf",
+    "shortName": "Desert Strike: Return to the Gulf",
+    "platform": "Sega Genesis",
+    "aliases": [],
+    "developer": "Buyukcaglar",
+    "kind": "recomp",
+    "description": "Desert Strike: Return to the Gulf recompiled from the Genesis version into a native PC game.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Buyukcaglar/desert-strike",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Desert-Strike-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -942,6 +1032,50 @@
     "mods": []
   },
   {
+    "id": "jungle-strike",
+    "name": "Jungle Strike 64bit",
+    "game": "Jungle Strike",
+    "shortName": "Jungle Strike",
+    "platform": "Sega Genesis",
+    "aliases": [],
+    "developer": "Buyukcaglar",
+    "kind": "recomp",
+    "description": "Jungle Strike recompiled from the Genesis version into a native PC game.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Buyukcaglar/jungle-strike",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Jungle-Strike-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "mean-bean-recomp",
     "name": "Mean Bean Recomp",
     "game": "Dr. Robotnik's Mean Bean Machine",
@@ -1162,6 +1296,50 @@
     "assets": [
       {
         "pattern": "ninety-four-*-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "openburseg",
+    "name": "openburseg",
+    "game": "openburseg",
+    "shortName": "openburseg",
+    "platform": "Sega Genesis",
+    "aliases": [
+      "Dune II: Battle for Arrakis"
+    ],
+    "developer": "odubinkin",
+    "kind": "port",
+    "description": "openburseg ported to run natively on PC from the Genesis version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/odubinkin/openburseg",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "openburseg-*-windows-amd64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -1932,6 +2110,92 @@
     "mods": []
   },
   {
+    "id": "sonic1-recomp",
+    "name": "Sonic the Hedgehog (Mega Drive, Gaster0215)",
+    "game": "Sonic the Hedgehog",
+    "shortName": "Sonic the Hedgehog",
+    "platform": "Sega Genesis",
+    "aliases": [
+      "Sonic the Hedgehog (Sonic 1 Recomp)"
+    ],
+    "developer": "Gaster0215",
+    "kind": "recomp",
+    "description": "Sonic the Hedgehog recompiled from the Genesis version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Gaster0215/sonic1-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "sonic1recomp_windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "sonic1-static-recomp",
+    "name": "Sonic 1991 (Sonic the Hedgehog)",
+    "game": "Sonic the Hedgehog",
+    "shortName": "Sonic the Hedgehog",
+    "platform": "Sega Genesis",
+    "aliases": [],
+    "developer": "Vorlain",
+    "kind": "port",
+    "description": "Sonic the Hedgehog ported to run natively on PC from the Genesis version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Vorlain/Sonic1-Static-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Sonic1_Recomp_GitHub_Release.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "sonic3air",
     "name": "sonic3air",
     "game": "Sonic 3 & Knuckles",
@@ -2484,6 +2748,50 @@
     "mods": []
   },
   {
+    "id": "toejamandearlrecompiled",
+    "name": "ToeJamAndEarlRecompiled",
+    "game": "ToeJam & Earl",
+    "shortName": "ToeJam & Earl",
+    "platform": "Sega Genesis",
+    "aliases": [
+      "ToeJam & Earl (ToeJam & Earl Recompiled)"
+    ],
+    "developer": "chris-r-williams",
+    "kind": "port",
+    "description": "ToeJam & Earl ported to run natively on PC from the Genesis version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/chris-r-williams/ToeJamAndEarlRecompiled",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Windows.ToeJamAndEarlRecompiled-win32.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "top-gear-2-genesis-pc",
     "name": "Top Gear 2 Recomp",
     "game": "Top Gear 2",
@@ -2528,6 +2836,52 @@
     "launchArgs": [
       "{rom}"
     ],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "urban-strike",
+    "name": "Urban Strike 64bit",
+    "game": "Urban Strike: The Sequel to Jungle Strike",
+    "shortName": "Urban Strike: The Sequel to Jungle Strike",
+    "platform": "Sega Genesis",
+    "aliases": [
+      "Urban Strike"
+    ],
+    "developer": "Buyukcaglar",
+    "kind": "recomp",
+    "description": "Urban Strike: The Sequel to Jungle Strike recompiled from the Genesis version into a native PC game.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Buyukcaglar/urban-strike",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Urban-Strike-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
     "sourceFile": "",
     "parentSet": "",
     "tools": [],

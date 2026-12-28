@@ -456,6 +456,48 @@
     "mods": []
   },
   {
+    "id": "arcadestage5-native",
+    "name": "ArcadeStage5",
+    "game": "Initial D Arcade Stage 5",
+    "shortName": "Initial D Arcade Stage 5",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "muhammadraihansbq-sty",
+    "kind": "port",
+    "description": "Initial D Arcade Stage 5 ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/muhammadraihansbq-sty/ArcadeStage5-native",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "AS5Launcher-Port-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "armored-warriors-recomp",
     "name": "Armored Warriors Recomp",
     "game": "Armored Warriors",
@@ -1089,6 +1131,51 @@
     "assets": [
       {
         "pattern": "CPS2Recomp-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "crypt-killer-windows",
+    "name": "Crypt Killer Arcade",
+    "game": "Crypt Killer",
+    "shortName": "Crypt Killer",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "tworth801",
+    "kind": "port",
+    "description": "Crypt Killer ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/tworth801/crypt-killer-windows",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "CryptKiller-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -2348,6 +2435,48 @@
     "mods": []
   },
   {
+    "id": "fighting-mania-vr",
+    "name": "Fighting Mania: Fist of the North Star VR",
+    "game": "Fighting Mania: Fist of the North Star",
+    "shortName": "Fighting Mania: Fist of the North Star",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "CorrieDivitt",
+    "kind": "port",
+    "description": "Fighting Mania: Fist of the North Star ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/CorrieDivitt/Fighting-Mania-VR",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "FightingManiaVR-*-Windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "gaia-crusaders-recomp",
     "name": "Gaia Crusaders Recomp",
     "game": "Gaia Crusaders",
@@ -2518,6 +2647,48 @@
       "--rom",
       "{source}"
     ],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "gng-recomp",
+    "name": "Ghosts'n Goblins (gng-Recomp)",
+    "game": "Ghosts 'n Goblins",
+    "shortName": "Ghosts 'n Goblins",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "patxetes",
+    "kind": "port",
+    "description": "Ghosts 'n Goblins ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/patxetes/gng-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "gng-recomp-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
     "sourceFile": "",
     "parentSet": "",
     "tools": [],
@@ -2788,6 +2959,50 @@
     "mods": []
   },
   {
+    "id": "gx068-pc",
+    "name": "Asterix - The Arcade Game",
+    "game": "Asterix",
+    "shortName": "Asterix",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "tworth801",
+    "kind": "port",
+    "description": "Asterix ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/tworth801/gx068-pc",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "gx068-pc-1*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "hiraku",
     "name": "HIRAKU",
     "game": "Konami BEMANI Arcade Games",
@@ -2946,6 +3161,48 @@
     "assets": [
       {
         "pattern": "HOTDEX-Local-Builder-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "hotd-scarlet-dawn-recomp",
+    "name": "House of the Dead: Scarlet Dawn Launcher",
+    "game": "The House of the Dead: Scarlet Dawn",
+    "shortName": "The House of the Dead: Scarlet Dawn",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "davidptrssvea",
+    "kind": "port",
+    "description": "The House of the Dead: Scarlet Dawn ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/davidptrssvea/HOTD-Scarlet-Dawn-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ScarletDawn-Local-Builder-*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -3300,6 +3557,48 @@
     "assets": [
       {
         "pattern": "InTheHunt-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "irem-arcade-collection-recomp",
+    "name": "Irem Arcade Collection Recompiled",
+    "game": "Image Fight",
+    "shortName": "Image Fight",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "jnoundu89",
+    "kind": "recomp",
+    "description": "Image Fight recompiled from the Arcade version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/jnoundu89/irem-arcade-collection-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Irem-Arcade-Collection-Recompiled-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -3780,6 +4079,48 @@
     "assets": [
       {
         "pattern": "LOHT-Recomp-*-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "lucky-and-wild-reloaded-hd",
+    "name": "Lucky & Wild Reloaded HD",
+    "game": "Lucky & Wild",
+    "shortName": "Lucky & Wild",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "LUCKYnWILD",
+    "kind": "recomp",
+    "description": "Lucky & Wild recompiled from the Arcade version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/LUCKYnWILD/Lucky-and-Wild-Reloaded-HD",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Lucky-and-Wild-Reloaded-HD-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -4629,6 +4970,48 @@
     "assets": [
       {
         "pattern": "NBAShowtime-Recomp-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "nbbm-recomp",
+    "name": "Ninja Baseball Bat Man",
+    "game": "Ninja Baseball Bat Man",
+    "shortName": "Ninja Baseball Bat Man",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "vornoff",
+    "kind": "recomp",
+    "description": "Ninja Baseball Bat Man recompiled from the Arcade version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/vornoff/nbbm-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "NBBMLauncher-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -5635,6 +6018,96 @@
     "mods": []
   },
   {
+    "id": "reel603",
+    "name": "Reel603",
+    "game": "Sega Bass Fishing",
+    "shortName": "Sega Bass Fishing",
+    "platform": "Arcade",
+    "aliases": [
+      "Sega Bass Fishing (Reel603)"
+    ],
+    "developer": "robotdevl1",
+    "kind": "port",
+    "description": "Sega Bass Fishing ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/robotdevl1/Reel603",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Reel603-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "refury",
+    "name": "ReFury",
+    "game": "Fatal Fury: Wild Ambition",
+    "shortName": "Fatal Fury: Wild Ambition",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "QuietClubGames",
+    "kind": "port",
+    "description": "Fatal Fury: Wild Ambition ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/QuietClubGames/ReFury",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ReFury-Setup.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "relayer",
     "name": "ReLayer",
     "game": "Fighting Layer",
@@ -5708,6 +6181,50 @@
     "assets": [
       {
         "pattern": "remodel-*-x86_64-pc-windows-msvc.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "renight",
+    "name": "ReNight",
+    "game": "Evil Night",
+    "shortName": "Evil Night",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "QuietClubGames",
+    "kind": "recomp",
+    "description": "Evil Night recompiled from the Arcade version into a native PC game.",
+    "requirement": "",
+    "features": [
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/QuietClubGames/ReNight",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ReNight-Setup.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -5796,6 +6313,98 @@
     "assets": [
       {
         "pattern": "ReplicantLayerZero-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "resho64",
+    "name": "ReSho 64",
+    "game": "Samurai Shodown 64",
+    "shortName": "Samurai Shodown 64",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "QuietClubGames",
+    "kind": "port",
+    "description": "Samurai Shodown 64 ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/QuietClubGames/ReSho64",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ReSho64-Setup.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "resho64-2",
+    "name": "ReSho 64 2",
+    "game": "Samurai Shodown 64: Warriors Rage",
+    "shortName": "Samurai Shodown 64: Warriors Rage",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "QuietClubGames",
+    "kind": "recomp",
+    "description": "Samurai Shodown 64: Warriors Rage recompiled from the Arcade version into a native PC game.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/QuietClubGames/ReSho64-2",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ReSho64-2-Setup.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -6641,6 +7250,50 @@
     "mods": []
   },
   {
+    "id": "siren603",
+    "name": "Emergency Call Ambulance (Siren603)",
+    "game": "Emergency Call Ambulance",
+    "shortName": "Emergency Call Ambulance",
+    "platform": "Arcade",
+    "aliases": [
+      "Emergency Call Ambulance (Siren603)"
+    ],
+    "developer": "robotdevl1",
+    "kind": "recomp",
+    "description": "Emergency Call Ambulance recompiled from the Arcade version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/robotdevl1/Siren603",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Siren603-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "slipstream-recomp",
     "name": "Slipstream Recomp",
     "game": "Slip Stream",
@@ -7197,6 +7850,53 @@
     "assets": [
       {
         "pattern": "Symphony68k-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "t2recomp",
+    "name": "T2 - The Arcade Game",
+    "game": "T2: The Arcade Game",
+    "shortName": "T2: The Arcade Game",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "tworth801",
+    "kind": "port",
+    "description": "T2: The Arcade Game ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/tworth801/T2Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "T2Recomp-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -7813,6 +8513,92 @@
     "mods": []
   },
   {
+    "id": "time-crisis-4-recomp",
+    "name": "Time Crisis 4 Recomp",
+    "game": "Time Crisis 4",
+    "shortName": "Time Crisis 4",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "davidptrssvea",
+    "kind": "port",
+    "description": "Time Crisis 4 ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/davidptrssvea/Time-Crisis-4-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Time-Crisis-4-RecompLauncher-Windows-x64-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "time-crisis-5-launcher",
+    "name": "Time Crisis 5 Recomp",
+    "game": "Time Crisis 5",
+    "shortName": "Time Crisis 5",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "davidptrssvea",
+    "kind": "port",
+    "description": "Time Crisis 5 ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/davidptrssvea/Time-Crisis-5-Launcher",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Time-Crisis-5-RecompLauncher-Windows-x64-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "time-crisis-vr",
     "name": "Time Crisis Vr",
     "game": "Time Crisis",
@@ -7932,6 +8718,48 @@
     "assets": [
       {
         "pattern": "TriUnit-Recomp-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "typex2-recomp",
+    "name": "Typex2 Recomp",
+    "game": "Taito Type X and Type X2 arcade games",
+    "shortName": "Taito Type X and Type X2 arcade games",
+    "platform": "Arcade",
+    "aliases": [],
+    "developer": "PabloVSouza",
+    "kind": "port",
+    "description": "Taito Type X and Type X2 arcade games ported to run natively on PC from the Arcade version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/PabloVSouza/typex2-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Type.X.Recomp_*_x64-portable.zip",
         "os": "windows",
         "arch": "x64"
       }

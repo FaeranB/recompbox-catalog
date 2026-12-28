@@ -779,6 +779,51 @@
     "mods": []
   },
   {
+    "id": "force-unleashed-psp-pc-port",
+    "name": "Star Wars: The Force Unleashed (PSP)",
+    "game": "Star Wars: The Force Unleashed",
+    "shortName": "Star Wars: The Force Unleashed",
+    "platform": "Sony PSP",
+    "aliases": [
+      "Star Wars: The Force Unleashed (PSP PC Port)",
+      "Star Wars: The Force Unleashed (PSP)"
+    ],
+    "developer": "philippberk3l-ops",
+    "kind": "recomp",
+    "description": "Star Wars: The Force Unleashed recompiled from the Sony PSP version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/philippberk3l-ops/force-unleashed-psp-pc-port",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Force-Unleashed-PC-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "freedomunbound",
     "name": "Freedom Unbound",
     "game": "Monster Hunter Freedom Unite",
@@ -1568,6 +1613,50 @@
     "mods": []
   },
   {
+    "id": "mk-u-recomped",
+    "name": "Mortal Kombat: Unchained Recomp",
+    "game": "Mortal Kombat: Unchained",
+    "shortName": "Mortal Kombat: Unchained",
+    "platform": "Sony PSP",
+    "aliases": [],
+    "developer": "MatiasSeb",
+    "kind": "port",
+    "description": "Mortal Kombat: Unchained ported to run natively on PC from the Sony PSP version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/MatiasSeb/mk-u-recomped",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "MK-Unchained-Recomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "neutron-decomp",
     "name": "Neutron Decomp",
     "game": "Neutron",
@@ -1640,6 +1729,48 @@
     "assets": [
       {
         "pattern": "OpenAntiGrav-*-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "p3p3ds",
+    "name": "Persona 3 Portable — P3P3DS (endercodezz)",
+    "game": "Persona 3 Portable",
+    "shortName": "Persona 3 Portable",
+    "platform": "Sony PSP",
+    "aliases": [],
+    "developer": "endercodezz",
+    "kind": "port",
+    "description": "Persona 3 Portable ported to run natively on PC from the Sony PSP version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/endercodezz/P3P3DS",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "P3P3DS.Launcher-win-x64-Portable.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -2249,6 +2380,93 @@
     "assets": [
       {
         "pattern": "rengoku-*-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "reshadows",
+    "name": "ReShadows",
+    "game": "Tenchu: Shadow Assassins",
+    "shortName": "Tenchu: Shadow Assassins",
+    "platform": "Sony PSP",
+    "aliases": [],
+    "developer": "gomualbe",
+    "kind": "recomp",
+    "description": "Tenchu: Shadow Assassins recompiled from the Sony PSP version into a native PC game.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/gomualbe/reshadows",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ReShadows-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "ridgeracerpsp",
+    "name": "ridgeracerpsp",
+    "game": "Ridge Racer",
+    "shortName": "Ridge Racer",
+    "platform": "Sony PSP",
+    "aliases": [],
+    "developer": "jeff-strutb",
+    "kind": "port",
+    "description": "Ridge Racer ported to run natively on PC from the Sony PSP version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/jeff-strutb/ridgeracerpsp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "RidgeRacerBuilder-*-Windows.zip",
         "os": "windows",
         "arch": "x64"
       }

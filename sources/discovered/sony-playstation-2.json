@@ -266,6 +266,225 @@
     "mods": []
   },
   {
+    "id": "ae3-port",
+    "name": "Ape Escape 3 PC Port",
+    "game": "Ape Escape 3",
+    "shortName": "Ape Escape 3",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "Open-Ape",
+    "kind": "decomp",
+    "description": "Ape Escape 3 running natively on PC, built from the decompiled PlayStation 2 game.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Open-Ape/ae3-port",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ae3-port-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "amaterasu-naruto-un5",
+    "name": "Amaterasu - Naruto Shippuden: Ultimate Ninja 5",
+    "game": "Naruto Shippuden: Ultimate Ninja 5",
+    "shortName": "Naruto Shippuden: Ultimate Ninja 5",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "benhuroliveira8-gif",
+    "kind": "port",
+    "description": "Naruto Shippuden: Ultimate Ninja 5 ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/benhuroliveira8-gif/amaterasu-naruto-un5",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Amaterasu-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "auto-modellista",
+    "name": "Auto Modellista Recomp",
+    "game": "Auto Modellista",
+    "shortName": "Auto Modellista",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "PipeKnight",
+    "kind": "port",
+    "description": "Auto Modellista ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/PipeKnight/auto-modellista",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "AutoModellista-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "avpe",
+    "name": "Aliens Versus Predator: Extinction",
+    "game": "Aliens Versus Predator: Extinction",
+    "shortName": "Aliens Versus Predator: Extinction",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "SomeoneIsWorking",
+    "kind": "port",
+    "description": "Aliens Versus Predator: Extinction ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/SomeoneIsWorking/avpe",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "AVPE-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "awakening-of-mono",
+    "name": "Awakening of Mono",
+    "game": "Shadow of the Colossus",
+    "shortName": "Shadow of the Colossus",
+    "platform": "Sony Playstation 2",
+    "aliases": [
+      "Shadow of the Colossus (Awakening of Mono)"
+    ],
+    "developer": "awakening-of-mono",
+    "kind": "port",
+    "description": "Shadow of the Colossus ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/awakening-of-mono/awakening-of-mono",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "awakening_of_mono-*-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "baroque-decomp",
     "name": "Baroque Decomp",
     "game": "Baroque",
@@ -294,6 +513,48 @@
     "assets": [
       {
         "pattern": "Baroque-*-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "battle-gear-3",
+    "name": "Battle Gear 3",
+    "game": "Battle Gear 3",
+    "shortName": "Battle Gear 3",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "PipeKnight",
+    "kind": "port",
+    "description": "Battle Gear 3 ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/PipeKnight/battle-gear-3",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "BattleGear3-Easy-Setup-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -522,6 +783,48 @@
     "mods": []
   },
   {
+    "id": "black-ps2-recomp",
+    "name": "Black Ps2 Recomp",
+    "game": "Black",
+    "shortName": "Black",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "abarnes01",
+    "kind": "port",
+    "description": "Black ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/abarnes01/black-ps2-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Black-Recomp-Setup-*-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "blackvr",
     "name": "BlackVR",
     "game": "Black",
@@ -594,6 +897,50 @@
     "assets": [
       {
         "pattern": "BR4_Windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "bomberman-kart",
+    "name": "Bomberman Kart",
+    "game": "Bomberman Kart",
+    "shortName": "Bomberman Kart",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "PipeKnight",
+    "kind": "port",
+    "description": "Bomberman Kart ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/PipeKnight/bomberman-kart",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "BombermanKart-Easy-Setup-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -774,6 +1121,50 @@
     "assets": [
       {
         "pattern": "Burnout3-PC-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "capcom-fighting-jam-decomp",
+    "name": "Capcom Fighting Jam / Evolution",
+    "game": "Capcom Fighting Jam",
+    "shortName": "Capcom Fighting Jam",
+    "platform": "Sony Playstation 2",
+    "aliases": [
+      "Capcom Fighting Evolution"
+    ],
+    "developer": "gibletto",
+    "kind": "decomp",
+    "description": "Capcom Fighting Jam running natively on PC, built from the decompiled PlayStation 2 game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/gibletto/capcom-fighting-jam-decomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "cfj-windows-*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -2701,6 +3092,92 @@
     "mods": []
   },
   {
+    "id": "dw3xl-recomp",
+    "name": "Dynasty Warriors 3: Xtreme Legends",
+    "game": "Dynasty Warriors 3: Xtreme Legends",
+    "shortName": "Dynasty Warriors 3: Xtreme Legends",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "Senoka",
+    "kind": "port",
+    "description": "Dynasty Warriors 3: Xtreme Legends ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Senoka/DW3XL-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "DW3XL-Recomp-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "dw4-complete-edition",
+    "name": "Bobulushi",
+    "game": "Dynasty Warriors 4: Xtreme Legends",
+    "shortName": "Dynasty Warriors 4: Xtreme Legends",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "Senoka",
+    "kind": "port",
+    "description": "Dynasty Warriors 4: Xtreme Legends ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [
+      "mods"
+    ],
+    "repositoryUrl": "https://github.com/Senoka/DW4-Complete-Edition",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "DW4-Complete-Edition-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "dw5xl-recomp",
     "name": "DW5XL Recomp",
     "game": "Dynasty Warriors 5: Xtreme Legends",
@@ -2729,6 +3206,48 @@
     "assets": [
       {
         "pattern": "DW5XL-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "enthusia-professional-racing",
+    "name": "Enthusia Professional Racing",
+    "game": "Enthusia: Professional Racing",
+    "shortName": "Enthusia: Professional Racing",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "PipeKnight",
+    "kind": "port",
+    "description": "Enthusia: Professional Racing ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/PipeKnight/enthusia-professional-racing",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Enthusia-Easy-Setup-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -3121,6 +3640,50 @@
     "assets": [
       {
         "pattern": "FalenaReborn-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "fantavisionrecomp",
+    "name": "Fantavision Recomp",
+    "game": "FantaVision",
+    "shortName": "FantaVision",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "Gowzers",
+    "kind": "recomp",
+    "description": "FantaVision recompiled from the PlayStation 2 version into a native PC game.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Gowzers/FantavisionRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "FantavisionRecomp-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -3654,6 +4217,50 @@
     "mods": []
   },
   {
+    "id": "ghost-rider-recomp",
+    "name": "Ghost Rider Recomp",
+    "game": "Ghost Rider",
+    "shortName": "Ghost Rider",
+    "platform": "Sony Playstation 2",
+    "aliases": [
+      "Ghost Rider (Ghost Rider Recomp)"
+    ],
+    "developer": "fredwurd",
+    "kind": "port",
+    "description": "Ghost Rider ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/fredwurd/ghost-rider-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "GhostRiderRecomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "gihren-axis-v-pc-port",
     "name": "Gihren PC Port",
     "game": "Kidou Senshi Gundam: Gihren no Yabou: Axis no Kyoui V",
@@ -3775,6 +4382,51 @@
     "assets": [
       {
         "pattern": "GoW2-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "god-of-war-recompiled",
+    "name": "God of War",
+    "game": "God of War",
+    "shortName": "God of War",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "almost-drowned-rat",
+    "kind": "recomp",
+    "description": "God of War recompiled from the PlayStation 2 version into a native PC game.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/almost-drowned-rat/God-of-War-Recompiled",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "GoW1-windows-x86_64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -4702,6 +5354,48 @@
     "mods": []
   },
   {
+    "id": "initial-d-special-stage",
+    "name": "Initial D: Special Stage",
+    "game": "Initial D: Special Stage",
+    "shortName": "Initial D: Special Stage",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "PipeKnight",
+    "kind": "port",
+    "description": "Initial D: Special Stage ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/PipeKnight/initial-d-special-stage",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "InitialDSpecialStage-Easy-Setup-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "izanagi",
     "name": "Izanagi",
     "game": "Persona 4",
@@ -4962,6 +5656,48 @@
     "mods": []
   },
   {
+    "id": "kaido-battle-2",
+    "name": "Kaido Racer / Kaido Battle 2: Chain Reaction",
+    "game": "Kaido Battle 2: Chain Reaction",
+    "shortName": "Kaido Battle 2: Chain Reaction",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "PipeKnight",
+    "kind": "port",
+    "description": "Kaido Battle 2: Chain Reaction ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/PipeKnight/kaido-battle-2",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "KaidoRacer-Easy-Setup-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "kamata",
     "name": "Kamata",
     "game": "Ridge Racer V",
@@ -4992,6 +5728,50 @@
     "assets": [
       {
         "pattern": "Kamata-*-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "kessen1-recomp",
+    "name": "Kessen I PC",
+    "game": "Kessen",
+    "shortName": "Kessen",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "nacholuver1",
+    "kind": "recomp",
+    "description": "Kessen recompiled from the PlayStation 2 version into a native PC game.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/nacholuver1/Kessen1-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Kessen1PC-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -5123,6 +5903,52 @@
     "assets": [
       {
         "pattern": "OpenGOAL-Launcher_*_x64_en-US_windows.msi.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "layered",
+    "name": "Layered",
+    "game": "Armored Core 3",
+    "shortName": "Armored Core 3",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "Zexyen",
+    "kind": "port",
+    "description": "Armored Core 3 ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Zexyen/Layered",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Layered-PC-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -5432,6 +6258,95 @@
     "assets": [
       {
         "pattern": "MC2Recomp-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "metalslug3d-recomp",
+    "name": "Metal Slug 3D Recomp",
+    "game": "Metal Slug",
+    "shortName": "Metal Slug",
+    "platform": "Sony Playstation 2",
+    "aliases": [
+      "Metal Slug 3D"
+    ],
+    "developer": "MrBrentSke",
+    "kind": "recomp",
+    "description": "Metal Slug recompiled from the PlayStation 2 version into a native PC game.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/MrBrentSke/MetalSlug3D-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "MetalSlug3D-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "metropolismania-pc",
+    "name": "Metropolismania",
+    "game": "Metropolismania",
+    "shortName": "Metropolismania",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "koaque",
+    "kind": "recomp",
+    "description": "Metropolismania recompiled from the PlayStation 2 version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/koaque/Metropolismania-PC",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Metropolismania-PC-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -6094,6 +7009,50 @@
     "assets": [
       {
         "pattern": "Mystics-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "namco-x-capcom-pc",
+    "name": "Namco x Capcom",
+    "game": "Namco x Capcom",
+    "shortName": "Namco x Capcom",
+    "platform": "Sony Playstation 2",
+    "aliases": [
+      "Namco x Capcom (Namco x Capcom PC Edition)"
+    ],
+    "developer": "Sakamichisubs",
+    "kind": "recomp",
+    "description": "Namco x Capcom recompiled from the PlayStation 2 version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Sakamichisubs/namco-x-capcom-pc",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "NamcoXCapcom-PC-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -6973,6 +7932,48 @@
     "mods": []
   },
   {
+    "id": "pes2-ps2-recomp",
+    "name": "Pes2 Ps2 Recomp",
+    "game": "Pro Evolution Soccer 2",
+    "shortName": "Pro Evolution Soccer 2",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "abarnes01",
+    "kind": "port",
+    "description": "Pro Evolution Soccer 2 ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/abarnes01/pes2-ps2-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "PES2-Recomp-Setup-*-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "phobos",
     "name": "Phobos",
     "game": "Armored Core 2",
@@ -7328,6 +8329,48 @@
     "mods": []
   },
   {
+    "id": "protectorofearth-recomp",
+    "name": "ProtectorOfEarth Recomp",
+    "game": "Ben 10: Protector of Earth",
+    "shortName": "Ben 10: Protector of Earth",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "zanettevini",
+    "kind": "port",
+    "description": "Ben 10: Protector of Earth ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/zanettevini/ProtectorOfEarth-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ProtectorOfEarthRecomp-*-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "ps2native-maximo-recomp",
     "name": "Maximo ReX",
     "game": "Maximo vs. Army of Zin",
@@ -7583,6 +8626,48 @@
     "assets": [
       {
         "pattern": "RacerRevengePC-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "racing-battle-c1-grand-prix",
+    "name": "Racing Battle: C1 Grand Prix",
+    "game": "Racing Battle: C1 Grand Prix",
+    "shortName": "Racing Battle: C1 Grand Prix",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "PipeKnight",
+    "kind": "port",
+    "description": "Racing Battle: C1 Grand Prix ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/PipeKnight/racing-battle-c1-grand-prix",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "RacingBattle-Easy-Setup-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -8472,6 +9557,48 @@
     "mods": []
   },
   {
+    "id": "rumble-racing",
+    "name": "Rumble Racing",
+    "game": "Rumble Racing",
+    "shortName": "Rumble Racing",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "PipeKnight",
+    "kind": "port",
+    "description": "Rumble Racing ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/PipeKnight/rumble-racing",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "RumbleRacing-Easy-Setup-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "safehouse",
     "name": "SafeHouse",
     "game": "Sly 2: Band of Thieves",
@@ -9046,6 +10173,50 @@
     "mods": []
   },
   {
+    "id": "shadow-of-rome-reforged",
+    "name": "Shadow of Rome (Reforged)",
+    "game": "Shadow of Rome",
+    "shortName": "Shadow of Rome",
+    "platform": "Sony Playstation 2",
+    "aliases": [
+      "Shadow of Rome (Shadow of Rome: Reforged)"
+    ],
+    "developer": "howdoicodeplease",
+    "kind": "decomp",
+    "description": "Shadow of Rome running natively on PC, built from the decompiled PlayStation 2 game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/howdoicodeplease/shadow-of-rome-reforged",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ShadowOfRome-Reforged-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "shadowofthecolossuspc",
     "name": "Shadow of the Colossus PC",
     "game": "Shadow of the Colossus",
@@ -9357,6 +10528,50 @@
     "mods": []
   },
   {
+    "id": "shsmre",
+    "name": "Silent Hill: Shattered Memories (SHSMRe)",
+    "game": "Silent Hill: Shattered Memories",
+    "shortName": "Silent Hill: Shattered Memories",
+    "platform": "Sony Playstation 2",
+    "aliases": [
+      "Silent Hill: Shattered Memories (SHSMRe)"
+    ],
+    "developer": "Trejomonster",
+    "kind": "recomp",
+    "description": "Silent Hill: Shattered Memories recompiled from the PlayStation 2 version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Trejomonster/SHSMRe",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SHSMRe-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "silent-hill-origins-native-port",
     "name": "Silent Hill: Origins PC Port",
     "game": "Silent Hill: Origins",
@@ -9432,6 +10647,50 @@
     "assets": [
       {
         "pattern": "Castaway-Windows11-x64-Experimental.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "slurrps-mcgee-reo",
+    "name": "reo",
+    "game": "Resident Evil Outbreak",
+    "shortName": "Resident Evil Outbreak",
+    "platform": "Sony Playstation 2",
+    "aliases": [
+      "Resident Evil Outbreak (RE: Outbreak Enhanced)"
+    ],
+    "developer": "slurrps-mcgee",
+    "kind": "port",
+    "description": "Resident Evil Outbreak ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/slurrps-mcgee/reo",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "RE-Outbreak-Enhanced-Windows-x64-*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -9835,6 +11094,50 @@
     "mods": []
   },
   {
+    "id": "starocean3-recomp",
+    "name": "Star Ocean: Till the End of Time",
+    "game": "Star Ocean: Till the End of Time",
+    "shortName": "Star Ocean: Till the End of Time",
+    "platform": "Sony Playstation 2",
+    "aliases": [
+      "Star Ocean: Till the End of Time (Star Ocean 3 Recomp)"
+    ],
+    "developer": "goodshepherd23",
+    "kind": "recomp",
+    "description": "Star Ocean: Till the End of Time recompiled from the PlayStation 2 version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/goodshepherd23/StarOcean3-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "StarOcean3-Recomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "steambot-chronicles-recomp",
     "name": "Steambot Chronicles",
     "game": "Steambot Chronicles",
@@ -9969,6 +11272,50 @@
     "mods": []
   },
   {
+    "id": "super-dragon-ball-z-recompile",
+    "name": "Super Dragon Ball Z",
+    "game": "Super Dragon Ball Z",
+    "shortName": "Super Dragon Ball Z",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "BuiiBuii1",
+    "kind": "port",
+    "description": "Super Dragon Ball Z ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/BuiiBuii1/Super-Dragon-Ball-Z-recompile",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Super-Dragon-Ball-Z-Recomp-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "survivor2-code-veronica-vr",
     "name": "Survivor 2 - Code: Veronica VR",
     "game": "Resident Evil Survivor 2 Code: Veronica",
@@ -10013,6 +11360,48 @@
     "mods": []
   },
   {
+    "id": "sw1-complete-edition",
+    "name": "Samurai Warriors Complete Edition. WORK IN PROGRESS. Expect bugs and issues. Please report what you find.",
+    "game": "Samurai Warriors",
+    "shortName": "Samurai Warriors",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "Senoka",
+    "kind": "port",
+    "description": "Samurai Warriors ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Senoka/SW1-Complete-Edition",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SW1-Complete-Edition-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "syphon-filter-omega-strain-playtest",
     "name": "Syphon Filter Omega Strain Playtest",
     "game": "Syphon Filter: The Omega Strain",
@@ -10041,6 +11430,48 @@
     "assets": [
       {
         "pattern": "OmegaStrain-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "tales-of-the-abyss-karma-edition",
+    "name": "Tales of the Abyss (Karma Edition)",
+    "game": "Tales of the Abyss",
+    "shortName": "Tales of the Abyss",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "Azzulin",
+    "kind": "recomp",
+    "description": "Tales of the Abyss recompiled from the PlayStation 2 version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Azzulin/tales-of-the-abyss-karma-edition",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "TalesOfTheAbyssKarmaEdition-*-win.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -10439,6 +11870,48 @@
     "assets": [
       {
         "pattern": "Tenkaichi3Decomp-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "the-fast-and-the-furious",
+    "name": "The Fast and the Furious",
+    "game": "The Fast and The Furious",
+    "shortName": "The Fast and The Furious",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "PipeKnight",
+    "kind": "port",
+    "description": "The Fast and The Furious ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/PipeKnight/the-fast-and-the-furious",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "FastFurious-Easy-Setup-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -11024,6 +12497,51 @@
     "mods": []
   },
   {
+    "id": "tourist-trophy",
+    "name": "Tourist Trophy Recomp",
+    "game": "Tourist Trophy",
+    "shortName": "Tourist Trophy",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "PipeKnight",
+    "kind": "recomp",
+    "description": "Tourist Trophy recompiled from the PlayStation 2 version into a native PC game.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/PipeKnight/tourist-trophy",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "TouristTrophy-Easy-Setup-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "transformers-armada-recomp",
     "name": "Transformers Armada Recomp",
     "game": "Transformers",
@@ -11052,6 +12570,51 @@
     "assets": [
       {
         "pattern": "TransformersArmada-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "tt-revisited",
+    "name": "TT Revisited",
+    "game": "Tourist Trophy",
+    "shortName": "Tourist Trophy",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "matt-pulsipher",
+    "kind": "port",
+    "description": "Tourist Trophy ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/matt-pulsipher/TT-revisited",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ttr-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -11153,6 +12716,50 @@
     "mods": []
   },
   {
+    "id": "ultimate-ninja-3-recompile",
+    "name": "Naruto: Ultimate Ninja 3",
+    "game": "Naruto: Ultimate Ninja 3",
+    "shortName": "Naruto: Ultimate Ninja 3",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "BuiiBuii1",
+    "kind": "port",
+    "description": "Naruto: Ultimate Ninja 3 ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/BuiiBuii1/Ultimate-Ninja-3-recompile",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Ultimate-Ninja-3-Recomp.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "ultimate-sky-odyssey-recomp",
     "name": "Ultimate Sky Odyssey",
     "game": "Sky Odyssey",
@@ -11223,6 +12830,92 @@
     "assets": [
       {
         "pattern": "UN5-PC-Portable.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "ultraport",
+    "name": "UltraPort",
+    "game": "Ultraman Fighting Evolution 2",
+    "shortName": "Ultraman Fighting Evolution 2",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "afkarxyz",
+    "kind": "port",
+    "description": "Ultraman Fighting Evolution 2 ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/afkarxyz/UltraPort",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "UltraPort-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "un5-recomp",
+    "name": "UN5 Recomp",
+    "game": "Naruto Shippuden: Ultimate Ninja 5",
+    "shortName": "Naruto Shippuden: Ultimate Ninja 5",
+    "platform": "Sony Playstation 2",
+    "aliases": [
+      "Naruto Shippuden: Ultimate Ninja 5 (UN5-Recomp)"
+    ],
+    "developer": "zMath3usMSF",
+    "kind": "port",
+    "description": "Naruto Shippuden: Ultimate Ninja 5 ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/zMath3usMSF/UN5-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "UN5-Recomp-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -11357,6 +13050,48 @@
     "assets": [
       {
         "pattern": "VP2S_Recomp-0.1.3.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "wangan-midnight",
+    "name": "Wangan Midnight",
+    "game": "Wangan Midnight: R",
+    "shortName": "Wangan Midnight: R",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "PipeKnight",
+    "kind": "port",
+    "description": "Wangan Midnight: R ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/PipeKnight/wangan-midnight",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "WanganMidnight-Easy-Setup-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -11534,6 +13269,132 @@
     "assets": [
       {
         "pattern": "warriors-orochi-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "wildarms3recomp",
+    "name": "Wild Arms 3 Recompiled",
+    "game": "Wild Arms 3",
+    "shortName": "Wild Arms 3",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "Mcm190",
+    "kind": "port",
+    "description": "Wild Arms 3 ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Mcm190/WildArms3Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "WildArms3Recomp-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "wrc-3",
+    "name": "WRC 3",
+    "game": "WRC 3",
+    "shortName": "WRC 3",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "PipeKnight",
+    "kind": "port",
+    "description": "WRC 3 ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/PipeKnight/wrc-3",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "WRC3-Easy-Setup-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "wrc-4",
+    "name": "WRC 4",
+    "game": "WRC 4",
+    "shortName": "WRC 4",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "PipeKnight",
+    "kind": "port",
+    "description": "WRC 4 ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/PipeKnight/wrc-4",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "WRC4-Easy-Setup-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -11884,6 +13745,51 @@
     "assets": [
       {
         "pattern": "Z-Axis-Collection-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "zarathosrecomp",
+    "name": "ZarathosRecomp",
+    "game": "Ghost Rider",
+    "shortName": "Ghost Rider",
+    "platform": "Sony Playstation 2",
+    "aliases": [],
+    "developer": "johnatan28",
+    "kind": "port",
+    "description": "Ghost Rider ported to run natively on PC from the PlayStation 2 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/johnatan28/ZarathosRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ZarathosRecomp-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }

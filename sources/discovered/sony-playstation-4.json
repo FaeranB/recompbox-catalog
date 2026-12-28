@@ -2697,6 +2697,90 @@
     "mods": []
   },
   {
+    "id": "luminesrecomp",
+    "name": "Lumines Remastered",
+    "game": "Lumines Remastered",
+    "shortName": "Lumines Remastered",
+    "platform": "Sony Playstation 4",
+    "aliases": [],
+    "developer": "Mcm190",
+    "kind": "port",
+    "description": "Lumines Remastered ported to run natively on PC from the PlayStation 4 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Mcm190/LuminesRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "LuminesRecomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "malicious-fallen-pc-port",
+    "name": "Malicious Fallen",
+    "game": "Malicious Fallen",
+    "shortName": "Malicious Fallen",
+    "platform": "Sony Playstation 4",
+    "aliases": [],
+    "developer": "Everton30",
+    "kind": "port",
+    "description": "Malicious Fallen ported to run natively on PC from the PlayStation 4 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Everton30/malicious-fallen-pc-port",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "mf-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "matterfall-pc-port",
     "name": "Matterfall PC Port",
     "game": "Matterfall",
@@ -2811,6 +2895,48 @@
     "assets": [
       {
         "pattern": "minustwo-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "nano-assault-neo-x-pc-port",
+    "name": "Nano Assault Neo-X",
+    "game": "Nano Assault NEO-X",
+    "shortName": "Nano Assault NEO-X",
+    "platform": "Sony Playstation 4",
+    "aliases": [],
+    "developer": "Everton30",
+    "kind": "port",
+    "description": "Nano Assault NEO-X ported to run natively on PC from the PlayStation 4 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Everton30/nano-assault-neo-x-pc-port",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "nax-windows-x86_64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -3519,6 +3645,48 @@
     "mods": []
   },
   {
+    "id": "platinumdemorecomp",
+    "name": "Platinum Demo: Final Fantasy XV",
+    "game": "Platinum Demo: Final Fantasy XV",
+    "shortName": "Platinum Demo: Final Fantasy XV",
+    "platform": "Sony Playstation 4",
+    "aliases": [],
+    "developer": "xXJSONDeruloXx",
+    "kind": "port",
+    "description": "Platinum Demo: Final Fantasy XV ported to run natively on PC from the PlayStation 4 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/xXJSONDeruloXx/PlatinumDemoRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "PlatinumDemoRecomp-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "port-ga-gotoku",
     "name": "PortGaGotoku",
     "game": "Fist of the North Star: Lost Paradise",
@@ -3951,6 +4119,53 @@
     "mods": []
   },
   {
+    "id": "rock-band-4-pcue",
+    "name": "Rock Band 4 PC",
+    "game": "Rock Band 4",
+    "shortName": "Rock Band 4",
+    "platform": "Sony Playstation 4",
+    "aliases": [],
+    "developer": "Jacxpearce",
+    "kind": "port",
+    "description": "Rock Band 4 ported to run natively on PC from the PlayStation 4 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Jacxpearce/Rock-Band-4-PCUE",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "RB4PC-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "rygt",
     "name": "RyGT",
     "game": "Gran Turismo Sport",
@@ -4113,6 +4328,48 @@
     "assets": [
       {
         "pattern": "SanctuaryPort-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "seven-deadly-sins-knights-of-britannia-pc-port",
+    "name": "The Seven Deadly Sins: Knights of Britannia",
+    "game": "The Seven Deadly Sins: Knights of Britannia",
+    "shortName": "The Seven Deadly Sins: Knights of Britannia",
+    "platform": "Sony Playstation 4",
+    "aliases": [],
+    "developer": "Everton30",
+    "kind": "port",
+    "description": "The Seven Deadly Sins: Knights of Britannia ported to run natively on PC from the PlayStation 4 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Everton30/seven-deadly-sins-knights-of-britannia-pc-port",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "kob-windows-x86_64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -4523,6 +4780,51 @@
     "mods": []
   },
   {
+    "id": "soulphraser-deception-iv-nightmareprincess-recomp",
+    "name": "Deception IV: The Nightmare Princess Recompiled",
+    "game": "Deception IV: The Nightmare Princess",
+    "shortName": "Deception IV: The Nightmare Princess",
+    "platform": "Sony Playstation 4",
+    "aliases": [],
+    "developer": "Soulphraser",
+    "kind": "port",
+    "description": "Deception IV: The Nightmare Princess ported to run natively on PC from the PlayStation 4 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/Soulphraser/Deception-IV-NightmarePrincess-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "deception-pc-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "srwogmdrecomp",
     "name": "SRWOGMDRecomp",
     "game": "Super Robot Wars OG: The Moon Dwellers",
@@ -4593,6 +4895,52 @@
     "assets": [
       {
         "pattern": "ps4rt-star-ocean-5-windows-x64-*-latest.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "stragglers-releases",
+    "name": "Stragglers Online (The Last of Us Factions Multiplayer)",
+    "game": "The Last of Us Remastered",
+    "shortName": "The Last of Us Remastered",
+    "platform": "Sony Playstation 4",
+    "aliases": [],
+    "developer": "tin0-lin0",
+    "kind": "port",
+    "description": "The Last of Us Remastered ported to run natively on PC from the PlayStation 4 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/tin0-lin0/stragglers-releases",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Stragglers-Client-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }

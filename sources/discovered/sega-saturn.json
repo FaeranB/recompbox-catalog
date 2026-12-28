@@ -89,6 +89,50 @@
     "mods": []
   },
   {
+    "id": "bustergear",
+    "name": "Hyper Duel (BusterGear)",
+    "game": "Hyper Duel",
+    "shortName": "Hyper Duel",
+    "platform": "Sega Saturn",
+    "aliases": [
+      "Hyper Duel (BusterGear)"
+    ],
+    "developer": "DanimanX",
+    "kind": "recomp",
+    "description": "Hyper Duel recompiled from the Saturn version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/DanimanX/BusterGear",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "BusterGear-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "csotn-saturn-recomp",
     "name": "Castlevania SOTN Saturn Recomp",
     "game": "Castlevania: Symphony of the Night",
@@ -316,6 +360,50 @@
       "--disc",
       "{source}"
     ],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "gunyadrive",
+    "name": "GunyaDrive",
+    "game": "Blast Wind",
+    "shortName": "Blast Wind",
+    "platform": "Sega Saturn",
+    "aliases": [
+      "Blast Wind (GunyaDrive)"
+    ],
+    "developer": "DanimanX",
+    "kind": "port",
+    "description": "Blast Wind ported to run natively on PC from the Saturn version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/DanimanX/GunyaDrive",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "GunyaDrive-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
     "sourceFile": "",
     "parentSet": "",
     "tools": [],
@@ -571,6 +659,50 @@
     "assets": [
       {
         "pattern": "*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "projectgauntlet",
+    "name": "Thunder Force V (ProjectGauntlet)",
+    "game": "Thunder Force V",
+    "shortName": "Thunder Force V",
+    "platform": "Sega Saturn",
+    "aliases": [
+      "Thunder Force V (ProjectGauntlet)"
+    ],
+    "developer": "DanimanX",
+    "kind": "recomp",
+    "description": "Thunder Force V recompiled from the Saturn version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/DanimanX/ProjectGauntlet",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ProjectGauntlet-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -845,6 +977,50 @@
     "mods": []
   },
   {
+    "id": "supra",
+    "name": "Sega Touring Car Championship (Supra)",
+    "game": "Sega Touring Car Championship",
+    "shortName": "Sega Touring Car Championship",
+    "platform": "Sega Saturn",
+    "aliases": [
+      "Sega Touring Car Championship (Supra)"
+    ],
+    "developer": "danisandoval",
+    "kind": "decomp",
+    "description": "Sega Touring Car Championship running natively on PC, built from the decompiled Saturn game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/danisandoval/Supra",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Supra-*-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "thunderman",
     "name": "Ald3baran",
     "game": "Rayman",
@@ -963,6 +1139,50 @@
     "assets": [
       {
         "pattern": "Virtual-On-Cyber-Troopers-Recomp-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "wachenroeder-recomp",
+    "name": "Wachenroder Recomp",
+    "game": "Wachenroder",
+    "shortName": "Wachenroder",
+    "platform": "Sega Saturn",
+    "aliases": [
+      "Wachenroder (Wachenroder Recomp)"
+    ],
+    "developer": "akaboshi2234",
+    "kind": "port",
+    "description": "Wachenroder ported to run natively on PC from the Saturn version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/akaboshi2234/wachenroeder-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Wachenroeder-Recomp-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }

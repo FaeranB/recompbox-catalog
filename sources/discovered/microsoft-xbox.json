@@ -42,6 +42,50 @@
     "mods": []
   },
   {
+    "id": "007eon-recomp",
+    "name": "007: Everything or Nothing - XBE Recomp",
+    "game": "007: Everything or Nothing",
+    "shortName": "007: Everything or Nothing",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "hk21x",
+    "kind": "recomp",
+    "description": "007: Everything or Nothing recompiled from the Xbox version into a native PC game.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/hk21x/007eon-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "EoN-USA-package.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "007frwl-xberecomp",
     "name": "007: From Russia with Love - XBE Recomp",
     "game": "007: From Russia with Love",
@@ -2057,6 +2101,50 @@
     "mods": []
   },
   {
+    "id": "college-football-2004",
+    "name": "NCAA Football 2004",
+    "game": "NCAA Football 2004",
+    "shortName": "NCAA Football 2004",
+    "platform": "Microsoft Xbox",
+    "aliases": [
+      "NCAA Football 2004 (College Football 2004)"
+    ],
+    "developer": "digitalpigskin",
+    "kind": "recomp",
+    "description": "NCAA Football 2004 recompiled from the Xbox version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/digitalpigskin/college-football-2004",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "NCAA2004-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "concrete-jungle-pc",
     "name": "Concrete Jungle PC",
     "game": "Predator: Concrete Jungle",
@@ -2306,6 +2394,52 @@
     "assets": [
       {
         "pattern": "CrashNitroKart.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "crazytaxi3recomp",
+    "name": "Crazy Taxi 3",
+    "game": "Crazy Taxi 3: High Roller",
+    "shortName": "Crazy Taxi 3: High Roller",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "Mcm190",
+    "kind": "port",
+    "description": "Crazy Taxi 3: High Roller ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Mcm190/CrazyTaxi3Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "CrazyTaxi3Recomp-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -3198,6 +3332,50 @@
     "mods": []
   },
   {
+    "id": "dw3-xbe-recomp",
+    "name": "DW3 XBE Recomp",
+    "game": "Dynasty Warriors 3",
+    "shortName": "Dynasty Warriors 3",
+    "platform": "Microsoft Xbox",
+    "aliases": [
+      "Dynasty Warriors 3 (DW3-XBE-Recomp)"
+    ],
+    "developer": "XthemastaX",
+    "kind": "port",
+    "description": "Dynasty Warriors 3 ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/XthemastaX/DW3-XBE-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "DW3_PC_Port.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "enter-the-matrix-recomp",
     "name": "Enter the Matrix",
     "game": "Enter the Matrix",
@@ -3274,6 +3452,48 @@
     "assets": [
       {
         "pattern": "EnterTheMatrixRemastered-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "evolutionrecomp",
+    "name": "EvolutionRecomp",
+    "game": "Turok: Evolution",
+    "shortName": "Turok: Evolution",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "MarkPremier",
+    "kind": "recomp",
+    "description": "Turok: Evolution recompiled from the Xbox version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/MarkPremier/EvolutionRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "EvolutionRecomp-Beta-*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -3626,6 +3846,52 @@
     "assets": [
       {
         "pattern": "FIFAStreet2.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "fifastreet-2",
+    "name": "FIFA Street 2",
+    "game": "FIFA Street 2",
+    "shortName": "FIFA Street 2",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "ezdahmad",
+    "kind": "port",
+    "description": "FIFA Street 2 ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/ezdahmad/FifaStreet_2",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "FifaStreet2-Remade-*-win64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -4074,6 +4340,52 @@
     "mods": []
   },
   {
+    "id": "gettingup-recomp",
+    "name": "GettingUp XBERecomp",
+    "game": "Marc Ecko's Getting Up: Contents Under Pressure",
+    "shortName": "Marc Ecko's Getting Up: Contents Under Pressure",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "BuiiBuii1",
+    "kind": "recomp",
+    "description": "Marc Ecko's Getting Up: Contents Under Pressure recompiled from the Xbox version into a native PC game.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/BuiiBuii1/GettingUp-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "GettingUp.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "ghostrecon2-recomp",
     "name": "Ghost Recon 2 Recomp",
     "game": "Ghost Recon 2",
@@ -4206,6 +4518,53 @@
     "mods": []
   },
   {
+    "id": "goldeneye-rogueagent-recompiled",
+    "name": "007 Goldeneye: Rogue Agent",
+    "game": "GoldenEye: Rogue Agent",
+    "shortName": "GoldenEye: Rogue Agent",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "jeremybris",
+    "kind": "recomp",
+    "description": "GoldenEye: Rogue Agent recompiled from the Xbox version into a native PC game.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/jeremybris/GoldenEye-RogueAgent-Recompiled",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "GoldenEyeRA-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "gr2-xberecomp",
     "name": "Ghost Recon 2",
     "game": "Tom Clancy's Ghost Recon 2",
@@ -4281,6 +4640,51 @@
     "assets": [
       {
         "pattern": "Ghoulies-RC3-Windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "gunvalkyrie-recompilation",
+    "name": "GunValkyrie (Heromachine)",
+    "game": "Gun Valkyrie",
+    "shortName": "Gun Valkyrie",
+    "platform": "Microsoft Xbox",
+    "aliases": [
+      "Gun Valkyrie (Gun Valkyrie Recompilation)",
+      "GunValkyrie"
+    ],
+    "developer": "Heromachine",
+    "kind": "recomp",
+    "description": "Gun Valkyrie recompiled from the Xbox version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Heromachine/GunValkyrie-Recompilation",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "GunValkyrie-Recompilation-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -4555,6 +4959,51 @@
     "mods": []
   },
   {
+    "id": "halo2-decompiled",
+    "name": "Halo 2 Decompilation",
+    "game": "Halo 2",
+    "shortName": "Halo 2",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "kirklandsig",
+    "kind": "port",
+    "description": "Halo 2 ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/kirklandsig/halo2-decompiled",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "halo2-port-windows-x86-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "halo2-recomp",
     "name": "Halo 2 Recomp",
     "game": "Halo 2",
@@ -4645,6 +5094,51 @@
     "mods": []
   },
   {
+    "id": "headhunter-redemption-pc-port",
+    "name": "Headhunter: Redemption PC Port",
+    "game": "Headhunter: Redemption",
+    "shortName": "Headhunter: Redemption",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "Atecep",
+    "kind": "port",
+    "description": "Headhunter: Redemption ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Atecep/Headhunter-Redemption-PC-Port",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "HeadhunterRedemption-*-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "hellmouth-buffy-recomp",
     "name": "Hellmouth",
     "game": "Buffy the Vampire Slayer",
@@ -4720,6 +5214,53 @@
     "assets": [
       {
         "pattern": "Heroes-PC-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "highground",
+    "name": "High Ground",
+    "game": "Star Wars: Episode III - Revenge of the Sith",
+    "shortName": "Star Wars: Episode III - Revenge of the Sith",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "Mitoriii",
+    "kind": "port",
+    "description": "Star Wars: Episode III - Revenge of the Sith ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Mitoriii/HighGround",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "HighGround-*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -6868,6 +7409,50 @@
     "mods": []
   },
   {
+    "id": "mohfl-xberecomp",
+    "name": "Medal of Honor: Frontline (XBERecomp)",
+    "game": "Medal of Honor: Frontline",
+    "shortName": "Medal of Honor: Frontline",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "TheStranger67",
+    "kind": "port",
+    "description": "Medal of Honor: Frontline ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/TheStranger67/MOHFL-XBERecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "MOHFL-XBERecomp.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "mohrs-xberecomp",
     "name": "MOH Rising Sun XBE Recomp",
     "game": "Medal of Honor: Rising Sun",
@@ -7066,6 +7651,132 @@
     "assets": [
       {
         "pattern": "MvC2-v*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "mxsuperfly-recompiled",
+    "name": "MX Superfly",
+    "game": "MX Superfly",
+    "shortName": "MX Superfly",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "jeremybris",
+    "kind": "recomp",
+    "description": "MX Superfly recompiled from the Xbox version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/jeremybris/MXSuperfly-Recompiled",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "MXSuperfly-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "mxunleashed-recompiled",
+    "name": "MX Unleashed",
+    "game": "MX Unleashed",
+    "shortName": "MX Unleashed",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "jeremybris",
+    "kind": "recomp",
+    "description": "MX Unleashed recompiled from the Xbox version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/jeremybris/MXUnleashed-Recompiled",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "MXUnleashed-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "mxvsatvunleashed-recompiled",
+    "name": "MXvsATVUnleashed Recompiled",
+    "game": "MX vs. ATV Unleashed",
+    "shortName": "MX vs. ATV Unleashed",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "jeremybris",
+    "kind": "port",
+    "description": "MX vs. ATV Unleashed ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/jeremybris/MXvsATVUnleashed-Recompiled",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "MXvsATVUnleashed-Recompiled-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -7376,6 +8087,48 @@
     "assets": [
       {
         "pattern": "NHLHitzPro-v*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "nightfire-recomp",
+    "name": "007: NightFire - XBE Recomp",
+    "game": "007: NightFire",
+    "shortName": "007: NightFire",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "hk21x",
+    "kind": "recomp",
+    "description": "007: NightFire recompiled from the Xbox version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/hk21x/nightfire-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "NightFire-package.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -7993,6 +8746,50 @@
     "mods": []
   },
   {
+    "id": "path-of-neo-remastered-recomp",
+    "name": "The Matrix: Path of Neo Remastered",
+    "game": "The Matrix: Path of Neo",
+    "shortName": "The Matrix: Path of Neo",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "TheRealAfsan",
+    "kind": "port",
+    "description": "The Matrix: Path of Neo ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/TheRealAfsan/Path-of-Neo-Remastered-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "PathOfNeoRemastered-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "pathofneo-recomp",
     "name": "The Matrix: Path of Neo",
     "game": "The Matrix: Path of Neo",
@@ -8126,6 +8923,96 @@
     "mods": []
   },
   {
+    "id": "pgr1-recomp",
+    "name": "PGR Recomp",
+    "game": "Project Gotham Racing",
+    "shortName": "Project Gotham Racing",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "hk21x",
+    "kind": "recomp",
+    "description": "Project Gotham Racing recompiled from the Xbox version into a native PC game.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/hk21x/pgr1-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "PGR1-USA-package.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "pgr2-recomp",
+    "name": "PGR2 Recomp",
+    "game": "Project Gotham Racing 2",
+    "shortName": "Project Gotham Racing 2",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "hk21x",
+    "kind": "recomp",
+    "description": "Project Gotham Racing 2 recompiled from the Xbox version into a native PC game.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/hk21x/pgr2-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "PGR2-package.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "pgr2recomp",
     "name": "pgr2recomp",
     "game": "Project Gotham Racing 2",
@@ -8154,6 +9041,52 @@
     "assets": [
       {
         "pattern": "pgr2recomp-*-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "phalanx",
+    "name": "Phalanx",
+    "game": "Spartan: Total Warrior",
+    "shortName": "Spartan: Total Warrior",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "CaduGimenes",
+    "kind": "port",
+    "description": "Spartan: Total Warrior ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/CaduGimenes/phalanx",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Phalanx-*-windows-x86_64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -8502,6 +9435,140 @@
     "assets": [
       {
         "pattern": "Psi-Ops-The-Mindgate-Conspiracy-ReComp-*-win64-launcher.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "punch-evening-part-3",
+    "name": "Fight Night Round 3 (Xbox)",
+    "game": "Fight Night Round 3",
+    "shortName": "Fight Night Round 3",
+    "platform": "Microsoft Xbox",
+    "aliases": [
+      "Fight Night Round 3 (punch-evening-part-3)"
+    ],
+    "developer": "digitalpigskin",
+    "kind": "recomp",
+    "description": "Fight Night Round 3 recompiled from the Xbox version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/digitalpigskin/punch-evening-part-3",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "punch-evening-part-3-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "punisher-recomp",
+    "name": "The Punisher",
+    "game": "The Punisher",
+    "shortName": "The Punisher",
+    "platform": "Microsoft Xbox",
+    "aliases": [
+      "The Punisher (2005)"
+    ],
+    "developer": "erikomis",
+    "kind": "recomp",
+    "description": "The Punisher recompiled from the Xbox version into a native PC game.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/erikomis/punisher-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "punisher-recomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "quantum-redshift",
+    "name": "Quantum Redshift",
+    "game": "Quantum Redshift",
+    "shortName": "Quantum Redshift",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "DraftmanCorp",
+    "kind": "recomp",
+    "description": "Quantum Redshift recompiled from the Xbox version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/DraftmanCorp/Quantum-Redshift",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Quantum.RedCompShift.*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -9441,6 +10508,52 @@
     "mods": []
   },
   {
+    "id": "segagtonline-recomp",
+    "name": "Sega GT ONLINE Recomp",
+    "game": "Sega GT Online",
+    "shortName": "Sega GT Online",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "Andr995",
+    "kind": "port",
+    "description": "Sega GT Online ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Andr995/SEGAGTOnline-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SegaGTOnline-Recomp-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "seriousrecomp",
     "name": "Serious Recomp",
     "game": "Serious Sam Classic The First Encounter",
@@ -9513,6 +10626,50 @@
     "assets": [
       {
         "pattern": "sf33rdsxb-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "shadowofmemories-recomp",
+    "name": "Shadow of Memories",
+    "game": "Shadow of Memories",
+    "shortName": "Shadow of Memories",
+    "platform": "Microsoft Xbox",
+    "aliases": [
+      "Shadow of Memories (Shadow of Destiny)"
+    ],
+    "developer": "goodshepherd23",
+    "kind": "recomp",
+    "description": "Shadow of Memories recompiled from the Xbox version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/goodshepherd23/ShadowOfMemories-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ShadowOfMemories-Recomp-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -9970,6 +11127,50 @@
     "mods": []
   },
   {
+    "id": "spartanrecomp-win",
+    "name": "Spartan: Total Warrior Recomp (Windows)",
+    "game": "Spartan: Total Warrior",
+    "shortName": "Spartan: Total Warrior",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "Andr995",
+    "kind": "recomp",
+    "description": "Spartan: Total Warrior recompiled from the Xbox version into a native PC game.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Andr995/SpartanRecomp-Win-",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SpartanRecomp-Win-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "splashdown-recompiled",
     "name": "Splashdown",
     "game": "Splashdown",
@@ -10091,6 +11292,142 @@
     "assets": [
       {
         "pattern": "SpongeBob.The.Movie.Rehydrated.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "spyhunter-recompiled",
+    "name": "SpyHunter",
+    "game": "SpyHunter",
+    "shortName": "SpyHunter",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "jeremybris",
+    "kind": "port",
+    "description": "SpyHunter ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/jeremybris/SpyHunter-Recompiled",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SpyHunter-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "spyhunter2-recompiled",
+    "name": "SpyHunter 2",
+    "game": "SpyHunter 2",
+    "shortName": "SpyHunter 2",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "jeremybris",
+    "kind": "port",
+    "description": "SpyHunter 2 ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/jeremybris/SpyHunter2-Recompiled",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SpyHunter2-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "spyhunterntr-recompiled",
+    "name": "SpyHunter: Nowhere to Run",
+    "game": "Spy Hunter: Nowhere to Run",
+    "shortName": "Spy Hunter: Nowhere to Run",
+    "platform": "Microsoft Xbox",
+    "aliases": [
+      "SpyHunter: Nowhere to Run"
+    ],
+    "developer": "jeremybris",
+    "kind": "recomp",
+    "description": "Spy Hunter: Nowhere to Run recompiled from the Xbox version into a native PC game.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/jeremybris/SpyHunterNTR-Recompiled",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SpyHunterNTR-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -10277,6 +11614,51 @@
     "mods": []
   },
   {
+    "id": "steel-blades-of-nhl-2004",
+    "name": "Steel Blades of NHL 2004",
+    "game": "NHL 2004",
+    "shortName": "NHL 2004",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "LetsPlaymaker",
+    "kind": "port",
+    "description": "NHL 2004 ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/LetsPlaymaker/Steel-Blades-of-NHL-2004",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Steel-Blades-of-NHL-2004-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "streets-of-la-recomp",
     "name": "Streets Of LA Recomp",
     "game": "True Crime: Streets of LA",
@@ -10347,6 +11729,96 @@
     "assets": [
       {
         "pattern": "SummitStrike-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "swatgst-recompiled",
+    "name": "SWAT Global Strike Team",
+    "game": "SWAT: Global Strike Team",
+    "shortName": "SWAT: Global Strike Team",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "jeremybris",
+    "kind": "port",
+    "description": "SWAT: Global Strike Team ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/jeremybris/SWATGST-Recompiled",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SWATGST-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "swordstoagunfight2",
+    "name": "Unreal Championship 2: The Liandri Conflict (Swords to a Gunfight 2)",
+    "game": "Unreal Championship 2: The Liandri Conflict",
+    "shortName": "Unreal Championship 2: The Liandri Conflict",
+    "platform": "Microsoft Xbox",
+    "aliases": [
+      "Unreal Championship 2: The Liandri Conflict (Swords to a Gunfight 2)"
+    ],
+    "developer": "AsukaNeo",
+    "kind": "recomp",
+    "description": "Unreal Championship 2: The Liandri Conflict recompiled from the Xbox version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/AsukaNeo/swordstoagunfight2",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "swordstoagunfight2-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -10695,6 +12167,48 @@
     "assets": [
       {
         "pattern": "THPS2X-Recompiled-*-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "thug-pc-port",
+    "name": "Tony Hawk's Underground (original Xbox) / thug-pc-port (cdleveille)",
+    "game": "Tony Hawk's Underground",
+    "shortName": "Tony Hawk's Underground",
+    "platform": "Microsoft Xbox",
+    "aliases": [],
+    "developer": "cdleveille",
+    "kind": "port",
+    "description": "Tony Hawk's Underground ported to run natively on PC from the Xbox version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/cdleveille/thug-pc-port",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "thug-pc-port-*-windows-x86_64.zip",
         "os": "windows",
         "arch": "x64"
       }

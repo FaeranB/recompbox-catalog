@@ -1397,6 +1397,92 @@
     "mods": []
   },
   {
+    "id": "caper64",
+    "name": "Scooby-Doo! Classic Creep Capers (Caper64)",
+    "game": "Scooby-Doo! Classic Creep Capers",
+    "shortName": "Scooby-Doo! Classic Creep Capers",
+    "platform": "Nintendo 64",
+    "aliases": [
+      "Scooby-Doo! Classic Creep Capers (Caper64)"
+    ],
+    "developer": "TK22-26",
+    "kind": "decomp",
+    "description": "Scooby-Doo! Classic Creep Capers running natively on PC, built from the decompiled 64 game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/TK22-26/Caper64",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Caper64-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "castle-of-stars",
+    "name": "Castle of Stars",
+    "game": "Super Mario 64",
+    "shortName": "Super Mario 64",
+    "platform": "Nintendo 64",
+    "aliases": [],
+    "developer": "meandmydawgcoco-collab",
+    "kind": "port",
+    "description": "Super Mario 64 ported to run natively on PC from the 64 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/meandmydawgcoco-collab/castle-of-stars",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Castle-of-Stars-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "cbfd-recompiled",
     "name": "Conker's Bad Fur Day: Recompiled",
     "game": "Conker's Bad Fur Day",
@@ -1888,6 +1974,52 @@
     "mods": []
   },
   {
+    "id": "cv64-recomp",
+    "name": "Castlevania 64 HD Recomp",
+    "game": "Castlevania",
+    "shortName": "Castlevania",
+    "platform": "Nintendo 64",
+    "aliases": [],
+    "developer": "spacefarergames",
+    "kind": "port",
+    "description": "Castlevania ported to run natively on PC from the 64 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/spacefarergames/CV64-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Castlevania64-HD-Recomp-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "cv64recomp",
     "name": "Castlevania 64 (RevoSucks)",
     "game": "Castlevania 64",
@@ -2067,6 +2199,48 @@
     "assets": [
       {
         "pattern": "diaulos-windows-x64-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "diddykongracing",
+    "name": "diddykongracing",
+    "game": "diddykongracing",
+    "shortName": "diddykongracing",
+    "platform": "Nintendo 64",
+    "aliases": [],
+    "developer": "jeff-strutb",
+    "kind": "port",
+    "description": "diddykongracing ported to run natively on PC from the 64 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/jeff-strutb/diddykongracing",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "DiddyKongRacingBuilder-*-Windows.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -2876,6 +3050,51 @@
     "mods": []
   },
   {
+    "id": "gauntletlegendsrecomp",
+    "name": "Gauntlet Legends Recomp",
+    "game": "Gauntlet Legends",
+    "shortName": "Gauntlet Legends",
+    "platform": "Nintendo 64",
+    "aliases": [],
+    "developer": "biosim500",
+    "kind": "recomp",
+    "description": "Gauntlet Legends recompiled from the 64 version into a native PC game.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/biosim500/GauntletLegendsRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "GauntletLegendsRecomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "gdx-3ds",
     "name": "G-Diffuser 3DS",
     "game": "F-Zero X",
@@ -3456,6 +3675,50 @@
         "sizeBytes": 12582912
       }
     ],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "gsball",
+    "name": "Pokémon Stadium 2 (GSBall)",
+    "game": "Pokémon Stadium 2",
+    "shortName": "Pokémon Stadium 2",
+    "platform": "Nintendo 64",
+    "aliases": [
+      "Pokémon Stadium 2 (GSBall)"
+    ],
+    "developer": "AkikoKumagara",
+    "kind": "recomp",
+    "description": "Pokémon Stadium 2 recompiled from the 64 version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/AkikoKumagara/GSBall",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "GSBall-Windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
     "sourceTypes": [],
     "launchArgs": [],
     "sourceFile": "",
@@ -4888,6 +5151,52 @@
     "mods": []
   },
   {
+    "id": "mario-party-trinity-recomp",
+    "name": "Mario Party Trinity Recomp",
+    "game": "Mario Party",
+    "shortName": "Mario Party",
+    "platform": "Nintendo 64",
+    "aliases": [],
+    "developer": "n64hub",
+    "kind": "port",
+    "description": "Mario Party ported to run natively on PC from the 64 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/n64hub/mario-party-trinity-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "MarioPartyTrinityRecompiled-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "mariokart64recomp",
     "name": "Mario Kart 64: Recompiled",
     "game": "Mario Kart 64",
@@ -5483,6 +5792,50 @@
     "mods": []
   },
   {
+    "id": "n64-bfn-decomp",
+    "name": "BFN64",
+    "game": "Star Wars Episode I: Battle for Naboo",
+    "shortName": "Star Wars Episode I: Battle for Naboo",
+    "platform": "Nintendo 64",
+    "aliases": [
+      "Star Wars Episode I: Battle for Naboo (BFN64)"
+    ],
+    "developer": "fzurita",
+    "kind": "port",
+    "description": "Star Wars Episode I: Battle for Naboo ported to run natively on PC from the 64 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/fzurita/n64-bfn-decomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "BFN64-*-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "n64-castlevania-legacy-of-darkness",
     "name": "Golem PC Port",
     "game": "Castlevania: Legacy of Darkness",
@@ -5731,6 +6084,50 @@
     "assets": [
       {
         "pattern": "ogre-battle-64-recomp-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "oot-psp",
+    "name": "The Legend of Zelda: Ocarina of Time (PSP)",
+    "game": "The Legend of Zelda: Ocarina of Time",
+    "shortName": "The Legend of Zelda: Ocarina of Time",
+    "platform": "Nintendo 64",
+    "aliases": [
+      "The Legend of Zelda: Ocarina of Time (PSP)"
+    ],
+    "developer": "z2442",
+    "kind": "decomp",
+    "description": "The Legend of Zelda: Ocarina of Time running natively on PC, built from the decompiled 64 game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/z2442/oot-PSP",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "oot-windows-ntsc-*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -7549,6 +7946,50 @@
     "mods": []
   },
   {
+    "id": "snowboardkids",
+    "name": "snowboardkids",
+    "game": "Snowboard Kids",
+    "shortName": "Snowboard Kids",
+    "platform": "Nintendo 64",
+    "aliases": [
+      "★ Snowboard Kids 1 & 2"
+    ],
+    "developer": "jeff-strutb",
+    "kind": "port",
+    "description": "Snowboard Kids ported to run natively on PC from the 64 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/jeff-strutb/snowboardkids",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SnowboardKidsBuilder-*-Windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "snowboardkids-recomp",
     "name": "Snowboard Kids: Recompiled",
     "game": "Snowboard Kids",
@@ -8100,6 +8541,50 @@
     "assets": [
       {
         "pattern": "Marchwind64-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "ssb64online",
+    "name": "SSB64Online",
+    "game": "Super Smash Bros.",
+    "shortName": "Super Smash Bros.",
+    "platform": "Nintendo 64",
+    "aliases": [
+      "Super Smash Bros. (SSB64Online)"
+    ],
+    "developer": "kikweeisW2012",
+    "kind": "port",
+    "description": "Super Smash Bros. ported to run natively on PC from the 64 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/kikweeisW2012/SSB64Online",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SSB64Online-windows.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -8852,6 +9337,51 @@
       "--rom",
       "{rom}"
     ],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "topgearoverdriverecomp",
+    "name": "TopGearOverdriveRecomp",
+    "game": "Top Gear Overdrive",
+    "shortName": "Top Gear Overdrive",
+    "platform": "Nintendo 64",
+    "aliases": [],
+    "developer": "Wakiry",
+    "kind": "port",
+    "description": "Top Gear Overdrive ported to run natively on PC from the 64 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Wakiry/TopGearOverdriveRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "TopGearOverdriveRecomp-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
     "sourceFile": "",
     "parentSet": "",
     "tools": [],

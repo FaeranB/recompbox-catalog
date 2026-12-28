@@ -1,5 +1,47 @@
 [
   {
+    "id": "decryptu-pokerecomp",
+    "name": "Pokémon Blue / PokeRecomp (Decryptu)",
+    "game": "Pokémon Blue",
+    "shortName": "Pokémon Blue",
+    "platform": "Nintendo Game Boy Color",
+    "aliases": [],
+    "developer": "Decryptu",
+    "kind": "port",
+    "description": "Pokémon Blue ported to run natively on PC from the Game Boy Color version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Decryptu/pokerecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "pokerecomp-*-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "dragon-warrior-i-ii-recomp",
     "name": "Dragon Warrior I II Recomp",
     "game": "Dragon Warrior I & II",
@@ -70,6 +112,50 @@
     "assets": [
       {
         "pattern": "epoch-equinox-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "ladx-pc",
+    "name": "PC port",
+    "game": "The Legend of Zelda: Link's Awakening DX",
+    "shortName": "The Legend of Zelda: Link's Awakening DX",
+    "platform": "Nintendo Game Boy Color",
+    "aliases": [
+      "The Legend of Zelda: Link's Awakening DX (PC port)"
+    ],
+    "developer": "VoidTarnished",
+    "kind": "port",
+    "description": "The Legend of Zelda: Link's Awakening DX ported to run natively on PC from the Game Boy Color version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/VoidTarnished/Ladx.pc-",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ladx_pc.-.Voidtarnished.port.zip",
         "os": "windows",
         "arch": "x64"
       }

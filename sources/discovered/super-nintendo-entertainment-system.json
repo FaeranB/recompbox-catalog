@@ -497,6 +497,96 @@
     "mods": []
   },
   {
+    "id": "bigrunrecomp",
+    "name": "Jaleco Rally: Big Run",
+    "game": "Big Run",
+    "shortName": "Big Run",
+    "platform": "Super Nintendo Entertainment System",
+    "aliases": [
+      "Big Run (BigRunRecomp)",
+      "Jaleco Rally: Big Run - The Supreme 4WD Challenge"
+    ],
+    "developer": "Ivanprestef2",
+    "kind": "recomp",
+    "description": "Big Run recompiled from the SNES version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Ivanprestef2/BigRunRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "BigRunRecomp-*-Windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "bikermicerecomp",
+    "name": "Biker Mice from Mars Recomp",
+    "game": "Biker Mice From Mars",
+    "shortName": "Biker Mice From Mars",
+    "platform": "Super Nintendo Entertainment System",
+    "aliases": [],
+    "developer": "LomoXSoft",
+    "kind": "port",
+    "description": "Biker Mice From Mars ported to run natively on PC from the SNES version.",
+    "requirement": "",
+    "features": [
+      "online",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/LomoXSoft/BikerMiceRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "BikerMiceRecomp-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "blackthorne-snes-recomp",
     "name": "Blackthorne Recomp",
     "game": "Blackthorne",
@@ -593,6 +683,51 @@
     "launchArgs": [
       "{rom}"
     ],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "breathoffire2snesrecomp",
+    "name": "Breath of Fire II SNES Recomp",
+    "game": "Breath of Fire II",
+    "shortName": "Breath of Fire II",
+    "platform": "Super Nintendo Entertainment System",
+    "aliases": [],
+    "developer": "rages4calm",
+    "kind": "recomp",
+    "description": "Breath of Fire II recompiled from the SNES version into a native PC game.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/rages4calm/BreathOfFire2SNESRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "breathoffire2-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
     "sourceFile": "",
     "parentSet": "",
     "tools": [],
@@ -1483,6 +1618,50 @@
     "assets": [
       {
         "pattern": "Earthbound.PC.Port.COOP.-.Ver.*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "earthboundbeginningssnesrecomp",
+    "name": "EarthBound Beginnings Remake",
+    "game": "EarthBound Beginnings remake",
+    "shortName": "EarthBound Beginnings remake",
+    "platform": "Super Nintendo Entertainment System",
+    "aliases": [
+      "EarthBound Beginnings remake (EBBR native PC port)"
+    ],
+    "developer": "rages4calm",
+    "kind": "recomp",
+    "description": "EarthBound Beginnings remake recompiled from the SNES version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/rages4calm/EarthBoundBeginningsSNESRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "earthbound-beginnings-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -3782,6 +3961,50 @@
     "mods": []
   },
   {
+    "id": "pascal",
+    "name": "pascal",
+    "game": "Shin Megami Tensei",
+    "shortName": "Shin Megami Tensei",
+    "platform": "Super Nintendo Entertainment System",
+    "aliases": [
+      "Shin Megami Tensei (Pascal)"
+    ],
+    "developer": "devberry-m",
+    "kind": "port",
+    "description": "Shin Megami Tensei ported to run natively on PC from the SNES version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/devberry-m/pascal",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "pascal-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "phase-distorter",
     "name": "Phase Distorter",
     "game": "EarthBound",
@@ -4188,6 +4411,53 @@
     "mods": []
   },
   {
+    "id": "saturnvalley",
+    "name": "SaturnValley (EarthBound)",
+    "game": "SaturnValley",
+    "shortName": "SaturnValley",
+    "platform": "Super Nintendo Entertainment System",
+    "aliases": [
+      "SaturnValley (EarthBound)"
+    ],
+    "developer": "flyingpengz",
+    "kind": "port",
+    "description": "SaturnValley ported to run natively on PC from the SNES version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/flyingpengz/saturnvalley",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SaturnValley-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "scivrecomp",
     "name": "Super Castlevania IV",
     "game": "Super Castlevania IV",
@@ -4258,6 +4528,90 @@
     "assets": [
       {
         "pattern": "secret-of-the-stars-companion-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "secretofevermorerecomp",
+    "name": "SecretOfEvermoreRecomp",
+    "game": "Secret of Evermore",
+    "shortName": "Secret of Evermore",
+    "platform": "Super Nintendo Entertainment System",
+    "aliases": [],
+    "developer": "r-bin",
+    "kind": "port",
+    "description": "Secret of Evermore ported to run natively on PC from the SNES version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/r-bin/SecretOfEvermoreRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "secretofevermore-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "secretofmana",
+    "name": "secretofmana",
+    "game": "secretofmana",
+    "shortName": "secretofmana",
+    "platform": "Super Nintendo Entertainment System",
+    "aliases": [],
+    "developer": "jeff-strutb",
+    "kind": "port",
+    "description": "secretofmana ported to run natively on PC from the SNES version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/jeff-strutb/secretofmana",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SecretOfManaBuilder-*-Windows.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -5640,6 +5994,50 @@
     "mods": []
   },
   {
+    "id": "terraformer",
+    "name": "Terranigma (Terraformer)",
+    "game": "Terranigma",
+    "shortName": "Terranigma",
+    "platform": "Super Nintendo Entertainment System",
+    "aliases": [
+      "Terranigma (Terraformer)"
+    ],
+    "developer": "Zurai",
+    "kind": "recomp",
+    "description": "Terranigma recompiled from the SNES version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Zurai/Terraformer",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "terraformer-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "thefiremenrecomp",
     "name": "TheFiremenRecomp",
     "game": "The Firemen",
@@ -5818,6 +6216,51 @@
     "mods": []
   },
   {
+    "id": "top-gear-3k-revival",
+    "name": "Top Gear 3K Revival",
+    "game": "Top Gear 3000",
+    "shortName": "Top Gear 3000",
+    "platform": "Super Nintendo Entertainment System",
+    "aliases": [],
+    "developer": "v3rtexart",
+    "kind": "port",
+    "description": "Top Gear 3000 ported to run natively on PC from the SNES version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/v3rtexart/top-gear-3k-revival",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "TopGear3KRevival-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "top-gear-snes-static-recomp",
     "name": "Top Gear Recomp",
     "game": "Top Gear",
@@ -5846,6 +6289,50 @@
     "assets": [
       {
         "pattern": "Top-Gear-Definitive-Edition-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "top-recomp",
+    "name": "Tales of Phantasia (top-recomp)",
+    "game": "Tales of Phantasia",
+    "shortName": "Tales of Phantasia",
+    "platform": "Super Nintendo Entertainment System",
+    "aliases": [
+      "Tales of Phantasia (top-recomp)"
+    ],
+    "developer": "To-Recomp",
+    "kind": "recomp",
+    "description": "Tales of Phantasia recompiled from the SNES version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/To-Recomp/top-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "top-recomp-*-windows-x86_64.zip",
         "os": "windows",
         "arch": "x64"
       }

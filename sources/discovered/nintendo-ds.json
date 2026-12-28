@@ -438,6 +438,94 @@
     "mods": []
   },
   {
+    "id": "dqv-recomp",
+    "name": "Dragon Quest V: Hand of the Heavenly Bride (peepums-de)",
+    "game": "Dragon Quest V: Hand of the Heavenly Bride",
+    "shortName": "Dragon Quest V: Hand of the Heavenly Bride",
+    "platform": "Nintendo DS",
+    "aliases": [
+      "Dragon Quest V: Hand of the Heavenly Bride (dqv-recomp)"
+    ],
+    "developer": "peepums-de",
+    "kind": "decomp",
+    "description": "Dragon Quest V: Hand of the Heavenly Bride running natively on PC, built from the decompiled DS game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/peepums-de/dqv-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "DQVRecompiled-*-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "dqv-recompiled",
+    "name": "Dragon Quest V: Hand of the Heavenly Bride (GoldieLeGenie)",
+    "game": "Dragon Quest V: Hand of the Heavenly Bride",
+    "shortName": "Dragon Quest V: Hand of the Heavenly Bride",
+    "platform": "Nintendo DS",
+    "aliases": [
+      "Dragon Quest V: Hand of the Heavenly Bride (DQV-Recompiled)"
+    ],
+    "developer": "GoldieLeGenie",
+    "kind": "decomp",
+    "description": "Dragon Quest V: Hand of the Heavenly Bride running natively on PC, built from the decompiled DS game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/GoldieLeGenie/DQV-Recompiled",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "DQV-PC-Setup.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "dragon-ball-z-attack-of-the-saiyans-enhanced",
     "name": "Dragon Ball Z: Attack of the Saiyans Enhanced",
     "game": "Dragon Ball Z: Attack of the Saiyans",
@@ -517,6 +605,50 @@
     "assets": [
       {
         "pattern": "Dragon-Quest-IX-Modern-*-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "dragonquestvi-ds-recomp",
+    "name": "DragonQuestVI DS Recomp",
+    "game": "Dragon Quest VI: Realms of Revelation",
+    "shortName": "Dragon Quest VI: Realms of Revelation",
+    "platform": "Nintendo DS",
+    "aliases": [
+      "Dragon Quest VI: Realms of Revelation (DQVI-Recompiled)"
+    ],
+    "developer": "SanicSlopball",
+    "kind": "port",
+    "description": "Dragon Quest VI: Realms of Revelation ported to run natively on PC from the DS version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/SanicSlopball/DragonQuestVI-DS-Recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "DQVI-Recompiled-*-Windows.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -920,6 +1052,48 @@
     "mods": []
   },
   {
+    "id": "hotel-dusk-recomp",
+    "name": "Hotel Dusk: Room 215 Recompiled",
+    "game": "Hotel Dusk: Room 215",
+    "shortName": "Hotel Dusk: Room 215",
+    "platform": "Nintendo DS",
+    "aliases": [],
+    "developer": "ygtefemir",
+    "kind": "recomp",
+    "description": "Hotel Dusk: Room 215 recompiled from the DS version into a native PC game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/ygtefemir/hotel_dusk-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "hotel-dusk-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "ie-recomp",
     "name": "Inazuma Eleven Recomp",
     "game": "Inazuma Eleven",
@@ -1191,6 +1365,50 @@
     "mods": []
   },
   {
+    "id": "kitmysterychallengedemystified",
+    "name": "Kit Mystery Challenge: Demystified",
+    "game": "American Girl: Kit Mystery Challenge!",
+    "shortName": "American Girl: Kit Mystery Challenge!",
+    "platform": "Nintendo DS",
+    "aliases": [],
+    "developer": "huckleberrypie",
+    "kind": "port",
+    "description": "American Girl: Kit Mystery Challenge! ported to run natively on PC from the DS version.",
+    "requirement": "",
+    "features": [
+      "mods"
+    ],
+    "repositoryUrl": "https://github.com/huckleberrypie/KitMysteryChallengeDemystified",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "kit-mystery-*-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "legobattles-pc",
     "name": "Legobattles Pc",
     "game": "LEGO Battles",
@@ -1439,6 +1657,48 @@
     "assets": [
       {
         "pattern": "MetroidPrimeHuntersRecomp-windows-x64-v*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "mkds-android",
+    "name": "Mkds Android",
+    "game": "Mario Kart DS",
+    "shortName": "Mario Kart DS",
+    "platform": "Nintendo DS",
+    "aliases": [],
+    "developer": "RonyxDumb",
+    "kind": "port",
+    "description": "Mario Kart DS ported to run natively on PC from the DS version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/RonyxDumb/mkds-android",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "mkds-windows-*.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -1979,6 +2239,48 @@
     "mods": []
   },
   {
+    "id": "phantomhourglass-pc",
+    "name": "PhantomHourglass PC",
+    "game": "The Legend of Zelda: Phantom Hourglass",
+    "shortName": "The Legend of Zelda: Phantom Hourglass",
+    "platform": "Nintendo DS",
+    "aliases": [],
+    "developer": "LuisOsvaldo14",
+    "kind": "port",
+    "description": "The Legend of Zelda: Phantom Hourglass ported to run natively on PC from the DS version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/LuisOsvaldo14/PhantomHourglass-PC",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "PhantomHourglass-PC-*-win-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "platinum",
     "name": "Pokémon Platinum (by xgcModding)",
     "game": "Pokemon Platinum",
@@ -2415,6 +2717,50 @@
     "mods": []
   },
   {
+    "id": "ps5-eggoftime",
+    "name": "PS5 EggOfTime",
+    "game": "Chrono Trigger",
+    "shortName": "Chrono Trigger",
+    "platform": "Nintendo DS",
+    "aliases": [
+      "Chrono Trigger (PS5_EggOfTime)"
+    ],
+    "developer": "saltentrepreneur8534",
+    "kind": "port",
+    "description": "Chrono Trigger ported to run natively on PC from the DS version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/saltentrepreneur8534/PS5_EggOfTime",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "PS5_EggOfTime-BuilderKit-Windows-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "psz-decomp",
     "name": "Phantasy Star Zero",
     "game": "Phantasy Star 0",
@@ -2487,6 +2833,51 @@
     "assets": [
       {
         "pattern": "rh_pc.7z",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "replumbed",
+    "name": "Replumbed (New Super Mario Bros.)",
+    "game": "New Super Mario Bros.",
+    "shortName": "New Super Mario Bros.",
+    "platform": "Nintendo DS",
+    "aliases": [],
+    "developer": "gminustwo",
+    "kind": "port",
+    "description": "New Super Mario Bros. ported to run natively on PC from the DS version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/gminustwo/replumbed",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "replumbed-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -2617,6 +3008,92 @@
     "assets": [
       {
         "pattern": "SM64DS-COOP-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "sm64ds-recomp",
+    "name": "Sm64ds Recomp",
+    "game": "Super Mario 64 DS",
+    "shortName": "Super Mario 64 DS",
+    "platform": "Nintendo DS",
+    "aliases": [],
+    "developer": "Annoy2006",
+    "kind": "port",
+    "description": "Super Mario 64 DS ported to run natively on PC from the DS version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Annoy2006/sm64ds-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SM64DS-Recomp-*-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "sonic-rush-rescreened",
+    "name": "Sonic Rush Rescreened",
+    "game": "Sonic Rush",
+    "shortName": "Sonic Rush",
+    "platform": "Nintendo DS",
+    "aliases": [
+      "Sonic Rush (Sonic Rush Rescreened)"
+    ],
+    "developer": "lachateauquay",
+    "kind": "port",
+    "description": "Sonic Rush ported to run natively on PC from the DS version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/lachateauquay/Sonic-Rush-Rescreened",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "SonicRushRescreened-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -2878,6 +3355,51 @@
     "assets": [
       {
         "pattern": "SuperMario64DSRecomp-windows-x64-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "vanilladeluxegodot",
+    "name": "Vanilla Deluxe (New Super Mario Bros.)",
+    "game": "New Super Mario Bros.",
+    "shortName": "New Super Mario Bros.",
+    "platform": "Nintendo DS",
+    "aliases": [],
+    "developer": "seiiimy",
+    "kind": "port",
+    "description": "New Super Mario Bros. ported to run natively on PC from the DS version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/seiiimy/VanillaDeluxeGodot",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "VanillaDeluxe-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }

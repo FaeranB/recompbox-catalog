@@ -831,6 +831,50 @@
     "mods": []
   },
   {
+    "id": "ignitiondread",
+    "name": "IgnitionDread",
+    "game": "Orbitals",
+    "shortName": "Orbitals",
+    "platform": "Nintendo Switch 2",
+    "aliases": [
+      "Orbitals (IgnitionDread)"
+    ],
+    "developer": "UntetheredPenguin",
+    "kind": "port",
+    "description": "Orbitals ported to run natively on PC from the Switch 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/UntetheredPenguin/IgnitionDread",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "IgnitionDread-ExoLink-Builder-*-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "inhale",
     "name": "Inhale",
     "game": "Kirby and the Forgotten Land",
@@ -1033,6 +1077,51 @@
     "assets": [
       {
         "pattern": "mkw-recomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "mkw-remote-together",
+    "name": "Mario Kart World Together",
+    "game": "Mario Kart World",
+    "shortName": "Mario Kart World",
+    "platform": "Nintendo Switch 2",
+    "aliases": [],
+    "developer": "sinedgiveaways",
+    "kind": "port",
+    "description": "Mario Kart World ported to run natively on PC from the Switch 2 version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/sinedgiveaways/mkw-remote-together",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "mkw-together-*-windows-x64-noavx2.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -1470,6 +1559,50 @@
     "assets": [
       {
         "pattern": "OrbitalsPCRecomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "pkpal",
+    "name": "pkpal",
+    "game": "Pokémon Pokopia",
+    "shortName": "Pokémon Pokopia",
+    "platform": "Nintendo Switch 2",
+    "aliases": [
+      "Pokémon Pokopia (PKPal)"
+    ],
+    "developer": "jerbanpls",
+    "kind": "port",
+    "description": "Pokémon Pokopia ported to run natively on PC from the Switch 2 version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/jerbanpls/pkpal",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "PKPal-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -1955,6 +2088,51 @@
     "assets": [
       {
         "pattern": "PokopiaRecomp-*-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "totk-sw2-recomp",
+    "name": "TotK NS2E",
+    "game": "The Legend of Zelda: Tears of the Kingdom",
+    "shortName": "The Legend of Zelda: Tears of the Kingdom",
+    "platform": "Nintendo Switch 2",
+    "aliases": [],
+    "developer": "conongnang",
+    "kind": "port",
+    "description": "The Legend of Zelda: Tears of the Kingdom ported to run natively on PC from the Switch 2 version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods"
+    ],
+    "repositoryUrl": "https://github.com/conongnang/totk-sw2-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "TotK-NS2E-*-windows-x64-recomplauncher.zip",
         "os": "windows",
         "arch": "x64"
       }

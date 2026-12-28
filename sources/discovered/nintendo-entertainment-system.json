@@ -86,6 +86,50 @@
     "mods": []
   },
   {
+    "id": "apartment-punch-out",
+    "name": "Apartment Punch-Out!!",
+    "game": "Punch Out!!",
+    "shortName": "Punch Out!!",
+    "platform": "Nintendo Entertainment System",
+    "aliases": [
+      "Punch-Out!! (Apartment Punch-Out!!)"
+    ],
+    "developer": "thebradshaw",
+    "kind": "port",
+    "description": "Punch Out!! ported to run natively on PC from the NES version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/thebradshaw/apartment-punch-out",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "apartment-punch-out-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "arcadebros1983-recomp",
     "name": "Arcade Bros 1983 Recomp",
     "game": "Mario Bros.",
@@ -934,6 +978,50 @@
     "mods": []
   },
   {
+    "id": "egg-island-tri",
+    "name": "Egg Island Tri",
+    "game": "Adventure Island 3",
+    "shortName": "Adventure Island 3",
+    "platform": "Nintendo Entertainment System",
+    "aliases": [
+      "Adventure Island 3 (Egg Island Tri)"
+    ],
+    "developer": "DavLink",
+    "kind": "port",
+    "description": "Adventure Island 3 ported to run natively on PC from the NES version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/DavLink/egg-island-tri",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "EggIslandTri-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "excitebike-recompiled",
     "name": "Excitebike Recompiled",
     "game": "Excitebike",
@@ -1178,6 +1266,94 @@
     "assets": [
       {
         "pattern": "NG2Recomp-Windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "golgo13tse-recomp",
+    "name": "Golgo 13: Top Secret Episode",
+    "game": "Golgo 13: Top Secret Episode",
+    "shortName": "Golgo 13: Top Secret Episode",
+    "platform": "Nintendo Entertainment System",
+    "aliases": [
+      "Golgo 13: Top Secret Episode (Golgo 13 Recomp)"
+    ],
+    "developer": "mipacd",
+    "kind": "decomp",
+    "description": "Golgo 13: Top Secret Episode running natively on PC, built from the decompiled NES game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/mipacd/golgo13tse_recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Golgo13-*-windows-x86_64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "goondocks",
+    "name": "GoonDocks",
+    "game": "The Goonies II",
+    "shortName": "The Goonies II",
+    "platform": "Nintendo Entertainment System",
+    "aliases": [],
+    "developer": "SeventySixx",
+    "kind": "port",
+    "description": "The Goonies II ported to run natively on PC from the NES version.",
+    "requirement": "",
+    "features": [
+      "mods"
+    ],
+    "repositoryUrl": "https://github.com/SeventySixx/GoonDocks",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "GoonDocks-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -2664,6 +2840,94 @@
     "launchArgs": [
       "{rom}"
     ],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "project-pollyanna",
+    "name": "Project Pollyanna",
+    "game": "EarthBound Beginnings",
+    "shortName": "EarthBound Beginnings",
+    "platform": "Nintendo Entertainment System",
+    "aliases": [
+      "EarthBound Beginnings (Project Pollyanna)"
+    ],
+    "developer": "Taffer2645",
+    "kind": "port",
+    "description": "EarthBound Beginnings ported to run natively on PC from the NES version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/Taffer2645/Project-Pollyanna",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ProjectPollyanna-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "reccanx",
+    "name": "ReccaNX",
+    "game": "Summer Carnival '92: Recca",
+    "shortName": "Summer Carnival '92: Recca",
+    "platform": "Nintendo Entertainment System",
+    "aliases": [
+      "Summer Carnival '92: Recca (Recca NX)"
+    ],
+    "developer": "sodasoba1",
+    "kind": "port",
+    "description": "Summer Carnival '92: Recca ported to run natively on PC from the NES version.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/sodasoba1/ReccaNX",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ReccaNX-kit-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
     "sourceFile": "",
     "parentSet": "",
     "tools": [],

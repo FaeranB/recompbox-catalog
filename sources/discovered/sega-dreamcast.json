@@ -312,6 +312,95 @@
     "mods": []
   },
   {
+    "id": "crazytaxirecomp",
+    "name": "Crazy Taxi",
+    "game": "Crazy Taxi",
+    "shortName": "Crazy Taxi",
+    "platform": "Sega Dreamcast",
+    "aliases": [],
+    "developer": "Mcm190",
+    "kind": "recomp",
+    "description": "Crazy Taxi recompiled from the Dreamcast version into a native PC game.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Mcm190/CrazyTaxiRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "CrazyTaxiRecomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "cvs-naomi-dc",
+    "name": "Capcom vs. SNK Pro",
+    "game": "Capcom vs. SNK Pro",
+    "shortName": "Capcom vs. SNK Pro",
+    "platform": "Sega Dreamcast",
+    "aliases": [
+      "Capcom vs. SNK: Millennium Fight 2000 Pro"
+    ],
+    "developer": "gibletto",
+    "kind": "decomp",
+    "description": "Capcom vs. SNK Pro running natively on PC, built from the decompiled Dreamcast game.",
+    "requirement": "",
+    "features": [],
+    "repositoryUrl": "https://github.com/gibletto/cvs-naomi-dc",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "cvspro-windows-*.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "cvs2-naomi-dc",
     "name": "Capcom vs. SNK 2 - NAOMI and Dreamcast program source",
     "game": "Capcom vs. SNK 2 - NAOMI and Dreamcast program source",
@@ -570,6 +659,52 @@
     "mods": []
   },
   {
+    "id": "frame-gride-recomp",
+    "name": "Frame Gride",
+    "game": "Frame Gride",
+    "shortName": "Frame Gride",
+    "platform": "Sega Dreamcast",
+    "aliases": [],
+    "developer": "artem03r",
+    "kind": "port",
+    "description": "Frame Gride ported to run natively on PC from the Dreamcast version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/artem03r/frame-gride-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "frame-gride-recomp-*-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "hail-to-the-king-pc",
     "name": "Hail to the King PC",
     "game": "Evil Dead: Hail to the King",
@@ -742,6 +877,52 @@
     "mods": []
   },
   {
+    "id": "jgr-recomp",
+    "name": "Jet Grind Radio",
+    "game": "Jet Grind Radio",
+    "shortName": "Jet Grind Radio",
+    "platform": "Sega Dreamcast",
+    "aliases": [],
+    "developer": "artem03r",
+    "kind": "port",
+    "description": "Jet Grind Radio ported to run natively on PC from the Dreamcast version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/artem03r/jgr-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "jgr-recomp-*-win64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "metropolis-street-racer-hd-pc-port-by-edremix",
     "name": "Metropolis Street Racer HD PC Port",
     "game": "Metropolis Street Racer",
@@ -830,6 +1011,50 @@
     "mods": []
   },
   {
+    "id": "mspacman-recomp",
+    "name": "Ms. Pac-Man Maze Madness (Dreamcast)",
+    "game": "Ms. Pac-Man: Maze Madness",
+    "shortName": "Ms. Pac-Man: Maze Madness",
+    "platform": "Sega Dreamcast",
+    "aliases": [],
+    "developer": "DrkBnkl",
+    "kind": "port",
+    "description": "Ms. Pac-Man: Maze Madness ported to run natively on PC from the Dreamcast version.",
+    "requirement": "",
+    "features": [
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/DrkBnkl/mspacman-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "MsPacMan-Windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "mtg-dreamcast-recomp",
     "name": "Dreamcast Recompilation",
     "game": "Magic: The Gathering",
@@ -904,6 +1129,51 @@
     "assets": [
       {
         "pattern": "openmkgold-*-windows-x64-full.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "projectjusticerecomp",
+    "name": "Project Justice",
+    "game": "Project Justice",
+    "shortName": "Project Justice",
+    "platform": "Sega Dreamcast",
+    "aliases": [],
+    "developer": "Mcm190",
+    "kind": "recomp",
+    "description": "Project Justice recompiled from the Dreamcast version into a native PC game.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/Mcm190/ProjectJusticeRecomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "ProjectJusticeRecomp-*-windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -1032,6 +1302,52 @@
     "assets": [
       {
         "pattern": "SBF-PC-Setup.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "seaman-recomp",
+    "name": "Seaman",
+    "game": "Seaman",
+    "shortName": "Seaman",
+    "platform": "Sega Dreamcast",
+    "aliases": [],
+    "developer": "artem03r",
+    "kind": "recomp",
+    "description": "Seaman recompiled from the Dreamcast version into a native PC game.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods",
+      "widescreen"
+    ],
+    "repositoryUrl": "https://github.com/artem03r/seaman-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "seaman-recomp-*-win64.zip",
         "os": "windows",
         "arch": "x64"
       }
@@ -1421,6 +1737,51 @@
     "assets": [
       {
         "pattern": "ToyRacer--QilinRecomp-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "umvc2",
+    "name": "Ultimate Marvel vs. Capcom 2",
+    "game": "Marvel vs. Capcom 2: New Age of Heroes",
+    "shortName": "Marvel vs. Capcom 2: New Age of Heroes",
+    "platform": "Sega Dreamcast",
+    "aliases": [],
+    "developer": "djultra64",
+    "kind": "port",
+    "description": "Marvel vs. Capcom 2: New Age of Heroes ported to run natively on PC from the Dreamcast version.",
+    "requirement": "",
+    "features": [
+      "mods",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/djultra64/UMVC2",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "umvc2-windows-*.zip",
         "os": "windows",
         "arch": "x64"
       }

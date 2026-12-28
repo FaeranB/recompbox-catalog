@@ -385,6 +385,51 @@
     "mods": []
   },
   {
+    "id": "re-nova",
+    "name": "Re:NOVA",
+    "game": "Phantasy Star Nova",
+    "shortName": "Phantasy Star Nova",
+    "platform": "Sony Playstation Vita",
+    "aliases": [],
+    "developer": "vita-recomps",
+    "kind": "port",
+    "description": "Phantasy Star Nova ported to run natively on PC from the PlayStation Vita version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/vita-recomps/Re-NOVA",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "re-nova-*-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "silenthill-bookofmemories-pc",
     "name": "Silent Hill: Book of Memories PC",
     "game": "Silent Hill: Book of Memories",
@@ -516,6 +561,51 @@
     "mods": []
   },
   {
+    "id": "tales-of-innocence-r-recomp",
+    "name": "Tales of Innocence R Recomp",
+    "game": "Tales of Innocence R",
+    "shortName": "Tales of Innocence R",
+    "platform": "Sony Playstation Vita",
+    "aliases": [],
+    "developer": "joao-rab",
+    "kind": "port",
+    "description": "Tales of Innocence R ported to run natively on PC from the PlayStation Vita version.",
+    "requirement": "",
+    "features": [
+      "high-fps",
+      "mods"
+    ],
+    "repositoryUrl": "https://github.com/joao-rab/tales-of-innocence-r-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "TalesOfInnocenceR-*-windows-x64.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
     "id": "utakata",
     "name": "utakata",
     "game": "Shinobido 2: Revenge of Zen",
@@ -546,6 +636,50 @@
     "assets": [
       {
         "pattern": "utakata-*-windows.zip",
+        "os": "windows",
+        "arch": "x64"
+      }
+    ],
+    "roms": [],
+    "sourceTypes": [],
+    "launchArgs": [],
+    "sourceFile": "",
+    "parentSet": "",
+    "tools": [],
+    "bios": [],
+    "mods": []
+  },
+  {
+    "id": "vk3g-recomp",
+    "name": "Valhalla Knights 3 GOLD: The Complete PC Overhaul",
+    "game": "Valhalla Knights 3 Gold",
+    "shortName": "Valhalla Knights 3 Gold",
+    "platform": "Sony Playstation Vita",
+    "aliases": [],
+    "developer": "caesarnothere",
+    "kind": "port",
+    "description": "Valhalla Knights 3 Gold ported to run natively on PC from the PlayStation Vita version.",
+    "requirement": "",
+    "features": [
+      "online"
+    ],
+    "repositoryUrl": "https://github.com/caesarnothere/vk3g-recomp",
+    "license": "",
+    "colors": [],
+    "install": "download",
+    "recipe": "",
+    "romFile": "",
+    "executable": "",
+    "saves": "",
+    "modsFolder": "",
+    "portableFile": "",
+    "keep": [],
+    "defaultFiles": [],
+    "modOrderFile": "",
+    "releases": [],
+    "assets": [
+      {
+        "pattern": "Valhalla-Knights-3-GOLD-PC-*-Windows-x64.zip",
         "os": "windows",
         "arch": "x64"
       }
