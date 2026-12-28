@@ -10,21 +10,21 @@ None.
 
 Stopped working recently. Still listed as last seen, in case it's temporary.
 
-- `cod-rtv-pc` (sources/discovered/sony-psp.json): no release has an asset matching RTV-Windows-x64.zip. Failing 5 days; still listed, removed after 7.
-- `dead-nation-ps4-recomp` (sources/discovered/sony-playstation-4.json): GitHub repository rcostanza/dead-nation-ps4-recomp not found. Failing 4 days; still listed, removed after 7.
-- `deception-iv-nightmareprincess-recomp` (sources/discovered/sony-playstation-4.json): GitHub repository rcostanza/Deception-IV-NightmarePrincess-recomp not found. Failing 4 days; still listed, removed after 7.
-- `fistful-of-boomstick-pc` (sources/discovered/microsoft-xbox.json): GitHub repository killersheaven/fistful-of-boomstick-pc not found. Failing 3 days; still listed, removed after 7.
-- `frank-war2` (sources/discovered/sony-playstation.json): GitHub repository rh1tech/frank-war2 not found. Failing 0 days; still listed, removed after 7.
-- `hctp-recomp` (sources/discovered/sony-playstation-2.json): no release has an asset matching HCTP-Recompiled-Windows.zip. Failing 0 days; still listed, removed after 7.
-- `moderngekko` (sources/discovered/nintendo-wii.json): no release has an asset matching KirbyWiiRecomp-Windows-x86_64.zip. Failing 1 days; still listed, removed after 7.
-- `openoutbreak` (sources/discovered/sony-playstation-2.json): no release has an asset matching OpenOutbreak-*-test1-Windows-x64.zip. Failing 1 days; still listed, removed after 7.
-- `rcostanza-resogun-recomp` (sources/discovered/sony-playstation-4.json): GitHub repository rcostanza/resogun-recomp not found. Failing 4 days; still listed, removed after 7.
-- `shield-recomp` (sources/discovered/sony-playstation-2.json): GitHub repository creamyisatranny-cpu/shield-recomp not found. Failing 5 days; still listed, removed after 7.
-- `silenthill-bookofmemories-pc` (sources/discovered/sony-playstation-vita.json): no release has an asset matching SilentHillBoM-PC-*.zip. Failing 0 days; still listed, removed after 7.
-- `sonic-unleashed-recompiled-ios` (sources/discovered/microsoft-xbox-360.json): no release has an asset matching Unmodified-Windows-*.zip. Failing 2 days; still listed, removed after 7.
-- `super-stardust-ultra-vr-pc` (sources/discovered/sony-playstation-4.json): GitHub repository rcostanza/Super-Stardust-Ultra-VR-PC not found. Failing 4 days; still listed, removed after 7.
-- `wild-world-recomped` (sources/discovered/nintendo-ds.json): GitHub repository iAMstasiak/Wild-World-Recomped not found. Failing 2 days; still listed, removed after 7.
-- `zelda-companion` (sources/discovered/super-nintendo-entertainment-system.json): GitHub repository rages4calm/zelda-companion not found. Failing 2 days; still listed, removed after 7.
+- `cod-rtv-pc` (sources/discovered/sony-psp.json): no release has an asset matching RTV-Windows-x64.zip. Failing 6 days; still listed, removed after 7.
+- `dead-nation-ps4-recomp` (sources/discovered/sony-playstation-4.json): GitHub repository rcostanza/dead-nation-ps4-recomp not found. Failing 5 days; still listed, removed after 7.
+- `deception-iv-nightmareprincess-recomp` (sources/discovered/sony-playstation-4.json): GitHub repository rcostanza/Deception-IV-NightmarePrincess-recomp not found. Failing 5 days; still listed, removed after 7.
+- `fistful-of-boomstick-pc` (sources/discovered/microsoft-xbox.json): GitHub repository killersheaven/fistful-of-boomstick-pc not found. Failing 4 days; still listed, removed after 7.
+- `frank-war2` (sources/discovered/sony-playstation.json): GitHub repository rh1tech/frank-war2 not found. Failing 1 days; still listed, removed after 7.
+- `hctp-recomp` (sources/discovered/sony-playstation-2.json): no release has an asset matching HCTP-Recompiled-Windows.zip. Failing 1 days; still listed, removed after 7.
+- `moderngekko` (sources/discovered/nintendo-wii.json): no release has an asset matching KirbyWiiRecomp-Windows-x86_64.zip. Failing 2 days; still listed, removed after 7.
+- `openoutbreak` (sources/discovered/sony-playstation-2.json): no release has an asset matching OpenOutbreak-*-test1-Windows-x64.zip. Failing 2 days; still listed, removed after 7.
+- `rcostanza-resogun-recomp` (sources/discovered/sony-playstation-4.json): GitHub repository rcostanza/resogun-recomp not found. Failing 5 days; still listed, removed after 7.
+- `shield-recomp` (sources/discovered/sony-playstation-2.json): GitHub repository creamyisatranny-cpu/shield-recomp not found. Failing 6 days; still listed, removed after 7.
+- `silenthill-bookofmemories-pc` (sources/discovered/sony-playstation-vita.json): no release has an asset matching SilentHillBoM-PC-*.zip. Failing 1 days; still listed, removed after 7.
+- `sonic-unleashed-recompiled-ios` (sources/discovered/microsoft-xbox-360.json): no release has an asset matching Unmodified-Windows-*.zip. Failing 3 days; still listed, removed after 7.
+- `super-stardust-ultra-vr-pc` (sources/discovered/sony-playstation-4.json): GitHub repository rcostanza/Super-Stardust-Ultra-VR-PC not found. Failing 5 days; still listed, removed after 7.
+- `wild-world-recomped` (sources/discovered/nintendo-ds.json): GitHub repository iAMstasiak/Wild-World-Recomped not found. Failing 3 days; still listed, removed after 7.
+- `zelda-companion` (sources/discovered/super-nintendo-entertainment-system.json): GitHub repository rages4calm/zelda-companion not found. Failing 3 days; still listed, removed after 7.
 
 ## Removed (45)
 

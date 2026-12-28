@@ -5,7 +5,7 @@ Written by the catalog job. To list one, add an entry under `sources/` (see READ
 
 | Repository | Stars | Latest | Windows asset | Topics | About |
 |---|---|---|---|---|---|
-| [jhaizhou-ops/S2Arm](https://github.com/jhaizhou-ops/S2Arm) | 5323 | v0.8.6 | `S2Arm-windows-x64.zip` | static-recompilation | Run your own Switch games natively on iPhone, iPad, Mac and Android (Beta): game code rewritten to ARM64, graphics direct to Metal on Apple and Vulkan on Android, one app for the whole library. Bring your own games and keys. 把你自己的 Switch 游戏原生带到 iPhone / iPad / Mac / 安卓（Beta）。 |
+| [jhaizhou-ops/S2Arm](https://github.com/jhaizhou-ops/S2Arm) | 5326 | v0.8.6 | `S2Arm-windows-x64.zip` | static-recompilation | Run your own Switch games natively on iPhone, iPad, Mac and Android (Beta): game code rewritten to ARM64, graphics direct to Metal on Apple and Vulkan on Android, one app for the whole library. Bring your own games and keys. 把你自己的 Switch 游戏原生带到 iPhone / iPad / Mac / 安卓（Beta）。 |
 | [pixl27/ProjectReCity](https://github.com/pixl27/ProjectReCity) | 332 | recity-2026.12.25.2 | `ReCity-2026.12.25.2-windows.zip` | static-recompilation | Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included. |
 | [pablocpas/OpenCMR2](https://github.com/pablocpas/OpenCMR2) | 298 | v1.10.1 | `OpenCMR2-Windows-x64.zip` | pc-port | Native SDL3 port of Colin McRae Rally 2.0 built from the CMR2Decomp decompilation. No game data included. |
 | [oenderg/Reflourished-Darwin](https://github.com/oenderg/Reflourished-Darwin) | 133 | v1.5.8 | `PvZ2-Reflourished-1.5.0-Darwin-1.5.8-Windows-x64.zip` | recomp | PvZ2: Reflourished native port for iPhone, iPad, Mac and Windows |
