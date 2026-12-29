@@ -13555,7 +13555,7 @@
     "description": "Xenosaga Episode I ported to run natively on PC from the PlayStation 2 version.",
     "requirement": "",
     "features": [],
-    "repositoryUrl": "https://github.com/designgears/xsg-i-decomp",
+    "repositoryUrl": "https://github.com/designgears/xenosaga-pc",
     "license": "",
     "colors": [],
     "install": "download",
