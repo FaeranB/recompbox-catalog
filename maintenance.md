@@ -1,36 +1,45 @@
 # Catalog upkeep
 
-Written by the catalog job. 3669 ports listed.
+Written by the catalog job. 3665 ports listed.
 
-## Moved (5)
+## Moved (2)
 
 GitHub reports these repositories moved. The catalog and our source files now use the new address.
 
-- `fairytale-fights-recomp`: DraftmanCorp/Fairytale-Fights-Recomp. → DraftmanCorp/Fairytale-Fights-Recompiled
-- `hyperdimension-neptunia-re-comp`: Nep-goo/Hyperdimension-Neptunia-Re-Comp → Nep-goo/Hyperdimension-Neptunia-Recomp
-- `phantomhourglass-pc`: LuisOsvaldo14/PhantomHourglass-PC → ThenewbieSoy/PhantomHourglass-PC
-- `quantum-redshift`: DraftmanCorp/Quantum-Redshift → DraftmanCorp/Quantum-Redshift-Recompiled
-- `xsg-i-decomp`: designgears/xsg-i-decomp → designgears/xenosaga-pc
+- `pd-friends-of-joanna`: cylonicboom/pd-friends-of-joanna → friends-of-joanna/pd-friends-of-joanna
+- `xsg-i-decomp`: designgears/xenosaga-pc → designgears/xenosaga-redux
 
-## Failing (13)
+## Failing (25)
 
 Stopped working recently. Still listed as last seen, in case it's temporary.
 
-- `dead-nation-ps4-recomp` (sources/discovered/sony-playstation-4.json): GitHub repository rcostanza/dead-nation-ps4-recomp not found. Failing 6 days; still listed, removed after 7.
-- `deception-iv-nightmareprincess-recomp` (sources/discovered/sony-playstation-4.json): GitHub repository rcostanza/Deception-IV-NightmarePrincess-recomp not found. Failing 6 days; still listed, removed after 7.
-- `fistful-of-boomstick-pc` (sources/discovered/microsoft-xbox.json): GitHub repository killersheaven/fistful-of-boomstick-pc not found. Failing 5 days; still listed, removed after 7.
-- `frank-war2` (sources/discovered/sony-playstation.json): GitHub repository rh1tech/frank-war2 not found. Failing 2 days; still listed, removed after 7.
-- `hctp-recomp` (sources/discovered/sony-playstation-2.json): no release has an asset matching HCTP-Recompiled-Windows.zip. Failing 2 days; still listed, removed after 7.
-- `moderngekko` (sources/discovered/nintendo-wii.json): no release has an asset matching KirbyWiiRecomp-Windows-x86_64.zip. Failing 3 days; still listed, removed after 7.
-- `openoutbreak` (sources/discovered/sony-playstation-2.json): no release has an asset matching OpenOutbreak-*-test1-Windows-x64.zip. Failing 3 days; still listed, removed after 7.
-- `rcostanza-resogun-recomp` (sources/discovered/sony-playstation-4.json): GitHub repository rcostanza/resogun-recomp not found. Failing 6 days; still listed, removed after 7.
-- `silenthill-bookofmemories-pc` (sources/discovered/sony-playstation-vita.json): no release has an asset matching SilentHillBoM-PC-*.zip. Failing 2 days; still listed, removed after 7.
-- `sonic-unleashed-recompiled-ios` (sources/discovered/microsoft-xbox-360.json): no release has an asset matching Unmodified-Windows-*.zip. Failing 4 days; still listed, removed after 7.
-- `super-stardust-ultra-vr-pc` (sources/discovered/sony-playstation-4.json): GitHub repository rcostanza/Super-Stardust-Ultra-VR-PC not found. Failing 6 days; still listed, removed after 7.
-- `wild-world-recomped` (sources/discovered/nintendo-ds.json): GitHub repository iAMstasiak/Wild-World-Recomped not found. Failing 4 days; still listed, removed after 7.
-- `zelda-companion` (sources/discovered/super-nintendo-entertainment-system.json): GitHub repository rages4calm/zelda-companion not found. Failing 4 days; still listed, removed after 7.
+- `bodycount-more-bodies-edition` (sources/discovered/microsoft-xbox-360.json): GitHub repository linkssy2/Bodycount-More-Bodies-Edition not found. Failing 0 days; still listed, removed after 7.
+- `condemned-2-bloodshot-bloodier-edition` (sources/discovered/microsoft-xbox-360.json): GitHub repository linkssy2/Condemned-2-Bloodshot-Bloodier-Edition not found. Failing 0 days; still listed, removed after 7.
+- `crackdown-the-agency-edition` (sources/discovered/microsoft-xbox-360.json): GitHub repository linkssy2/Crackdown-The-Agency-Edition not found. Failing 0 days; still listed, removed after 7.
+- `darkwatchdarkeredition` (sources/discovered/microsoft-xbox.json): GitHub repository linkssy2/DarkwatchDarkerEdition not found. Failing 0 days; still listed, removed after 7.
+- `duck912-xc2-ns2-recomp` (sources/discovered/nintendo-switch-2.json): GitHub repository Duck912/xc2-ns2-recomp not found. Failing 0 days; still listed, removed after 7.
+- `dw3-port` (sources/discovered/sony-playstation.json): GitHub repository MxAlfredo/dw3_port not found. Failing 0 days; still listed, removed after 7.
+- `fistful-of-boomstick-pc` (sources/discovered/microsoft-xbox.json): GitHub repository killersheaven/fistful-of-boomstick-pc not found. Failing 6 days; still listed, removed after 7.
+- `frank-war2` (sources/discovered/sony-playstation.json): GitHub repository rh1tech/frank-war2 not found. Failing 3 days; still listed, removed after 7.
+- `hctp-recomp` (sources/discovered/sony-playstation-2.json): no release has an asset matching HCTP-Recompiled-Windows.zip. Failing 3 days; still listed, removed after 7.
+- `hellboy-the-science-of-evil-bprd-edition` (sources/discovered/microsoft-xbox-360.json): GitHub repository linkssy2/Hellboy-The-Science-of-Evil-BPRD-Edition not found. Failing 0 days; still listed, removed after 7.
+- `kar-ns2-recomp` (sources/discovered/nintendo-switch-2.json): GitHub repository Duck912/kar-ns2-recomp not found. Failing 0 days; still listed, removed after 7.
+- `minorityreporteverybodyrunsprecogedition` (sources/discovered/microsoft-xbox.json): GitHub repository linkssy2/MinorityReportEverybodyRunsPrecogEdition not found. Failing 0 days; still listed, removed after 7.
+- `moderngekko` (sources/discovered/nintendo-wii.json): no release has an asset matching KirbyWiiRecomp-Windows-x86_64.zip. Failing 4 days; still listed, removed after 7.
+- `n64-007-the-world-is-not-enough` (sources/discovered/nintendo-64.json): GitHub repository golem-and-kiln/N64-007-the-world-is-not-enough not found. Failing 0 days; still listed, removed after 7.
+- `n64-castlevania-legacy-of-darkness` (sources/discovered/nintendo-64.json): GitHub repository golem-and-kiln/N64-castlevania-legacy-of-darkness not found. Failing 0 days; still listed, removed after 7.
+- `openoutbreak` (sources/discovered/sony-playstation-2.json): no release has an asset matching OpenOutbreak-*-test1-Windows-x64.zip. Failing 4 days; still listed, removed after 7.
+- `ps5-eggoftime` (sources/discovered/nintendo-ds.json): GitHub repository saltentrepreneur8534/PS5_EggOfTime not found. Failing 0 days; still listed, removed after 7.
+- `roadrash64recompiled` (sources/discovered/nintendo-64.json): GitHub repository linkssy2/RoadRash64Recompiled not found. Failing 0 days; still listed, removed after 7.
+- `silenthill-bookofmemories-pc` (sources/discovered/sony-playstation-vita.json): no release has an asset matching SilentHillBoM-PC-*.zip. Failing 3 days; still listed, removed after 7.
+- `sonic-unleashed-recompiled-ios` (sources/discovered/microsoft-xbox-360.json): no release has an asset matching Unmodified-Windows-*.zip. Failing 5 days; still listed, removed after 7.
+- `urbanchaosriotresponseburneredition` (sources/discovered/microsoft-xbox.json): GitHub repository linkssy2/UrbanChaosRiotResponseBurnerEdition not found. Failing 0 days; still listed, removed after 7.
+- `wet-wetter-edition` (sources/discovered/microsoft-xbox-360.json): GitHub repository linkssy2/Wet-Wetter-Edition not found. Failing 0 days; still listed, removed after 7.
+- `wild-world-recomped` (sources/discovered/nintendo-ds.json): GitHub repository iAMstasiak/Wild-World-Recomped not found. Failing 5 days; still listed, removed after 7.
+- `xcde-ns2-recomp` (sources/discovered/nintendo-switch-2.json): GitHub repository Duck912/xcde-ns2-recomp not found. Failing 0 days; still listed, removed after 7.
+- `zelda-companion` (sources/discovered/super-nintendo-entertainment-system.json): GitHub repository rages4calm/zelda-companion not found. Failing 5 days; still listed, removed after 7.
 
-## Removed (47)
+## Removed (51)
 
 Stopped working for too long and left out of the catalog. Their entries stay, so they return once they work again.
 
@@ -43,6 +52,8 @@ Stopped working for too long and left out of the catalog. Their entries stay, so
 - `biohazard-outbreak-pc` (sources/discovered/sony-playstation-2.json): no release has an asset matching Biohazard-Outbreak-*-Windows-x64.zip. Failing since 2026-12-09; comes back on its own once it works.
 - `cod-rtv-pc` (sources/discovered/sony-psp.json): no release has an asset matching RTV-Windows-x64.zip. Failing since 2026-12-22; comes back on its own once it works.
 - `cogbox` (sources/discovered/microsoft-xbox-360.json): GitHub repository Shagg88/COGBox not found. Failing since 2026-12-10; comes back on its own once it works.
+- `dead-nation-ps4-recomp` (sources/discovered/sony-playstation-4.json): GitHub repository rcostanza/dead-nation-ps4-recomp not found. Failing since 2026-12-23; comes back on its own once it works.
+- `deception-iv-nightmareprincess-recomp` (sources/discovered/sony-playstation-4.json): GitHub repository rcostanza/Deception-IV-NightmarePrincess-recomp not found. Failing since 2026-12-23; comes back on its own once it works.
 - `dkcr-recomp` (sources/discovered/nintendo-switch.json): GitHub repository williamlavant7-dev/DKCR-Recomp not found. Failing since 2026-11-30; comes back on its own once it works.
 - `doa4-online` (sources/discovered/microsoft-xbox-360.json): no release has an asset matching DOA4-alpha-*-win64.zip. Failing since 2026-12-16; comes back on its own once it works.
 - `eow-ps5-recomp` (sources/discovered/nintendo-switch.json): no release has an asset matching PS5EowBuilder-*-windows-x64.zip. Failing since 2026-12-16; comes back on its own once it works.
@@ -65,6 +76,7 @@ Stopped working for too long and left out of the catalog. Their entries stay, so
 - `projectstonehenge` (sources/discovered/sony-playstation-2.json): GitHub repository Onaga00/ProjectStonehenge not found. Failing since 2026-12-11; comes back on its own once it works.
 - `rabbitsgone` (sources/discovered/nintendo-wii.json): GitHub repository Zorba01/RabbitsGone not found. Failing since 2026-12-14; comes back on its own once it works.
 - `rage-racer-pc` (sources/discovered/sony-playstation.json): GitHub repository khasinski/rage-racer-pc not found. Failing since 2026-12-04; comes back on its own once it works.
+- `rcostanza-resogun-recomp` (sources/discovered/sony-playstation-4.json): GitHub repository rcostanza/resogun-recomp not found. Failing since 2026-12-23; comes back on its own once it works.
 - `re-cherry` (sources/discovered/microsoft-xbox-360.json): GitHub repository MaxDeadBear/Re-Cherry not found. Failing since 2026-12-16; comes back on its own once it works.
 - `ridge-racer-type-4-pc` (sources/discovered/sony-playstation.json): GitHub repository khasinski/ridge-racer-type-4-pc not found. Failing since 2026-12-04; comes back on its own once it works.
 - `s1forever` (sources/discovered/sega-genesis.json): GitHub repository ElspethThePict/S1Forever not found. Failing since 2026-12-04; comes back on its own once it works.
@@ -73,6 +85,7 @@ Stopped working for too long and left out of the catalog. Their entries stay, so
 - `skullburglar` (sources/discovered/microsoft-xbox-360.json): no release has an asset matching NOT-A-RELEASE-issue12-test-only-windows.zip. Failing since 2026-11-29; comes back on its own once it works.
 - `skyroad` (sources/discovered/microsoft-xbox.json): GitHub repository Shagg88/SkyRoad not found. Failing since 2026-12-10; comes back on its own once it works.
 - `smashrecomp` (sources/discovered/nintendo-wii-u.json): GitHub repository ShadowHedgehog76/SmashRecomp not found. Failing since 2026-12-11; comes back on its own once it works.
+- `super-stardust-ultra-vr-pc` (sources/discovered/sony-playstation-4.json): GitHub repository rcostanza/Super-Stardust-Ultra-VR-PC not found. Failing since 2026-12-23; comes back on its own once it works.
 - `supermetroiddecomp` (sources/discovered/super-nintendo-entertainment-system.json): no release has an asset matching SuperMetroid-windows-x64.zip. Failing since 2026-12-11; comes back on its own once it works.
 - `tekken6-native-online` (sources/discovered/microsoft-xbox-360.json): GitHub repository Ekspym/Tekken6-native-online not found. Failing since 2026-12-04; comes back on its own once it works.
 - `tekken6-recomp` (sources/discovered/microsoft-xbox-360.json): GitHub repository mahmoud-mess/tekken6-recomp not found. Failing since 2026-12-04; comes back on its own once it works.
