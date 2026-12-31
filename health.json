@@ -87,6 +87,18 @@
     "firstFailed": "2026-12-03T04:30:11.2608111+00:00",
     "lastError": "GitHub repository StarlingK/extinction not found"
   },
+  "far-cry-instincts-evolution-recomp": {
+    "firstFailed": "2026-12-31T04:23:10.2364433+00:00",
+    "lastError": "GitHub repository bassobr/Far-Cry-Instincts-Evolution-Recomp not found"
+  },
+  "far-cry-instincts-predator-recomp": {
+    "firstFailed": "2026-12-31T04:23:10.2364433+00:00",
+    "lastError": "GitHub repository bassobr/Far-Cry-Instincts-Predator-Recomp not found"
+  },
+  "far-cry-instincts-recomp": {
+    "firstFailed": "2026-12-31T04:23:10.2364433+00:00",
+    "lastError": "GitHub repository bassobr/Far-Cry-Instincts-Recomp not found"
+  },
   "fistful-of-boomstick-pc": {
     "firstFailed": "2026-12-24T04:22:33.8922579+00:00",
     "lastError": "GitHub repository killersheaven/fistful-of-boomstick-pc not found"
@@ -154,6 +166,10 @@
   "monster-madness-revenge-of-suburbia": {
     "firstFailed": "2026-12-16T04:21:46.2076227+00:00",
     "lastError": "GitHub repository MaxDeadBear/Monster-Madness-revenge-of-suburbia not found"
+  },
+  "mvp-06-ncaa-baseball-xberecomp": {
+    "firstFailed": "2026-12-31T04:23:10.2364433+00:00",
+    "lastError": "GitHub repository maddog847/MVP-06-NCAA-Baseball-XBERecomp not found"
   },
   "n64-007-the-world-is-not-enough": {
     "firstFailed": "2026-12-30T04:23:08.1480319+00:00",
