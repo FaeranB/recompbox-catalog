@@ -6,37 +6,34 @@ Written by the catalog job. 3664 ports listed.
 
 GitHub reports these repositories moved. The catalog and our source files now use the new address.
 
-- `gt4-specii-revisited`: sxdot/GT4-SpecII-Revisited → sxdot/GT4-R-Spec
+- `acfa-recomp`: fromsoftserve/ACFA-Recomp → FSS-Armored-Core-Gigalauncher/ACFA-Recomp
 
-## Failing (28)
+## Failing (25)
 
 Stopped working recently. Still listed as last seen, in case it's temporary.
 
-- `bodycount-more-bodies-edition` (sources/discovered/microsoft-xbox-360.json): GitHub repository linkssy2/Bodycount-More-Bodies-Edition not found. Failing 1 days; still listed, removed after 7.
-- `condemned-2-bloodshot-bloodier-edition` (sources/discovered/microsoft-xbox-360.json): GitHub repository linkssy2/Condemned-2-Bloodshot-Bloodier-Edition not found. Failing 1 days; still listed, removed after 7.
-- `crackdown-the-agency-edition` (sources/discovered/microsoft-xbox-360.json): GitHub repository linkssy2/Crackdown-The-Agency-Edition not found. Failing 1 days; still listed, removed after 7.
-- `darkwatchdarkeredition` (sources/discovered/microsoft-xbox.json): GitHub repository linkssy2/DarkwatchDarkerEdition not found. Failing 1 days; still listed, removed after 7.
+- `beyond-oasis-recomp` (sources/discovered/sega-genesis.json): GitHub repository OriginalSwayze/beyond-oasis-recomp not found. Failing 0 days; still listed, removed after 7.
+- `crusader-of-centy-recomp` (sources/discovered/sega-genesis.json): GitHub repository OriginalSwayze/crusader-of-centy-recomp not found. Failing 0 days; still listed, removed after 7.
 - `duck912-xc2-ns2-recomp` (sources/discovered/nintendo-switch-2.json): GitHub repository Duck912/xc2-ns2-recomp not found. Failing 1 days; still listed, removed after 7.
 - `dw3-port` (sources/discovered/sony-playstation.json): GitHub repository MxAlfredo/dw3_port not found. Failing 1 days; still listed, removed after 7.
 - `far-cry-instincts-evolution-recomp` (sources/discovered/microsoft-xbox.json): GitHub repository bassobr/Far-Cry-Instincts-Evolution-Recomp not found. Failing 0 days; still listed, removed after 7.
 - `far-cry-instincts-predator-recomp` (sources/discovered/microsoft-xbox-360.json): GitHub repository bassobr/Far-Cry-Instincts-Predator-Recomp not found. Failing 0 days; still listed, removed after 7.
 - `far-cry-instincts-recomp` (sources/discovered/microsoft-xbox.json): GitHub repository bassobr/Far-Cry-Instincts-Recomp not found. Failing 0 days; still listed, removed after 7.
-- `frank-war2` (sources/discovered/sony-playstation.json): GitHub repository rh1tech/frank-war2 not found. Failing 4 days; still listed, removed after 7.
-- `hctp-recomp` (sources/discovered/sony-playstation-2.json): no release has an asset matching HCTP-Recompiled-Windows.zip. Failing 4 days; still listed, removed after 7.
-- `hellboy-the-science-of-evil-bprd-edition` (sources/discovered/microsoft-xbox-360.json): GitHub repository linkssy2/Hellboy-The-Science-of-Evil-BPRD-Edition not found. Failing 1 days; still listed, removed after 7.
+- `frank-war2` (sources/discovered/sony-playstation.json): GitHub repository rh1tech/frank-war2 not found. Failing 5 days; still listed, removed after 7.
+- `hctp-recomp` (sources/discovered/sony-playstation-2.json): no release has an asset matching HCTP-Recompiled-Windows.zip. Failing 5 days; still listed, removed after 7.
 - `kar-ns2-recomp` (sources/discovered/nintendo-switch-2.json): GitHub repository Duck912/kar-ns2-recomp not found. Failing 1 days; still listed, removed after 7.
-- `minorityreporteverybodyrunsprecogedition` (sources/discovered/microsoft-xbox.json): GitHub repository linkssy2/MinorityReportEverybodyRunsPrecogEdition not found. Failing 1 days; still listed, removed after 7.
-- `moderngekko` (sources/discovered/nintendo-wii.json): no release has an asset matching KirbyWiiRecomp-Windows-x86_64.zip. Failing 5 days; still listed, removed after 7.
+- `mc-la-recompiled` (sources/discovered/microsoft-xbox-360.json): GitHub repository shad0w77-code/MC_LA_Recompiled not found. Failing 0 days; still listed, removed after 7.
+- `moderngekko` (sources/discovered/nintendo-wii.json): no release has an asset matching KirbyWiiRecomp-Windows-x86_64.zip. Failing 6 days; still listed, removed after 7.
 - `mvp-06-ncaa-baseball-xberecomp` (sources/discovered/microsoft-xbox.json): GitHub repository maddog847/MVP-06-NCAA-Baseball-XBERecomp not found. Failing 0 days; still listed, removed after 7.
 - `n64-007-the-world-is-not-enough` (sources/discovered/nintendo-64.json): GitHub repository golem-and-kiln/N64-007-the-world-is-not-enough not found. Failing 1 days; still listed, removed after 7.
 - `n64-castlevania-legacy-of-darkness` (sources/discovered/nintendo-64.json): GitHub repository golem-and-kiln/N64-castlevania-legacy-of-darkness not found. Failing 1 days; still listed, removed after 7.
-- `openoutbreak` (sources/discovered/sony-playstation-2.json): no release has an asset matching OpenOutbreak-*-test1-Windows-x64.zip. Failing 5 days; still listed, removed after 7.
-- `ps5-eggoftime` (sources/discovered/nintendo-ds.json): GitHub repository saltentrepreneur8534/PS5_EggOfTime not found. Failing 1 days; still listed, removed after 7.
-- `roadrash64recompiled` (sources/discovered/nintendo-64.json): GitHub repository linkssy2/RoadRash64Recompiled not found. Failing 1 days; still listed, removed after 7.
-- `silenthill-bookofmemories-pc` (sources/discovered/sony-playstation-vita.json): no release has an asset matching SilentHillBoM-PC-*.zip. Failing 4 days; still listed, removed after 7.
+- `ninja-blade-enhanced-edition-recomp` (sources/discovered/microsoft-xbox-360.json): GitHub repository OriginalSwayze/ninja-blade-enhanced-edition-recomp not found. Failing 0 days; still listed, removed after 7.
+- `openoutbreak` (sources/discovered/sony-playstation-2.json): no release has an asset matching OpenOutbreak-*-test1-Windows-x64.zip. Failing 6 days; still listed, removed after 7.
+- `pkmnchannelrecomp` (sources/discovered/nintendo-gamecube.json): GitHub repository GameRecomp/PkmnChannelRecomp not found. Failing 0 days; still listed, removed after 7.
+- `silenthill-bookofmemories-pc` (sources/discovered/sony-playstation-vita.json): no release has an asset matching SilentHillBoM-PC-*.zip. Failing 5 days; still listed, removed after 7.
 - `sonic-unleashed-recompiled-ios` (sources/discovered/microsoft-xbox-360.json): no release has an asset matching Unmodified-Windows-*.zip. Failing 6 days; still listed, removed after 7.
-- `urbanchaosriotresponseburneredition` (sources/discovered/microsoft-xbox.json): GitHub repository linkssy2/UrbanChaosRiotResponseBurnerEdition not found. Failing 1 days; still listed, removed after 7.
-- `wet-wetter-edition` (sources/discovered/microsoft-xbox-360.json): GitHub repository linkssy2/Wet-Wetter-Edition not found. Failing 1 days; still listed, removed after 7.
+- `warioland3recomp` (sources/discovered/nintendo-game-boy-color.json): GitHub repository GameRecomp/WarioLand3Recomp not found. Failing 0 days; still listed, removed after 7.
+- `wariolandvirtualboyrecomp` (sources/discovered/nintendo-virtual-boy.json): GitHub repository GameRecomp/WarioLandVirtualBoyRecomp not found. Failing 0 days; still listed, removed after 7.
 - `wild-world-recomped` (sources/discovered/nintendo-ds.json): GitHub repository iAMstasiak/Wild-World-Recomped not found. Failing 6 days; still listed, removed after 7.
 - `xcde-ns2-recomp` (sources/discovered/nintendo-switch-2.json): GitHub repository Duck912/xcde-ns2-recomp not found. Failing 1 days; still listed, removed after 7.
 - `zelda-companion` (sources/discovered/super-nintendo-entertainment-system.json): GitHub repository rages4calm/zelda-companion not found. Failing 6 days; still listed, removed after 7.

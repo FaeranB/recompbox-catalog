@@ -23,13 +23,13 @@
     "firstFailed": "2026-12-16T04:21:46.2076227+00:00",
     "lastError": "no release has an asset matching PS5Bayo3Builder-*-windows-x64.zip"
   },
+  "beyond-oasis-recomp": {
+    "firstFailed": "2027-01-01T04:22:52.8902271+00:00",
+    "lastError": "GitHub repository OriginalSwayze/beyond-oasis-recomp not found"
+  },
   "biohazard-outbreak-pc": {
     "firstFailed": "2026-12-09T04:28:11.2377463+00:00",
     "lastError": "no release has an asset matching Biohazard-Outbreak-*-Windows-x64.zip"
-  },
-  "bodycount-more-bodies-edition": {
-    "firstFailed": "2026-12-30T04:23:08.1480319+00:00",
-    "lastError": "GitHub repository linkssy2/Bodycount-More-Bodies-Edition not found"
   },
   "cod-rtv-pc": {
     "firstFailed": "2026-12-22T04:21:56.7727574+00:00",
@@ -39,17 +39,9 @@
     "firstFailed": "2026-12-10T04:28:47.1538545+00:00",
     "lastError": "GitHub repository Shagg88/COGBox not found"
   },
-  "condemned-2-bloodshot-bloodier-edition": {
-    "firstFailed": "2026-12-30T04:23:08.1480319+00:00",
-    "lastError": "GitHub repository linkssy2/Condemned-2-Bloodshot-Bloodier-Edition not found"
-  },
-  "crackdown-the-agency-edition": {
-    "firstFailed": "2026-12-30T04:23:08.1480319+00:00",
-    "lastError": "GitHub repository linkssy2/Crackdown-The-Agency-Edition not found"
-  },
-  "darkwatchdarkeredition": {
-    "firstFailed": "2026-12-30T04:23:08.1480319+00:00",
-    "lastError": "GitHub repository linkssy2/DarkwatchDarkerEdition not found"
+  "crusader-of-centy-recomp": {
+    "firstFailed": "2027-01-01T04:22:52.8902271+00:00",
+    "lastError": "GitHub repository OriginalSwayze/crusader-of-centy-recomp not found"
   },
   "dead-nation-ps4-recomp": {
     "firstFailed": "2026-12-23T04:22:46.7386201+00:00",
@@ -119,10 +111,6 @@
     "firstFailed": "2026-12-27T04:22:19.6766235+00:00",
     "lastError": "no release has an asset matching HCTP-Recompiled-Windows.zip"
   },
-  "hellboy-the-science-of-evil-bprd-edition": {
-    "firstFailed": "2026-12-30T04:23:08.1480319+00:00",
-    "lastError": "GitHub repository linkssy2/Hellboy-The-Science-of-Evil-BPRD-Edition not found"
-  },
   "hp-ps-xbox-recomp": {
     "firstFailed": "2026-12-18T04:22:00.0431528+00:00",
     "lastError": "no release has an asset matching hpps_v*_windows.zip"
@@ -147,13 +135,13 @@
     "firstFailed": "2026-12-01T22:55:05.1616404+00:00",
     "lastError": "no release has an asset matching MarioPartySuperstarsRecomp-*-Windows-x64.zip"
   },
+  "mc-la-recompiled": {
+    "firstFailed": "2027-01-01T04:22:52.8902271+00:00",
+    "lastError": "GitHub repository shad0w77-code/MC_LA_Recompiled not found"
+  },
   "mhgu-relink": {
     "firstFailed": "2026-12-06T04:22:37.7878329+00:00",
     "lastError": "GitHub repository MEKCCK/MHGU-Relink not found"
-  },
-  "minorityreporteverybodyrunsprecogedition": {
-    "firstFailed": "2026-12-30T04:23:08.1480319+00:00",
-    "lastError": "GitHub repository linkssy2/MinorityReportEverybodyRunsPrecogEdition not found"
   },
   "mk-3d-rollback": {
     "firstFailed": "2026-12-06T04:22:37.7878329+00:00",
@@ -183,6 +171,10 @@
     "firstFailed": "2026-12-16T04:21:46.2076227+00:00",
     "lastError": "GitHub repository MaxDeadBear/NaughtyBear_ReStuff_rexglue-ostentation not found"
   },
+  "ninja-blade-enhanced-edition-recomp": {
+    "firstFailed": "2027-01-01T04:22:52.8902271+00:00",
+    "lastError": "GitHub repository OriginalSwayze/ninja-blade-enhanced-edition-recomp not found"
+  },
   "openoutbreak": {
     "firstFailed": "2026-12-26T04:21:45.8710432+00:00",
     "lastError": "no release has an asset matching OpenOutbreak-*-test1-Windows-x64.zip"
@@ -195,6 +187,10 @@
     "firstFailed": "2026-12-02T04:31:03.1296725+00:00",
     "lastError": "GitHub repository MikeHazeJr/perfect-dark-2 not found"
   },
+  "pkmnchannelrecomp": {
+    "firstFailed": "2027-01-01T04:22:52.8902271+00:00",
+    "lastError": "GitHub repository GameRecomp/PkmnChannelRecomp not found"
+  },
   "pong-the-next-level-decomp": {
     "firstFailed": "2026-12-08T04:23:12.5899243+00:00",
     "lastError": "GitHub repository BrendleFly/Pong-The-Next-Level-Decomp not found"
@@ -202,10 +198,6 @@
   "projectstonehenge": {
     "firstFailed": "2026-12-11T04:27:53.2367072+00:00",
     "lastError": "GitHub repository Onaga00/ProjectStonehenge not found"
-  },
-  "ps5-eggoftime": {
-    "firstFailed": "2026-12-30T04:23:08.1480319+00:00",
-    "lastError": "GitHub repository saltentrepreneur8534/PS5_EggOfTime not found"
   },
   "rabbitsgone": {
     "firstFailed": "2026-12-14T03:55:18.8204826+00:00",
@@ -226,10 +218,6 @@
   "ridge-racer-type-4-pc": {
     "firstFailed": "2026-12-04T17:10:30.7949497+00:00",
     "lastError": "GitHub repository khasinski/ridge-racer-type-4-pc not found"
-  },
-  "roadrash64recompiled": {
-    "firstFailed": "2026-12-30T04:23:08.1480319+00:00",
-    "lastError": "GitHub repository linkssy2/RoadRash64Recompiled not found"
   },
   "s1forever": {
     "firstFailed": "2026-12-04T17:10:30.7949497+00:00",
@@ -287,17 +275,17 @@
     "firstFailed": "2026-12-14T03:55:18.8204826+00:00",
     "lastError": "no release has an asset matching UCMR_windows.zip"
   },
-  "urbanchaosriotresponseburneredition": {
-    "firstFailed": "2026-12-30T04:23:08.1480319+00:00",
-    "lastError": "GitHub repository linkssy2/UrbanChaosRiotResponseBurnerEdition not found"
-  },
   "vagrant": {
     "firstFailed": "2026-12-06T04:22:37.7878329+00:00",
     "lastError": "no release has an asset matching ProjectVagrant-*-windows-x64.zip"
   },
-  "wet-wetter-edition": {
-    "firstFailed": "2026-12-30T04:23:08.1480319+00:00",
-    "lastError": "GitHub repository linkssy2/Wet-Wetter-Edition not found"
+  "warioland3recomp": {
+    "firstFailed": "2027-01-01T04:22:52.8902271+00:00",
+    "lastError": "GitHub repository GameRecomp/WarioLand3Recomp not found"
+  },
+  "wariolandvirtualboyrecomp": {
+    "firstFailed": "2027-01-01T04:22:52.8902271+00:00",
+    "lastError": "GitHub repository GameRecomp/WarioLandVirtualBoyRecomp not found"
   },
   "wild-world-recomped": {
     "firstFailed": "2026-12-25T04:22:59.1395605+00:00",
