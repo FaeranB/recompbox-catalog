@@ -27550,7 +27550,7 @@
     "description": "Castlevania: Symphony of the Night ported to run natively on PC from the PlayStation version.",
     "requirement": "",
     "features": [],
-    "repositoryUrl": "https://github.com/rashevskyv/sotn-decomp",
+    "repositoryUrl": "https://github.com/rashevskyv/sotn-reborn",
     "license": "",
     "colors": [],
     "install": "download",

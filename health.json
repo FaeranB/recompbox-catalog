@@ -279,6 +279,10 @@
     "firstFailed": "2026-12-06T04:22:37.7878329+00:00",
     "lastError": "no release has an asset matching ProjectVagrant-*-windows-x64.zip"
   },
+  "wachenroeder-recomp": {
+    "firstFailed": "2027-01-02T04:21:49.079268+00:00",
+    "lastError": "GitHub repository akaboshi2234/wachenroeder-recomp not found"
+  },
   "warioland3recomp": {
     "firstFailed": "2027-01-01T04:22:52.8902271+00:00",
     "lastError": "GitHub repository GameRecomp/WarioLand3Recomp not found"
@@ -290,6 +294,10 @@
   "wild-world-recomped": {
     "firstFailed": "2026-12-25T04:22:59.1395605+00:00",
     "lastError": "GitHub repository iAMstasiak/Wild-World-Recomped not found"
+  },
+  "windfall": {
+    "firstFailed": "2027-01-02T04:21:49.079268+00:00",
+    "lastError": "GitHub repository odinong/windfall not found"
   },
   "wwe-smackdown-vs-raw-2007-recomp-rexglue": {
     "firstFailed": "2026-12-13T04:27:23.9726746+00:00",
